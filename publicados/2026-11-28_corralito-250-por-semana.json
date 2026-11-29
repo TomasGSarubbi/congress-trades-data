@@ -256,5 +256,16 @@
     }
    ]
   }
- ]
+ ],
+ "miniatura": {
+  "etiqueta": "ARGENTINA · 2001",
+  "prefijo": "USD",
+  "cifra": "250",
+  "abajo": "POR SEMANA",
+  "pregunta": "¿Y EL RESTO?",
+  "dibujo": "candado",
+  "dibujo2": "banco",
+  "fondo": "azul",
+  "titulo": "USD 250 por semana: así empezó el corralito hace 25 años"
+ }
 }

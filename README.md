@@ -1,7 +1,7 @@
 # Cifra Clave · kit de Shorts
 
 Todo lo necesario para producir un Short vertical (1080×1920, 30 fps, 25–45 s) del canal
-**Cifra Clave — «El dinero, explicado con datos.»**: voz, gráficos animados y subtítulos,
+**Cifra Clave — «El dinero, explicado con datos.»**: voz, gráficos animados, subtítulos y miniatura,
 sin servicios pagos. Se escribe un archivo `spec.json` (el guion + qué gráfico va en cada
 escena) y el kit hace el resto.
 
@@ -13,6 +13,7 @@ Esta rama (`shorts-kit`) es independiente del resto del repo: no toca `main` ni 
 | `make_audio.py` | Voz (Supertonic 3, `M1`) + control automático de pronunciación + tiempos de cada subtítulo. |
 | `engine.html` | Motor de escenas animadas. No se edita para un video normal. |
 | `render.py` | Valida el spec, saca cuadros de revisión, filma y arma el `.mp4`. |
+| `miniatura.py` | Hace la miniatura vertical (9:16) de cada video y su hoja de control (sección 8). |
 | `publicados/` | El spec de cada video ya hecho. Sirven de ejemplo y permiten rehacer un video (por ejemplo, si cambia el nombre del canal). |
 | `registro.json` | Qué videos ya se hicieron (para no repetir temas). |
 | `aprendizajes.md` | Qué funcionó y qué no según las métricas del canal. Leer antes de elegir tema. |
@@ -26,13 +27,14 @@ Esta rama (`shorts-kit`) es independiente del resto del repo: no toca `main` ni 
 git clone --depth 1 --single-branch -b shorts-kit https://github.com/TomasGSarubbi/congress-trades-data kit
 bash kit/setup.sh                       # termina con "LISTO"; si dice "HAY FALTANTES", frenar y avisar
 W=trabajo; mkdir -p $W
-# escribir $W/spec.json (secciones 2 a 4)
+# escribir $W/spec.json (secciones 2 a 4), con su bloque "miniatura" (sección 8)
 python3 -I kit/make_audio.py $W/spec.json $W                          # voz + control: "OIDO: N de N", sin "AVISO VOZ"
 python3 kit/render.py build  kit/engine.html $W/spec.timed.json $W    # valida: 0 errores, leer los avisos
 python3 kit/render.py stills $W                                       # mirar stills/sheet.jpg (sección 5)
 python3 kit/render.py video  $W                                       # 2–3 minutos
 python3 kit/render.py finish $W $W/voz.wav cifra-clave_AAAA-MM-DD_tema.mp4    # tiene que terminar en "OK"
 python3 kit/render.py sheet  cifra-clave_AAAA-MM-DD_tema.mp4 $W/final.jpg     # mirar el archivo final
+python3 kit/miniatura.py $W/spec.json $W cifra-clave_AAAA-MM-DD_tema_miniatura.jpg   # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg (sección 8)
 ```
 
 - Si `make_audio.py` deja un `AVISO VOZ`, esa frase no se entendió: reescribirla en `tts` (otra palabra,
@@ -41,6 +43,8 @@ python3 kit/render.py sheet  cifra-clave_AAAA-MM-DD_tema.mp4 $W/final.jpg     # 
 - Si cambia una frase (`tts` o `caps`): volver a correr desde `make_audio.py`.
 - Si cambia solo un gráfico: volver a correr desde `build`. Para refilmar una sola escena: `render.py video $W s4` y después `finish`.
 - Un solo render completo por video: los errores se cazan antes, en los cuadros de revisión.
+- La miniatura es obligatoria: ningún video se entrega sin ella. Su bloque `miniatura` se escribe en el mismo `spec.json`;
+  cambiarlo no obliga a rehacer ni el audio ni el video.
 
 ---
 
@@ -226,24 +230,33 @@ se oyó en cada frase. También informa el volumen (objetivo −14 LUFS).
 
 ## 6. Entrega
 
-Archivo: `cifra-clave_AAAA-MM-DD_tema.mp4`. Junto al video, un mensaje corto con:
+Dos archivos por video: `cifra-clave_AAAA-MM-DD_tema.mp4` y `cifra-clave_AAAA-MM-DD_tema_miniatura.jpg`.
 
-- **Título** (hasta 60 letras, con la cifra): listo para pegar en YouTube.
-- **Descripción** (2 o 3 renglones) + fuentes + «Contenido informativo. No es recomendación de inversión.
-  Voz generada con IA.» (la licencia de la voz pide avisar que es sintética: no quitarlo).
-- **Hashtags**: 3 a 5, con `#Shorts` y `#finanzas`.
-- **Fuentes**: enlaces usados.
-- **Verificado**: qué se comprobó contra la fuente y qué no se pudo comprobar.
+**Orden del chat.** El dueño del canal quiere encontrar todo junto y al final: lo último del chat es el video, su
+miniatura, su título y su descripción, sin nada mezclado en el medio.
 
-Después, guardar el spec en `publicados/AAAA-MM-DD_tema.json` y agregar el video a `registro.json`
-(son los únicos dos cambios que se suben a esta rama en una corrida normal):
+1. Primero, un mensaje de notas, corto: qué se decidió, **fuentes** con enlaces y **verificado** (qué se comprobó contra
+   la fuente y qué no se pudo comprobar).
+2. Después, los dos archivos en un solo envío.
+3. Pegado a los archivos, un mensaje solo con esto, cada cosa en su propio bloque para copiar:
+   - **Título** (hasta 60 letras, con la cifra): listo para pegar en YouTube.
+   - **Descripción** (2 o 3 renglones) + fuentes + «Contenido informativo. No es recomendación de inversión.
+     Voz generada con IA.» (la licencia de la voz pide avisar que es sintética: no quitarlo).
+   - **Hashtags**: 3 a 5, con `#Shorts` y `#finanzas`.
+4. La respuesta final repite título y descripción y recuerda en una línea cómo se sube la miniatura (sección 8).
+
+Después, guardar el spec (con su bloque `miniatura`) en `publicados/AAAA-MM-DD_tema.json` y agregar el video a
+`registro.json` (son los únicos dos cambios que se suben a esta rama en una corrida normal):
 
 ```json
-{"fecha": "2026-11-21", "serie": "CONCEPTO", "tema": "interes-compuesto",
- "titulo": "USD 100 por mes durante 30 años: ¿cuánto suman?", "cifra": "116.945",
- "spec": "publicados/2026-11-21_interes-compuesto.json",
- "fuentes": ["cálculo propio: 7% anual, aportes a fin de mes"]}
+{"fecha": "2026-11-28", "serie": "HISTORIA", "tema": "corralito-250-por-semana",
+ "titulo": "USD 250 por semana: así empezó el corralito hace 25 años", "cifra": "250",
+ "miniatura": "USD 250 · POR SEMANA · ¿Y EL RESTO? · candado + banco · azul",
+ "spec": "publicados/2026-11-28_corralito-250-por-semana.json",
+ "fuentes": ["https://www.argentina.gob.ar/normativa/nacional/decreto-1570-2001-70355/texto", "..."]}
 ```
+
+`miniatura` resume texto, dibujo y fondo: sirve para no repetir dibujo ni color respecto del video anterior.
 
 ---
 
@@ -260,6 +273,72 @@ ganchos, series y duraciones retienen más, y aplicar eso al elegir el próximo 
 Las que importan en Shorts: porcentaje que **eligió ver** frente a los que deslizaron,
 **porcentaje promedio visto**, la curva de retención (dónde se van), suscriptores ganados
 por video y compartidos.
+
+---
+
+## 8. Miniatura (obligatoria en cada video)
+
+Cada Short se entrega con su miniatura vertical: `cifra-clave_AAAA-MM-DD_tema_miniatura.jpg` (9:16, 2160×3840 px, JPG:
+la medida que recomienda la ayuda de YouTube para Shorts; acepta JPG o PNG de hasta 50 MB y de 640 px de alto como mínimo).
+Tiene el mismo estilo que las miniaturas de los videos largos del canal, para que se reconozca de un vistazo.
+
+**Dónde se ve y cómo se sube.** Desde el 23/11/2026, según anunció YouTube, se puede subir una miniatura propia a los
+Shorts de cualquier canal con la cuenta verificada (antes, solo a los del Programa de socios). La ayuda oficial
+(support.google.com/youtube/answer/72431) dice que por ahora se sube solo desde la computadora:
+**YouTube Studio → Contenido → Shorts → lápiz del video → Miniatura → Subir archivo → Guardar**. Si la opción todavía no
+aparece en la cuenta, la alternativa es elegir un cuadro del video desde la app de YouTube en el celular.
+La miniatura no se ve en el feed de Shorts (ahí el video arranca solo): se ve en la pestaña Shorts del canal, en la
+búsqueda, en Inicio y en Suscripciones. Por eso el primer segundo del video sigue siendo el gancho, y la miniatura
+trabaja en todos los otros lugares. Al ser 9:16 con todo lo importante al centro, en principio también sirve de portada
+en Instagram y TikTok (sus medidas no se comprobaron).
+
+**Cómo se hace.** Se agrega un bloque `miniatura` al `spec.json` y se corre `miniatura.py` (paso final de la sección 1):
+
+```json
+"miniatura": {"etiqueta": "ARGENTINA · 2001", "prefijo": "USD", "cifra": "250", "abajo": "POR SEMANA",
+              "pregunta": "¿Y EL RESTO?", "dibujo": "candado", "dibujo2": "banco", "fondo": "azul",
+              "titulo": "USD 250 por semana: así empezó el corralito hace 25 años"}
+```
+
+| Campo | Qué es |
+|---|---|
+| `cifra` | **Obligatorio.** La cifra gigante: la misma del gancho del video. Mejor hasta 7 caracteres (`250`, `-10`, `4,3`); una larga como `116.945` queda chica: redondear. |
+| `prefijo`, `sufijo` | La unidad, en chico junto a la cifra: `USD`, `%`, `DÍAS`, `AÑOS`. |
+| `arriba`, `abajo` | Una línea corta antes o después de la cifra. Entre las dos y la cifra, **3 a 5 palabras** en total. |
+| `pregunta` | Hasta 3 palabras entre `¿` y `?`. Abre la curiosidad que el video responde. Va casi siempre. |
+| `etiqueta` | El contexto en 2 o 3 palabras: país y año, empresa, índice. |
+| `dibujo` | Uno de: `candado`, `banco`, `billete`, `moneda`, `alcancia`, `bolsa`, `tarjeta`, `sube`, `baja`, `grafico`, `calendario`, `reloj`, `documento`, `capitolio`, `casa`, `barril`, `lupa`, `lingotes`, `porcentaje`. O uno propio: `{"svg": "<path .../>"}` con formas simples en un cuadro de 200×200. |
+| `dibujo2` | Opcional: un segundo dibujo, chico, arriba a la derecha. |
+| `fondo` | `azul` (el de siempre), `violeta`, `verde` o `rojo` (caídas y alertas). |
+| `titulo` | Opcional: el título de YouTube, para verlo sobre la miniatura en la hoja de control. |
+
+Los textos salen siempre en mayúsculas: escribirlos con sus tildes. `python3 kit/miniatura.py dibujos $W` muestra todos los dibujos.
+
+**Reglas.** Salen de la guía oficial de YouTube sobre miniaturas y títulos, de los análisis de miniaturas publicados en
+2026 (vidIQ y otros; son orientativos, no datos oficiales) y de las reglas del canal:
+
+1. **Una sola idea**: una cifra gigante, pocas palabras y un dibujo. Con 3 a 5 palabras rinde mejor; con 6 o más, los
+   análisis muestran menos clics.
+2. **Se tiene que leer en chico**: en el celular la miniatura mide lo que una estampilla. Letra gruesa y nada de texto fino.
+3. **Mucho contraste**: cifra clara sobre fondo oscuro y saturado (el script exige 7:1 o más).
+4. **Miniatura y título son un par**: la miniatura suma una pregunta o un dato que el título no dice; no lo copia.
+5. **Todo lo importante al centro**: según la ayuda de YouTube, en Inicio, Explorar y Suscripciones los Shorts se
+   muestran en 4:5, y sobre el borde de abajo YouTube escribe el título. El script marca la zona segura.
+6. **Mismo estilo, distinta cada día**: se mantiene la plantilla, pero se cambian el dibujo y el fondo respecto del
+   video anterior (mirar el campo `miniatura` de `registro.json`).
+7. **Honesta**: la cifra es una que el video dice y muestra. Sin promesas ni consejos («conviene», «va a subir»), sin
+   personas, sin logos ni marcas, sin insinuar delitos. Una miniatura que promete lo que el video no cumple hace que la
+   gente se vaya enseguida, y eso le quita alcance al video; YouTube además puede rechazar miniaturas que violen sus normas.
+
+**Control (antes de entregar).** El script revisa solo la zona segura, los tamaños mínimos, que nada se pise y el
+contraste; si algo falla termina en «MINIATURA: REVISAR». Los «AVISO» (mucho texto, o una cifra que no aparece en el
+video) hay que leerlos y corregirlos. Después hay que abrir `miniatura_prueba.jpg` y mirar: (1) en el tamaño más chico se lee la cifra y se entiende el dibujo; (2) el recorte 4:5 no
+corta nada importante; (3) en gris la cifra se separa del fondo; (4) ortografía y tildes; (5) no dice nada que el video
+no diga.
+
+**Medir.** En YouTube Studio la miniatura se juzga con el «porcentaje de clics de las impresiones» de las fuentes donde
+se ve (búsqueda, páginas del canal, Inicio), no con las vistas del feed de Shorts. Según vidIQ, «Probar y comparar» no
+está disponible para Shorts: para comparar estilos, cambiar una sola cosa por vez y anotar el resultado en `aprendizajes.md`.
 
 ---
 

@@ -400,5 +400,15 @@
     }
    ]
   }
- ]
+ ],
+ "miniatura": {
+  "etiqueta": "ORO VS. NASDAQ",
+  "arriba": "ORO DESDE 1971",
+  "cifra": "x94",
+  "pregunta": "¿Y EL NASDAQ?",
+  "dibujo": "lingotes",
+  "dibujo2": "sube",
+  "fondo": "violeta",
+  "titulo": "Oro vs. Nasdaq desde 1971: x94 contra x241"
+ }
 }
