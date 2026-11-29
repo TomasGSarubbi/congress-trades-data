@@ -1,0 +1,404 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "COMPARACIÓN",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "columns",
+   "title": "DESDE FEBRERO DE 1971",
+   "max": 241.3,
+   "cues": [
+    0,
+    3
+   ],
+   "cols": [
+    {
+     "label": "ORO",
+     "sub": "USD 38,74 → 3.653",
+     "value": 94.3,
+     "display": "x94",
+     "color": "amber"
+    },
+    {
+     "label": "NASDAQ",
+     "sub": "100 → 24.129,5 puntos",
+     "value": 241.3,
+     "display": "x241",
+     "color": "mint",
+     "hl": true
+    }
+   ],
+   "lines": [
+    {
+     "tts": "El oro se multiplicó por noventa y cuatro desde mil novecientos setenta y uno.",
+     "caps": [
+      "El oro se multiplicó",
+      [
+       "*por 94*",
+       "por noventa y cuatro"
+      ],
+      [
+       "desde *1971.*",
+       "desde mil novecientos setenta y uno."
+      ]
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "El Nasdaq, por doscientos cuarenta y uno.",
+     "caps": [
+      "El Nasdaq,",
+      [
+       "*por 241.*",
+       "por doscientos cuarenta y uno."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿SUBIERON\nSIEMPRE?",
+   "answer": "NO",
+   "answerCue": 2,
+   "lines": [
+    {
+     "tts": "Pero ¿subieron siempre? No.",
+     "caps": [
+      "Pero ¿subieron",
+      "*siempre?*",
+      "*No.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "title": "ORO: PROMEDIO DE CADA ENERO",
+   "hero": {
+    "text": "28",
+    "sub": "AÑOS DE ESPERA",
+    "color": "amber",
+    "cue": 3
+   },
+   "yMin": 0,
+   "yMax": 980,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": "0"
+    },
+    {
+     "v": 300,
+     "label": "300"
+    },
+    {
+     "v": 600,
+     "label": "600"
+    },
+    {
+     "v": 900,
+     "label": "900"
+    }
+   ],
+   "xTicks": [
+    {
+     "i": 0,
+     "label": "1980"
+    },
+    {
+     "i": 10,
+     "label": "1990"
+    },
+    {
+     "i": 20,
+     "label": "2000"
+    },
+    {
+     "i": 28,
+     "label": "2008"
+    }
+   ],
+   "series": [
+    {
+     "color": "soft",
+     "width": 5,
+     "dash": "6 16",
+     "area": false,
+     "values": [
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31,
+      675.31
+     ]
+    },
+    {
+     "color": "amber",
+     "values": [
+      675.31,
+      557.39,
+      384.14,
+      481.29,
+      370.89,
+      302.79,
+      347.48,
+      408.26,
+      476.58,
+      404.01,
+      410.11,
+      383.64,
+      354.45,
+      329.01,
+      386.88,
+      378.55,
+      399.45,
+      355.11,
+      297.49,
+      287.08,
+      284.32,
+      265.49,
+      281.51,
+      356.86,
+      413.79,
+      424.03,
+      549.86,
+      631.17,
+      889.6
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "i": 0,
+     "s": 1,
+     "label": "USD 675",
+     "color": "white"
+    },
+    {
+     "i": 21,
+     "s": 1,
+     "label": "USD 265",
+     "color": "coral",
+     "pos": "below",
+     "cue": 6
+    },
+    {
+     "i": 28,
+     "s": 1,
+     "label": "USD 890",
+     "color": "amber"
+    }
+   ],
+   "drawCue": 0,
+   "drawDur": 4.8,
+   "lines": [
+    {
+     "tts": "El oro marcó un récord en enero de mil novecientos ochenta.",
+     "caps": [
+      "El oro marcó",
+      "un *récord*",
+      [
+       "en enero de *1980.*",
+       "en enero de mil novecientos ochenta."
+      ]
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "Tardó veintiocho años en superarlo. En el camino perdió más de la mitad.",
+     "caps": [
+      [
+       "Tardó *28 años*",
+       "Tardó veintiocho años"
+      ],
+      "en superarlo.",
+      "En el camino perdió",
+      "*más de la mitad.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "NASDAQ: DE RÉCORD A RÉCORD",
+   "top": 400,
+   "gap": 250,
+   "cues": [
+    0,
+    1,
+    4
+   ],
+   "nodes": [
+    {
+     "chip": "2000",
+     "text": "Marzo: récord de 5.048",
+     "color": "amber"
+    },
+    {
+     "chip": "2002",
+     "text": "Octubre: 1.114, 78% menos",
+     "color": "coral"
+    },
+    {
+     "chip": "2015",
+     "text": "Abril: nuevo récord, 5.056",
+     "color": "mint"
+    }
+   ],
+   "foot": "Nasdaq Composite, en puntos: cierres del 10/3/2000, 9/10/2002 y 23/4/2015, según Associated Press.",
+   "lines": [
+    {
+     "tts": "El Nasdaq perdió setenta y ocho por ciento tras su récord del dos mil.",
+     "caps": [
+      "El Nasdaq perdió",
+      [
+       "*78%*",
+       "setenta y ocho por ciento"
+      ],
+      "tras su récord",
+      [
+       "del *2000.*",
+       "del dos mil."
+      ]
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "Tardó quince años en recuperarlo.",
+     "caps": [
+      [
+       "Tardó *15 años*",
+       "Tardó quince años"
+      ],
+      "en recuperarlo."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "AÑOS PARA SUPERAR SU RÉCORD",
+   "max": 28,
+   "cues": [
+    0,
+    1
+   ],
+   "rows": [
+    {
+     "label": "ORO",
+     "sub": "enero de 1980 → enero de 2008",
+     "value": 28,
+     "display": "28 AÑOS",
+     "color": "amber"
+    },
+    {
+     "label": "NASDAQ",
+     "sub": "marzo de 2000 → abril de 2015",
+     "value": 15,
+     "display": "15 AÑOS",
+     "color": "mint"
+    }
+   ],
+   "foot": "Récord del oro: USD 850 la onza el 21/1/1980, superado el 2/1/2008. Fuentes: USGS y AFP.",
+   "lines": [
+    {
+     "tts": "Veintiocho años de espera, contra quince años.",
+     "caps": [
+      [
+       "*28 años* de espera,",
+       "Veintiocho años de espera,"
+      ],
+      [
+       "contra *15 años.*",
+       "contra quince años."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "ORO Y NASDAQ",
+   "left": "LARGO PLAZO",
+   "op": "≠",
+   "right": "LÍNEA RECTA",
+   "leftCue": 0,
+   "kickerCue": 0,
+   "opCue": 2,
+   "rightCue": 3,
+   "foot": "En dólares corrientes, sin ajustar por inflación; el índice no incluye dividendos. El pasado no garantiza resultados futuros.",
+   "lines": [
+    {
+     "tts": "A largo plazo, los dos subieron.",
+     "caps": [
+      "A *largo plazo,*",
+      "los dos subieron."
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Pero nunca en línea recta.",
+     "caps": [
+      "Pero nunca",
+      "en *línea recta.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: Banco Mundial, Nasdaq (FRED), USGS, AP y AFP. Oro al contado y Nasdaq al cierre del 27/11/2026. Índice sin dividendos. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ]
+}

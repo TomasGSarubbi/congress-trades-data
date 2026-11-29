@@ -180,5 +180,38 @@
    "no se pudo abrir: la serie diaria del tipo de cambio de referencia del BCRA (com3500.xls, archivo binario; el 3,87 sale del boletín del BCRA) ni el texto de la Resolución 668/2002 en argentina.gob.ar (error del servidor; la fecha sale de los dos documentos del BCRA). Los textos se leyeron con la herramienta de lectura web, en citas cortas, no como imagen del PDF. No se usó en el video: el monto de la caída de depósitos, las excepciones del Decreto 1606/2001, el bono opcional ni los fallos judiciales posteriores"
   ],
   "spec": "publicados/2026-11-28_corralito-250-por-semana.json"
+ },
+ {
+  "fecha": "2026-11-29",
+  "serie": "COMPARACIÓN",
+  "tema": "oro-vs-acciones-nasdaq",
+  "titulo": "Oro vs. Nasdaq desde 1971: x94 contra x241",
+  "cifra": "x94 vs. x241",
+  "fuentes": [
+   "https://thedocs.worldbank.org/en/doc/386771467756369668-0050022016/render/CMOHistoricalDataMonthly.pdf",
+   "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-November-2026.pdf",
+   "https://fred.stlouisfed.org/series/NASDAQCOM",
+   "https://indexes-qc.nasdaqomx.com/docs/methodology_COMP.pdf",
+   "https://www.yakimaherald.com/news/nation_and_world/business/how-major-us-stock-indexes-fared-friday-11-27-2026/article_4ad4d97d-b938-5a61-8074-29a771900989.html",
+   "https://www.foxbusiness.com/markets/milestones-for-the-nasdaq-composite",
+   "https://www.startribune.com/nasdaq-composite-index-closes-at-a-record-high-of-5-056-beating-mark-set-15-years-ago/301114381/",
+   "https://apps.usgs.gov/minerals-information-archives/gold/mis-200711-gold.pdf",
+   "https://www.dawn.com/news/282812",
+   "https://financefeeds.com/gold-price-today-3653-sunday-week-ahead-6-percent-november-loss-payrolls-4-december-bull-3742-bear-3567/",
+   "https://www.aol.com/articles/gold-price-today-gold-rises-110926000.html",
+   "https://www.kitco.com/news/off-the-wire/2026-11-27/gold-pares-gains-fed-hike-risks-linger-eyes-first-weekly-rise-three",
+   "Banco Mundial, «World Bank Commodity Price Data (The Pink Sheet)», precios mensuales en dólares nominales, edición «Updated on July 05, 2016», columna Gold ($/troy oz), leída el 29/11/2026 como texto del PDF, en ventanas (dos lecturas independientes coincidieron en febrero de 1971 y en todos los eneros de 1980 a 2016): febrero de 1971 = 38,74; eneros de 1980 a 2008 = 675,31 · 557,39 · 384,14 · 481,29 · 370,89 · 302,79 · 347,48 · 408,26 · 476,58 · 404,01 · 410,11 · 383,64 · 354,45 · 329,01 · 386,88 · 378,55 · 399,45 · 355,11 · 297,49 · 287,08 · 284,32 · 265,49 · 281,51 · 356,86 · 413,79 · 424,03 · 549,86 · 631,17 · 889,60; julio de 1999 = 256,08; mayo de 2006 = 675,39. No se leyó la nota que define la serie en esa edición ni se vio el PDF como imagen",
+   "Banco Mundial, Pink Sheet del 03/11/2026 (texto del PDF), leído el 29/11/2026: oro, promedio de octubre de 2026 = 4.105; septiembre = 4.319; agosto = 4.411; año 2025 = 3.442; la serie se define como «Gold, spot average of daily rates». Es el último promedio mensual oficial; no se usó en el video, que toma el precio del 27/11/2026",
+   "Oro el 27/11/2026, precio al contado al cierre de Nueva York: FinanceFeeds (29/11/2026) cita a Jiji Press (3.653,43 a las 16:50 de Nueva York) y a Kitco (3.653,00); USA Today en AOL, con datos de Alpha Vantage: 3.654,04 a las 16:00 ET (cierre anterior 3.567,72). Reuters en Kitco: 3.635,81 a las 9:34 ET del mismo día. No es un precio oficial: las tablas históricas del precio de referencia de LBMA exigen registro desde noviembre de 2025 (aviso de LBMA del 12/11/2025, leído hoy) y no se abrieron",
+   "Nasdaq Composite: FRED, serie NASDAQCOM (fuente Nasdaq, Inc.; unidades «Index Feb 5, 1971=100»; cierre diario), leída el 29/11/2026: 25/11/2026 = 23.585,80; 24/11 = 23.733,54; 23/11 = 24.089,56; 20/11 = 22.617,73 (FRED todavía no traía el 27/11). Metodología de Nasdaq (documento de enero de 2012): «The Index began on February 5, 1971 at a Base Value of 100.00»; el índice de precios (COMP) se calcula sin contar los dividendos en efectivo",
+   "AP, «How major US stock indexes fared Friday 11/27/2026», leída en la copia del Yakima Herald: el Nasdaq Composite subió 543,70 puntos (2,3%) a 24.129,50; en la semana, +1.511,77 (6,7%); en el año, +887,51 (3,8%). Coincide con FRED: 23.585,80 + 543,70 = 24.129,50",
+   "AP, «Milestones for the Nasdaq composite» (23/04/2015, copia de Fox Business): 10/03/2000, cierre récord de 5.048; 09/10/2002, 1.114, el más bajo tras la caída de las puntocom; 23/04/2015, récord de 5.056, por encima del de marzo de 2000. AP en Star Tribune (23/04/2015): «beating mark set 15 years ago». Son cifras redondeadas por AP: no se pudo abrir la serie diaria completa de FRED",
+   "USGS, Mineral Industry Surveys, «Gold in November 2007» (junio de 2008): el precio de Engelhard llegó a USD 843,18 el 8 de noviembre de 2007, «the highest price since the alltime-high price of $850 per troy ounce on January 21, 1980». AFP en Dawn (03/01/2008, despacho de Londres del 2 de enero): el oro llegó a 859,20 dólares, «beating its previous highest level set 28 years ago» (850 dólares el 21/01/1980)",
+   "cálculo propio del 29/11/2026, con código: oro 3.653,43 / 38,74 = 94,31 (con 3.653,00 da 94,30; con 3.654,04, 94,32; con 3.635,81, 93,85); Nasdaq 24.129,50 / 100 = 241,29; del 21/01/1980 al 02/01/2008 hay 10.208 días = 27,95 años («28 años»); del 10/03/2000 al 23/04/2015, 5.522 días = 15,12 años; 1.114 / 5.048 − 1 = −77,9%; enero de 2001 contra enero de 1980 = −60,7% y julio de 1999 = −62,1% («perdió más de la mitad»); promedios anuales del oro con los meses leídos: 1971 = 40,80; 1980 = 607,86; 2006 = 604,34; 2007 = 696,72 (no se usaron en el video)",
+   "el gráfico de línea usa el promedio de cada enero (Banco Mundial): ningún enero de 1981 a 2007 supera al de 1980. El promedio mensual de mayo de 2006 (675,39) pasa al de enero de 1980 (675,31) por 8 centavos: por eso los «28 años» se miden con el récord diario (USGS y AFP) y con los eneros, no con promedios mensuales",
+   "comparación en dólares corrientes, sin ajustar por inflación. Como «acciones» se usó el Nasdaq Composite, que es un índice de precios (sin dividendos): es el índice de acciones con historia oficial abierta desde 1971 y nació ese año; se aclara en pantalla. No se afirmó nada sobre quién iba adelante en fechas intermedias, porque eso sí depende de los dividendos",
+   "no se pudo abrir: el Excel actual de precios mensuales del Banco Mundial ni el informe del USGS «Metal Prices in the United States Through 2010» (la herramienta de lectura pide un permiso que nadie puede dar en una corrida sin usuario: solo abre direcciones que devuelve la búsqueda web); el sitio de estadísticas del BCRP y la nota original de Jiji Press (robots.txt). FRED, LBMA y Bundesbank no se pueden descargar con curl desde la sesión (el proxy los rechaza)"
+  ],
+  "spec": "publicados/2026-11-29_oro-vs-acciones-nasdaq.json"
  }
 ]
