@@ -215,5 +215,45 @@
    "no se pudo abrir: el Excel actual de precios mensuales del Banco Mundial ni el informe del USGS «Metal Prices in the United States Through 2010» (la herramienta de lectura pide un permiso que nadie puede dar en una corrida sin usuario: solo abre direcciones que devuelve la búsqueda web); el sitio de estadísticas del BCRP y la nota original de Jiji Press (robots.txt). FRED, LBMA y Bundesbank no se pueden descargar con curl desde la sesión (el proxy los rechaza)"
   ],
   "spec": "publicados/2026-11-29_oro-vs-acciones-nasdaq.json"
+ },
+ {
+  "fecha": "2026-11-30",
+  "serie": "MERCADOS",
+  "tema": "nvidia-31-por-ciento-en-un-dia",
+  "titulo": "Nvidia subió 31% en un día y sumó USD 950.000 millones",
+  "cifra": "+31%",
+  "miniatura": "NVIDIA · 23 NOV. 2026 · +31% · EN UN DÍA · ¿QUÉ PASÓ? · chip con flecha hacia arriba (dibujo propio), sin segundo dibujo · verde",
+  "fuentes": [
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nvda-20261122.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm",
+   "https://stockanalysis.com/stocks/nvda/history/",
+   "https://www.investing.com/equities/nvidia-corp-historical-data",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html",
+   "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213053319.html",
+   "https://fred.stlouisfed.org/series/SP500?cid=32255",
+   "https://finance.yahoo.com/markets/stocks/articles/microsoft-set-record-one-day-194111444.html",
+   "https://longbridge.com/en/news/306536767",
+   "https://www.tradingandinvestmentnews.co.uk/nasdaq-best-day-history-nvidia/",
+   "https://247wallst.com/investing/2026/11/23/jensen-huangs-return-just-gave-nvidia-the-biggest-one-day-dollar-gain-in-stock-market-history-and-history-says-this-is-what-comes-next/",
+   "https://admiralmarkets.com/analytics/traders-blog/why-is-nvidia-stock-up-jensen-huang-reinstated-ceo",
+   "https://www.sentisight.ai/nvidia-950-billion-day-huang-return-numbers/",
+   "https://theglassdesk.substack.com/p/weekly-market-review-nov-27-2026",
+   "https://fortune.com/2026/11/23/wall-street-1-trillion-jensen-huang-nvidia-stock-market-cap/",
+   "Nvidia Corp., formulario 8-K con fecha de informe 22/11/2026 (firmado el 23/11/2026) y su anexo 99.1, el comunicado «NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director» (Santa Clara, 23/11/2026), leídos en la SEC el 30/11/2026: el directorio lo restituyó como presidente, director ejecutivo y miembro del directorio, con efecto inmediato y por voto unánime; Colette Kress sigue como directora financiera. El comunicado menciona además una investigación independiente que sigue en curso, un nuevo comité de seguridad nacional y control de exportaciones y la cooperación con investigaciones del gobierno: nada de eso se usó en el video",
+   "Nvidia Corp., formulario 8-K con fecha de informe 11/11/2026 (firmado el 12/11/2026) y su anexo 99.1, el comunicado «NVIDIA Announces CEO Transition» (12/11/2026), leídos en la SEC: el directorio aceptó el 11/11/2026 la renuncia de Jensen (Jen-Hsun) Huang como presidente, director ejecutivo y miembro del directorio, con efecto inmediato; Colette Kress quedó como directora ejecutiva interina. En el video las fechas son las de los dos comunicados (12/11 y 23/11): 11 días entre uno y otro, igual que entre las dos decisiones del directorio (11/11 y 22/11)",
+   "Nvidia, formulario 10-Q del trimestre al 26/07/2026, portada leída en la SEC: «The number of shares of common stock, $0.001 par value, outstanding as of August 21, 2026, was 24.1 billion». Es el último 10-Q que devolvió la búsqueda (el del trimestre a octubre no apareció); el documento llegó truncado después del estado de resultados",
+   "Acción de Nvidia (NVDA), cierres diarios del 01/10 al 27/11/2026 (41 ruedas), tabla de StockAnalysis (fuente declarada: S&P Global Market Intelligence; actualizada el 27/11/2026), leída el 30/11/2026: 06/10 = 239,24 (récord de cierre); 11/11 = 173,73; 12/11 = 166,19; 20/11 = 125,53; 23/11 = 165,05 (+31,48%); 24/11 = 155,38; 25/11 = 149,30; 27/11 = 150,49. Las 41 variaciones diarias publicadas coinciden con las recalculadas. Segunda fuente: Investing.com (tabla del 28/09 al 26/10/2026) coincide en los 17 cierres del 01/10 al 23/10 (su fila del 26/10 es una captura durante la rueda: 215,42 contra 216,00). The Glass Desk (27/11/2026), Admirals (24/11/2026), 24/7 Wall St. (23/11/2026) y Trading and Investment News (24/11/2026) repiten 125,53, 165,05 (+31,48%), 150,49 y el récord de cierre de 239,24 del 06/10/2026. No se abrió una tabla del propio Nasdaq",
+   "cálculo propio del 30/11/2026, con código: 165,05 / 125,53 − 1 = +31,483%; (165,05 − 125,53) × 24.100 millones de acciones = USD 952.400 millones (de 950.500 a 954.400 con 24.050 a 24.150 millones de acciones), que en el video se dice «unos 950.000 millones»; 950 / 450 = 2,11; 150,49 / 239,24 − 1 = −37,10%; 239,24 / 150,49 − 1 = +58,97%; del 12/11 al 23/11/2026, 11 días. No se usaron: 20/11 contra el récord = −47,5%; semana de Nvidia = +19,9%",
+   "récord de valor en un día: MarketWatch (Joseph Adinolfi, 23/11/2026; leído en la copia de Longbridge, texto parcial): «the biggest single-day gain for any stock in the history of the U.S. market», casi USD 950.000 millones, y «Nvidia hasn't seen a gain of 30% or more in a day since 2003»; Trading and Investment News (24/11/2026), que cita a Investopedia: «Nvidia added about $950 billion in market value, a one-day record»; 24/7 Wall St. (23/11/2026): mayor ganancia en dólares en un día para una empresa y mayor alza porcentual de la acción desde mayo de 2003; SentiSight (26/11/2026): Kiplinger calculó USD 954.000 millones. No es una estadística oficial",
+   "récord anterior: Reuters, «Microsoft sets record with near $450 billion single-day gain in market value» (30/07/2026, copia de Yahoo Finance): «the largest one-day gain on record for a company, according to LSEG data»; superó el de Nvidia, USD 441.000 millones el 09/04/2025",
+   "índices: AP, «How major US stock indexes fared Friday 11/27/2026» (copia de Yahoo Finance): S&P 500 +114,71 (1,6%) a 7.297,49 y en la semana +387,10 (5,6%), «its biggest since April of 2025»; Dow Jones +591,99 (1,2%) a 50.774,94 y en la semana +2.627,61 (5,5%); Nasdaq +543,70 (2,3%) a 24.129,50 y en la semana +1.511,77 (6,7%). AP, «How major US stock indexes fared Monday 11/23/2026»: «Nvidia led a thunderous rally on Wall Street following the surprise return of Jensen Huang as its CEO»; S&P 500 +326,78 (4,7%) a 7.237,17. FRED, serie SP500 (S&P Dow Jones Indices), actualizada el 27/11/2026: 20/11 = 6.910,39; 23/11 = 7.237,17; 24/11 = 7.201,09; 25/11 = 7.182,78 (todavía no traía el 27/11; 7.182,78 + 114,71 = 7.297,49). Cálculo propio, cierre a cierre: S&P 500 +5,602%; Dow Jones +5,457% (desde 48.147,33); Nasdaq +6,684% (desde 22.617,73)",
+   "sin cálculo propio: «mejor semana desde abril de 2025» (lo dice AP; no se pudo abrir la serie diaria completa del S&P 500 para repasar todas las semanas) y los récords históricos de valor (MarketWatch, Investopedia y Reuters con datos de LSEG)",
+   "criterio editorial: el video cuenta solo los hechos societarios de los dos formularios 8-K (renuncia y regreso del director ejecutivo), sin nombrar a la persona. No se usaron los motivos de la renuncia, las investigaciones en curso ni las declaraciones políticas que recogen Fortune (23/11/2026) y otros medios",
+   "no se pudo abrir: CNBC (error del sitio); NBC News y la copia del Inquirer de la crónica de AP (robots.txt); la copia de Local10 de esa crónica (llegó sin el cuerpo); la copia del Yakima Herald (la herramienta de lectura pide un permiso que nadie puede dar en una corrida sin usuario). Los textos se leyeron con la herramienta de lectura web, en citas cortas, no como imagen del PDF"
+  ],
+  "spec": "publicados/2026-11-30_nvidia-31-por-ciento-en-un-dia.json"
  }
 ]
