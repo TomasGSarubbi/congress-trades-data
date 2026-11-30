@@ -1,0 +1,254 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "question",
+   "question": "¿POR QUÉ SE\nEXTINGUIERON LOS\nDINOSAURIOS?",
+   "lines": [
+    {
+     "tts": "¿Por qué se extinguieron los dinosaurios?",
+     "caps": [
+      "¿Por qué se extinguieron",
+      "los *dinosaurios?*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA EXPLICACIÓN MÁS ACEPTADA",
+   "left": "ASTEROIDE",
+   "op": "→",
+   "right": "EXTINCIÓN",
+   "kickerCue": 0,
+   "leftCue": 2,
+   "opCue": 2,
+   "rightCue": 2,
+   "lines": [
+    {
+     "tts": "La explicación más aceptada: el impacto de un asteroide.",
+     "caps": [
+      "La explicación",
+      "más aceptada:",
+      "el impacto de un *asteroide.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "EL IMPACTO FUE HACE",
+   "value": 66,
+   "color": "amber",
+   "label": "MILLONES DE AÑOS",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "PENÍNSULA DE YUCATÁN, MÉXICO",
+     "color": "outline",
+     "cue": 1
+    }
+   ],
+   "foot": "Fuente: Museo de Historia Natural de Londres (NHM) y NSF.",
+   "lines": [
+    {
+     "tts": "Ocurrió hace sesenta y seis millones de años, en lo que hoy es México.",
+     "caps": [
+      [
+       "Ocurrió hace *66 millones* de años,",
+       "Ocurrió hace sesenta y seis millones de años,"
+      ],
+      "en lo que hoy es *México.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "LA ROCA Y SU CRÁTER",
+   "max": 150,
+   "cues": [
+    0,
+    1
+   ],
+   "rows": [
+    {
+     "label": "ASTEROIDE",
+     "sub": "ancho estimado: entre 10 y 15 km",
+     "value": 10,
+     "display": "10 KM",
+     "color": "coral"
+    },
+    {
+     "label": "CRÁTER",
+     "sub": "Chicxulub, diámetro",
+     "value": 150,
+     "display": "150 KM",
+     "color": "amber"
+    }
+   ],
+   "foot": "Fuente: Museo de Historia Natural de Londres (NHM).",
+   "lines": [
+    {
+     "tts": "La roca medía unos diez kilómetros de ancho y dejó un cráter de ciento cincuenta.",
+     "caps": [
+      [
+       "La roca medía unos *10 km* de ancho",
+       "La roca medía unos diez kilómetros de ancho"
+      ],
+      [
+       "y dejó un cráter de *150 km.*",
+       "y dejó un cráter de ciento cincuenta."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "DESPUÉS DEL IMPACTO",
+   "cues": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Polvo y hollín en el aire",
+     "color": "soft"
+    },
+    {
+     "chip": "2",
+     "text": "Llega menos luz del Sol",
+     "color": "amber"
+    },
+    {
+     "chip": "3",
+     "text": "Las plantas crecen menos",
+     "color": "mint"
+    },
+    {
+     "chip": "4",
+     "text": "Cae la cadena alimentaria",
+     "color": "coral"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "El polvo cubrió el planeta, llegó menos luz del Sol, las plantas crecieron menos y la cadena alimentaria se derrumbó.",
+     "caps": [
+      "El *polvo* cubrió el planeta,",
+      "llegó *menos luz* del Sol,",
+      "las plantas crecieron menos",
+      "y la cadena alimentaria se derrumbó."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "ANIMALES DE LA TIERRA",
+   "center": {
+    "big": "75%",
+    "small": "DESAPARECIÓ"
+   },
+   "parts": [
+    {
+     "label": "Desaparecieron",
+     "value": 75,
+     "color": "coral",
+     "cue": 0
+    },
+    {
+     "label": "Sobrevivieron",
+     "value": 25,
+     "color": "mint",
+     "cue": 1
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Desapareció cerca del setenta y cinco por ciento de los animales.",
+     "caps": [
+      [
+       "Desapareció cerca del *75%*",
+       "Desapareció cerca del setenta y cinco por ciento"
+      ],
+      "de los animales."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "EL DATO QUE SORPRENDE",
+   "left": "AVES",
+   "op": "=",
+   "right": "DINOSAURIOS",
+   "kickerCue": 0,
+   "leftCue": 1,
+   "opCue": 2,
+   "rightCue": 2,
+   "foot": "Los dinosaurios no aviares se extinguieron; el linaje sobrevivió en las aves (NHM).",
+   "lines": [
+    {
+     "tts": "Pero no todos se fueron: las aves son dinosaurios que sobrevivieron.",
+     "caps": [
+      "Pero no todos se fueron:",
+      "las *aves*",
+      "son *dinosaurios*",
+      "que sobrevivieron."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: Museo de Historia Natural de Londres (NHM) y NSF. Pregunta de la lista «¿Por qué?» del Año en Búsquedas 2025 (Chile), Google. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "DINOSAURIOS",
+  "arriba": "HACE",
+  "cifra": "66",
+  "abajo": "MILLONES DE AÑOS",
+  "pregunta": "¿QUÉ PASÓ?",
+  "dibujo": {
+   "svg": "<path d='M92 78 L22 8 M70 100 L10 50 M114 62 L64 6' stroke='#F5F2EA' stroke-width='13' stroke-linecap='round'/><circle cx='126' cy='126' r='58' fill='#7A6A5C' stroke='#F5F2EA' stroke-width='9'/><circle cx='108' cy='112' r='13' fill='#54473C'/><circle cx='146' cy='140' r='17' fill='#54473C'/><circle cx='112' cy='154' r='8' fill='#54473C'/>"
+  },
+  "dibujo2": "planeta",
+  "fondo": "violeta",
+  "titulo": "¿Por qué se extinguieron los dinosaurios? En 35 segundos"
+ }
+}

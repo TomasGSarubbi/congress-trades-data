@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "fecha": "2026-11-30",
+  "serie": "¿POR QUÉ?",
+  "tema": "dinosaurios",
+  "pregunta": "¿Por qué se extinguieron los dinosaurios?",
+  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?», según BioBioChile y 24 Horas (la página oficial de Google no se pudo abrir en la sesión)",
+  "titulo": "¿Por qué se extinguieron los dinosaurios? En 35 segundos",
+  "cifra": "66",
+  "miniatura": "HACE · 66 · MILLONES DE AÑOS · ¿QUÉ PASÓ? · asteroide (propio) + planeta · violeta",
+  "spec": "publicados/2026-11-30_dinosaurios.json",
+  "fuentes": [
+   "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+   "https://www.nsf.gov/science-matters/moment-changed-world",
+   "https://www.amnh.org/explore/videos/space/how-do-we-know-asteroid-hit-earth",
+   "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
+  ]
+ }
+]
