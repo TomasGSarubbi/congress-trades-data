@@ -1,4 +1,4 @@
-"""Miniatura vertical (9:16) de un Short de Cifra Clave, con el mismo estilo que las de los videos largos:
+"""Miniatura vertical (9:16) de un Short de Pregunta Clave (mismo generador que Cifra Clave), con el mismo estilo que las de los videos largos:
 una cifra gigante, pocas palabras, una pregunta, un dibujo generico y colores de mucho contraste.
 
 Uso:
@@ -54,6 +54,17 @@ DIBUJOS = {  # dibujos genericos (sin marcas ni personas), en un cuadro de 200 x
  "lupa": f'<path d="M124 124 L176 176" stroke="{BL}" stroke-width="34" stroke-linecap="round"/><path d="M128 128 L176 176" stroke="#FF6A3D" stroke-width="18" stroke-linecap="round"/><circle cx="84" cy="84" r="58" fill="#243070" stroke="{BL}" stroke-width="16"/><path d="M52 78 a34 34 0 0 1 30 -28" fill="none" stroke="#C9D2E8" stroke-width="9" stroke-linecap="round"/>',
  "lingotes": SOMBRA.format(rx=90) + f'<path d="M20 180 L36 130 H96 L112 180 Z" fill="#FFC83D" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><path d="M92 180 L108 130 H168 L184 180 Z" fill="#FFC83D" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><path d="M56 128 L72 78 H132 L148 128 Z" fill="#FFE08A" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><path d="M48 156 H84 M120 156 H156 M84 104 H120" stroke="#9a6a00" stroke-width="8" stroke-linecap="round"/>',
  "porcentaje": f'<path d="M150 30 L50 170" stroke="{BL}" stroke-width="36" stroke-linecap="round"/><circle cx="54" cy="56" r="27" fill="none" stroke="{BL}" stroke-width="36"/><circle cx="146" cy="144" r="27" fill="none" stroke="{BL}" stroke-width="36"/><path d="M150 30 L50 170" stroke="#FFC83D" stroke-width="19" stroke-linecap="round"/><circle cx="54" cy="56" r="27" fill="none" stroke="#FFC83D" stroke-width="19"/><circle cx="146" cy="144" r="27" fill="none" stroke="#FFC83D" stroke-width="19"/>',
+ "pregunta": f'<circle cx="100" cy="100" r="88" fill="#FF6A3D" stroke="{BL}" stroke-width="9"/><path d="M70 78 a30 30 0 1 1 46 26 q-16 10 -16 28" fill="none" stroke="{BL}" stroke-width="20" stroke-linecap="round"/><circle cx="100" cy="158" r="12" fill="{BL}"/>',
+ "sol": f'<circle cx="100" cy="100" r="98" fill="#141C48" stroke="{BL}" stroke-width="9"/><path d="M100 20 V40 M100 160 V180 M20 100 H40 M160 100 H180 M44 44 L58 58 M142 142 L156 156 M156 44 L142 58 M58 142 L44 156" stroke="#FFC83D" stroke-width="13" stroke-linecap="round"/><circle cx="100" cy="100" r="44" fill="#FFC83D" stroke="{BL}" stroke-width="9"/>',
+ "planeta": f'<circle cx="100" cy="100" r="84" fill="#2F7BE0" stroke="{BL}" stroke-width="9"/><path d="M52 60 q22 -18 44 -6 q10 18 -8 30 q-10 22 -30 14 q-14 -18 -6 -38 Z M118 104 q26 -10 40 8 q-4 26 -26 36 q-18 -8 -14 -44 Z" fill="#35E0A1"/>',
+ "luna": f'<path d="M132 20 a82 82 0 1 0 48 112 a64 64 0 0 1 -48 -112 Z" fill="#FFE08A" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><circle cx="84" cy="104" r="9" fill="#E0B040"/><circle cx="108" cy="146" r="6" fill="#E0B040"/>',
+ "gota": SOMBRA.format(rx=58) + f'<path d="M100 14 C70 62 40 96 40 126 a60 60 0 0 0 120 0 C160 96 130 62 100 14 Z" fill="#4FB6FF" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><path d="M68 128 a32 32 0 0 0 24 30" fill="none" stroke="{BL}" stroke-width="9" stroke-linecap="round"/>',
+ "rayo": f'<path d="M118 8 L40 112 H92 L76 192 L162 82 H108 Z" fill="#FFC83D" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/>',
+ "foco": SOMBRA.format(rx=44) + f'<path d="M100 14 a60 60 0 0 0 -34 110 q8 8 8 22 h52 q0 -14 8 -22 a60 60 0 0 0 -34 -110 Z" fill="#FFE08A" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><rect x="74" y="146" width="52" height="32" rx="8" fill="#8792B8" stroke="{BL}" stroke-width="8"/><path d="M86 104 L100 84 L114 104" fill="none" stroke="#9a6a00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+ "corazon": f'<path d="M100 178 C40 132 14 100 14 66 a44 44 0 0 1 86 -14 a44 44 0 0 1 86 14 C186 100 160 132 100 178 Z" fill="#FF6A3D" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/>',
+ "huella": f'<ellipse cx="100" cy="134" rx="46" ry="38" fill="{BL}"/><ellipse cx="42" cy="88" rx="18" ry="24" fill="{BL}"/><ellipse cx="80" cy="52" rx="18" ry="25" fill="{BL}"/><ellipse cx="122" cy="52" rx="18" ry="25" fill="{BL}"/><ellipse cx="160" cy="88" rx="18" ry="24" fill="{BL}"/>',
+ "hoja": f'<path d="M30 170 C20 80 80 22 176 24 C178 120 120 180 30 170 Z" fill="#35E0A1" stroke="{BL}" stroke-width="9" stroke-linejoin="round"/><path d="M34 166 L140 60 M76 124 V84 M104 96 H146" fill="none" stroke="#0B5A43" stroke-width="8" stroke-linecap="round"/>',
+ "globo": f'<circle cx="100" cy="100" r="84" fill="#243070" stroke="{BL}" stroke-width="9"/><path d="M16 100 H184 M100 16 V184 M100 16 q-56 84 0 168 M100 16 q56 84 0 168 M30 58 q70 26 140 0 M30 142 q70 -26 140 0" fill="none" stroke="#C9D2E8" stroke-width="6"/>',
 }
 
 PLANTILLA = """<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
@@ -80,7 +91,7 @@ html,body{width:1080px;height:1920px;overflow:hidden}
 <svg width="0" height="0" style="position:absolute"><defs><filter id="r" filterUnits="userSpaceOnUse" x="-30" y="-30" width="260" height="260"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></defs></svg>
 <div class="abs" id="puntos"></div>
 <div class="abs" id="rays"></div>
-<div class="abs an" id="marca">CIFRA CLAVE</div>
+<div class="abs an" id="marca">__MARCA__</div>
 __ETQ__
 <div class="abs" id="col">__ARR____CIF____ABA__</div>
 __PREG__
@@ -211,7 +222,7 @@ def armar(m):
            "__ARR__": f'<div class="an" id="arr">{e("arriba")}</div>' if m.get("arriba") else "",
            "__ABA__": f'<div class="an" id="aba">{e("abajo")}</div>' if m.get("abajo") else "",
            "__PREG__": f'<div class="abs an" id="preg">{e("pregunta")}</div>' if m.get("pregunta") else "",
-           "__PREGW__": "540", "__ETQW__": "680" if m.get("dibujo2") else "900", "__DIB__": svg_de(d),
+           "__MARCA__": html.escape(str(m.get("marca") or "PREGUNTA CLAVE").strip()), "__PREGW__": "540", "__ETQW__": "680" if m.get("dibujo2") else "900", "__DIB__": svg_de(d),
            "__DIB2__": f'<svg class="abs" id="dib2" viewBox="0 0 200 200" fill="none"><g filter="url(#r)">{svg_de(m["dibujo2"])}</g></svg>' if m.get("dibujo2") else ""}
     out = PLANTILLA.replace("__CIF____ABA__", f'<div class="an" id="cif">{cif}</div>__ABA__')
     for k, v in rep.items(): out = out.replace(k, v)
@@ -248,6 +259,7 @@ def main():
     spec_path, work, out = a
     spec = json.load(open(spec_path, encoding="utf-8"))
     m = spec.get("miniatura")
+    if isinstance(m, dict) and spec.get("brand"): m.setdefault("marca", spec["brand"])   # la marca sale del spec
     E, A = check(m, spec)
     for x in A: print("AVISO:", x)
     for x in E: print("ERROR:", x)

@@ -1,17 +1,16 @@
 # Aprendizajes del canal
 
-Qué funciona y qué no en Cifra Clave, según las métricas reales. Leer antes de elegir el
-tema y el gancho de un video nuevo. Se actualiza cuando hay datos nuevos del canal
+Qué funciona y qué no en Pregunta Clave, según las métricas reales. Leer antes de elegir la
+pregunta y el gancho de un video nuevo. Se actualiza cuando hay datos nuevos del canal
 (YouTube Studio o vidIQ): anotar la fecha, el dato y la conclusión en una línea.
 
-## Punto de partida (21/11/2026, todavía sin métricas)
+## Punto de partida (29/11/2026, todavía sin métricas)
 
 Hipótesis a comprobar con los primeros 20 videos:
 
-- El gancho con una cifra en pantalla en el primer segundo retiene más que una pregunta.
-- Entre 28 y 38 segundos se ve un porcentaje mayor del video que por encima de 40.
-- Los temas con plata «de todos los días» (ahorro, inflación, tarjeta) traen más público
-  nuevo; los de mercados y Congreso traen menos gente pero más suscriptores por vista.
+- La pregunta escrita en pantalla en el primer segundo, tal como se busca, retiene más que un dato suelto.
+- Dar la respuesta corta antes del segundo 8 mejora el porcentaje visto frente a guardarla para el final.
+- Las preguntas de siempre (naturaleza, cuerpo, animales) traen público más tiempo; las de tendencia, picos cortos.
 
 ## Registro de aprendizajes
 
