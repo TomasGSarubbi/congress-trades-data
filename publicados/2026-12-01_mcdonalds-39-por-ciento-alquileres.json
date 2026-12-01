@@ -1,0 +1,250 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "EMPRESA EN CIFRAS",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "McDONALD'S · JUL.–SEP. 2026",
+   "value": 39,
+   "suffix": "%",
+   "color": "amber",
+   "label": "DE SUS INGRESOS SON ALQUILERES",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "SU MAYOR FUENTE DE INGRESOS",
+     "color": "outline",
+     "cue": 3
+    }
+   ],
+   "max": 7157,
+   "rows": [
+    {
+     "label": "Ingresos totales",
+     "value": 7157,
+     "display": "USD 7.157 millones",
+     "color": "soft",
+     "cue": 1
+    },
+    {
+     "label": "Alquileres",
+     "value": 2805,
+     "display": "USD 2.805 millones",
+     "color": "amber",
+     "cue": 3
+    }
+   ],
+   "foot": "Fuente: McDonald's, informe trimestral (formulario 10-Q) al 30/9/2026.",
+   "lines": [
+    {
+     "tts": "El treinta y nueve por ciento de los ingresos de McDonald's son alquileres.",
+     "caps": [
+      [
+       "El *39%*",
+       "El treinta y nueve por ciento"
+      ],
+      "de los ingresos",
+      "de *McDonald's*",
+      "son *alquileres.*"
+     ],
+     "gap": 0.45
+    }
+   ],
+   "countDur": 0.6
+  },
+  {
+   "type": "columns",
+   "title": "JUL.–SEP. 2026 · MILLONES DE USD",
+   "max": 2805,
+   "cues": [
+    0,
+    2
+   ],
+   "cols": [
+    {
+     "label": "Alquileres",
+     "sub": "39% del total",
+     "value": 2805,
+     "display": "2.805",
+     "color": "amber",
+     "hl": true
+    },
+    {
+     "label": "Locales propios",
+     "sub": "35% del total",
+     "value": 2480,
+     "display": "2.480",
+     "color": "soft"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "En tres meses, unos dos mil ochocientos millones de dólares: más que las ventas de sus restaurantes propios.",
+     "caps": [
+      "En *tres meses,*",
+      [
+       "unos *USD 2.800 millones:*",
+       "unos dos mil ochocientos millones de dólares:"
+      ],
+      "*más* que las ventas",
+      "de sus restaurantes propios."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "LOCALES · 30 SEP. 2026",
+   "center": {
+    "big": "46.554",
+    "small": "LOCALES"
+   },
+   "parts": [
+    {
+     "label": "De franquiciados",
+     "value": 44630,
+     "display": "44.630",
+     "color": "soft",
+     "cue": 1
+    },
+    {
+     "label": "De McDonald's",
+     "value": 1924,
+     "display": "1.924",
+     "color": "amber",
+     "cue": 4
+    }
+   ],
+   "lines": [
+    {
+     "tts": "¿Por qué? De sus más de cuarenta y seis mil locales, McDonald's opera menos de dos mil.",
+     "caps": [
+      "¿Por qué?",
+      [
+       "De sus más de *46.000*",
+       "De sus más de cuarenta y seis mil"
+      ],
+      "locales,",
+      "McDonald's opera",
+      [
+       "menos de *2.000.*",
+       "menos de dos mil."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "FRANQUICIA CONVENCIONAL",
+   "top": 400,
+   "gap": 250,
+   "cues": [
+    0,
+    3,
+    5
+   ],
+   "nodes": [
+    {
+     "chip": "44.630",
+     "text": "locales de franquiciados: 22.930 con el contrato convencional",
+     "color": "soft"
+    },
+    {
+     "chip": "LOCAL",
+     "text": "McDonald's pone el terreno y el edificio: los compra o los alquila a largo plazo",
+     "color": "amber"
+    },
+    {
+     "chip": "PAGO",
+     "text": "El franquiciado paga alquiler y regalías: un porcentaje de sus ventas",
+     "color": "mint"
+    }
+   ],
+   "foot": "Así lo describe McDonald's en su informe. El contrato fija además un alquiler mínimo.",
+   "lines": [
+    {
+     "tts": "El resto son franquicias. En el contrato convencional, McDonald's pone el terreno y el edificio, y cobra alquiler y regalías según las ventas.",
+     "caps": [
+      "El resto son",
+      "*franquicias.*",
+      "En el contrato convencional,",
+      "McDonald's pone",
+      "el *terreno* y el *edificio,*",
+      "y cobra *alquiler*",
+      "y *regalías*",
+      "según las ventas."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "merge",
+   "chip": "JUL.–SEP. 2026",
+   "kicker": "PAGOS DE FRANQUICIADOS",
+   "a": "ALQUILERES 39%",
+   "verb": "MÁS",
+   "b": "REGALÍAS 23%",
+   "result": "= 62% DE LOS INGRESOS",
+   "aCue": 0,
+   "bCue": 1,
+   "mergeDelay": 0.9,
+   "foot": "En millones de USD: 2.805 + 1.662 = 4.467, de ingresos totales por 7.157.",
+   "lines": [
+    {
+     "tts": "Alquileres y regalías suman más del sesenta por ciento de sus ingresos.",
+     "caps": [
+      "*Alquileres*",
+      "y *regalías*",
+      [
+       "suman más del *60%*",
+       "suman más del sesenta por ciento"
+      ],
+      "de sus ingresos."
+     ],
+     "gap": 0.6
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuente: McDonald's Corporation, informe trimestral (formulario 10-Q) al 30/9/2026, presentado ante la SEC el 6/11/2026. Porcentajes: cálculo propio. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "McDONALD'S · 2026",
+  "cifra": "39",
+  "sufijo": "%",
+  "abajo": "SON ALQUILERES",
+  "pregunta": "¿Y LA COMIDA?",
+  "dibujo": {
+   "svg": "<ellipse cx=\"102\" cy=\"190\" rx=\"84\" ry=\"7\" fill=\"rgba(8,10,32,.35)\"/><path d=\"M24 150 H176 V160 a22 22 0 0 1 -22 22 H46 a22 22 0 0 1 -22 -22 Z\" fill=\"#E58A2B\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"16\" y=\"122\" width=\"168\" height=\"32\" rx=\"15\" fill=\"#6B3A22\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><path d=\"M16 106 H184 V119 H152 L134 139 L116 119 H16 Z\" fill=\"#FFC83D\" stroke=\"#F5F2EA\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M14 96 H186 V104 q-14 16 -28 0 q-14 16 -28 0 q-14 16 -29 0 q-14 16 -29 0 q-14 16 -29 0 q-14 16 -29 0 Z\" fill=\"#35E0A1\" stroke=\"#F5F2EA\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M20 94 C20 44 56 16 100 16 C144 16 180 44 180 94 Z\" fill=\"#E58A2B\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"66\" cy=\"54\" rx=\"8\" ry=\"4.5\" fill=\"#F5F2EA\" transform=\"rotate(-24 66 54)\"/><ellipse cx=\"100\" cy=\"40\" rx=\"8\" ry=\"4.5\" fill=\"#F5F2EA\"/><ellipse cx=\"134\" cy=\"54\" rx=\"8\" ry=\"4.5\" fill=\"#F5F2EA\" transform=\"rotate(24 134 54)\"/><ellipse cx=\"84\" cy=\"72\" rx=\"8\" ry=\"4.5\" fill=\"#F5F2EA\" transform=\"rotate(-10 84 72)\"/><ellipse cx=\"118\" cy=\"72\" rx=\"8\" ry=\"4.5\" fill=\"#F5F2EA\" transform=\"rotate(10 118 72)\"/>"
+  },
+  "fondo": "azul",
+  "titulo": "McDonald's: el 39% de sus ingresos son alquileres"
+ }
+}
