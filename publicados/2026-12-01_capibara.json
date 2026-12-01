@@ -1,0 +1,212 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿QUÉ ES?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "question",
+   "question": "¿QUÉ ES UN\nCAPIBARA?",
+   "lines": [
+    {
+     "tts": "¿Qué es un capibara?",
+     "caps": [
+      "¿Qué es un *capibara?*"
+     ],
+     "gap": 0.9
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA RESPUESTA CORTA",
+   "left": "CAPIBARA",
+   "op": "=",
+   "right": "ROEDOR GIGANTE",
+   "kickerCue": 0,
+   "leftCue": 0,
+   "opCue": 0,
+   "rightCue": 1,
+   "foot": "Fuente: San Diego Zoo y Museo de Historia Natural de Londres (NHM).",
+   "lines": [
+    {
+     "tts": "Es el roedor más grande del mundo: un pariente del conejillo de Indias que vive en Sudamérica.",
+     "caps": [
+      "Es el roedor",
+      "*más grande* del mundo:",
+      "un pariente del conejillo de Indias",
+      "que vive en *Sudamérica.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "UN ADULTO PESA MÁS DE",
+   "value": 60,
+   "suffix": " KG",
+   "color": "amber",
+   "label": "Y ES UN ROEDOR",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "HASTA 1,3 M DE LARGO",
+     "color": "outline",
+     "cue": 1
+    }
+   ],
+   "foot": "Fuente: Museo de Historia Natural de Londres (NHM).",
+   "lines": [
+    {
+     "tts": "Un adulto pesa más de sesenta kilos y mide hasta un metro treinta de largo.",
+     "caps": [
+      [
+       "Un adulto pesa más de *60 kilos*",
+       "Un adulto pesa más de sesenta kilos"
+      ],
+      [
+       "y mide hasta *1,3 m* de largo.",
+       "y mide hasta un metro treinta de largo."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "HECHO PARA EL AGUA",
+   "cues": [
+    1,
+    2,
+    3
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Ojos, orejas y nariz arriba",
+     "color": "amber"
+    },
+    {
+     "chip": "2",
+     "text": "Nada y se sumerge",
+     "color": "soft"
+    },
+    {
+     "chip": "3",
+     "text": "Membranas entre los dedos",
+     "color": "mint"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Está hecho para el agua: tiene los ojos, las orejas y la nariz en lo alto de la cabeza, y membranas entre los dedos.",
+     "caps": [
+      "Está hecho *para el agua:*",
+      "tiene los ojos, las orejas y la nariz",
+      "en lo alto de la cabeza,",
+      "y *membranas* entre los dedos."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "EL DATO QUE SORPRENDE",
+   "value": 5,
+   "suffix": " MIN",
+   "color": "mint",
+   "label": "BAJO EL AGUA, SIN RESPIRAR",
+   "valueCue": 0,
+   "foot": "Fuente: San Diego Zoo y NHM («hasta cinco minutos»).",
+   "lines": [
+    {
+     "tts": "Puede aguantar hasta cinco minutos bajo el agua.",
+     "caps": [
+      [
+       "Puede aguantar hasta *5 minutos*",
+       "Puede aguantar hasta cinco minutos"
+      ],
+      "bajo el agua."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "PASTO QUE COME POR DÍA",
+   "max": 4,
+   "cues": [
+    0,
+    1
+   ],
+   "rows": [
+    {
+     "label": "DESDE",
+     "sub": "un adulto, por día",
+     "value": 2.7,
+     "display": "2,7 KG",
+     "color": "soft"
+    },
+    {
+     "label": "HASTA",
+     "sub": "pasto y plantas de agua",
+     "value": 3.6,
+     "display": "3,6 KG",
+     "color": "mint"
+    }
+   ],
+   "foot": "Fuente: San Diego Zoo Wildlife Alliance.",
+   "lines": [
+    {
+     "tts": "Y come sobre todo pasto: unos tres kilos por día.",
+     "caps": [
+      "Y come sobre todo *pasto:*",
+      [
+       "unos *3 kilos* por día.",
+       "unos tres kilos por día."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: San Diego Zoo Wildlife Alliance y Museo de Historia Natural de Londres (NHM). Pregunta de la lista «¿Qué es?» del Año en Búsquedas 2025 (Chile), Google. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "¿QUÉ ES?",
+  "arriba": "UN ROEDOR DE",
+  "cifra": "60",
+  "sufijo": "KG",
+  "pregunta": "¿CUÁL ES?",
+  "dibujo": "huella",
+  "dibujo2": "gota",
+  "fondo": "verde",
+  "titulo": "¿Qué es un capibara? El roedor más grande del mundo"
+ }
+}
