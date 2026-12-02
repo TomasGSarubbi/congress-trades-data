@@ -280,5 +280,26 @@
    "no se pudo abrir: el anexo 99.2 del formulario 8-K en sec.gov (la herramienta de lectura pide un permiso que nadie puede dar en una corrida sin usuario); la copia del 10-Q en last10k no trae las tablas. Los documentos se leyeron con la herramienta de lectura web, como texto y en citas cortas, no como imagen. No se usó en el video: los márgenes de las franquicias (USD 3.800 millones en el trimestre), las ventas de los franquiciados (USD 35.625 millones), las ventas comparables ni la propiedad de terrenos y edificios del informe anual"
   ],
   "spec": "publicados/2026-12-01_mcdonalds-39-por-ciento-alquileres.json"
+ },
+ {
+  "fecha": "2026-12-02",
+  "serie": "CONCEPTO",
+  "tema": "tasa-nominal-vs-real",
+  "titulo": "Tasa del 100% anual: duplicas tu dinero y compras 20% menos",
+  "cifra": "100%",
+  "miniatura": "TASA NOMINAL VS. REAL · 100% · DE INTERÉS · ¿Y LA INFLACIÓN? · billete con flecha hacia abajo (dibujo propio), sin segundo dibujo · rojo",
+  "fuentes": [
+   "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/nominal_and_real_interest_rates.es.html",
+   "https://www.bde.es/wbe/es/areas-actuacion/politica-monetaria/preguntas-frecuentes/papel-tipos-interes/tipos-de-interes-nominales-y-reales.html",
+   "https://www.banrep.gov.co/es/banrep-educa/econo-cimientos/que-es-tasa-interes-real",
+   "Banco Central Europeo, «¿Qué son los tipos de interés y cuál es la diferencia entre tipos de interés nominales y tipos de interés reales?» (25/05/2016), leído el 02/12/2026: «El tipo de interés nominal es el tipo que se contrata y se paga»; «Tipo de interés real = tipo de interés nominal - inflación»; ejemplo: 1.000 euros a un año al 2,5% dan 1.025 y, si los precios suben 3%, hacen falta 1.030 para comprar lo mismo: «el rendimiento real habrá sido del -0,5 %»",
+   "Banco de España, «Tipos de interés nominales y reales» (preguntas frecuentes), leído el 02/12/2026: «El tipo de interés real se define como el tipo de interés nominal menos la inflación»; ejemplo: 100 euros al 5% dan 105 y, con inflación del 2%, hacen falta 102; el rendimiento real «será de un 3 % (el 5 % menos el 2 % de inflación)». Son las mismas dos tasas del segundo caso del video (5% y 2%): por resta da 3%; con la fórmula exacta, 2,94%",
+   "Banco de la República (Colombia), «Econo-cimientos: ¿Qué es la tasa de interés real?» (última modificación: 02/02/2026), leído el 02/12/2026: «la tasa que vemos en los anuncios de los bancos la conocemos como la tasa de interés nominal»; «la tasa de interés real complementa esta historia al descontarle la inflación a la tasa de interés nominal»; distingue la fórmula aproximada de la «Fórmula exacta (ecuación de Fisher)» (las fórmulas están en imágenes, no en el texto) y da un ejemplo: con tasa nominal de 24% efectivo anual e inflación esperada de 8%, el costo real es «de aproximadamente 16 % anual (con la fórmula aproximada) y 14,8 % anual (cálculo con la fórmula real, que es más precisa)». Comprobado con código: 1,24 / 1,08 − 1 = 14,81%, o sea que la fórmula exacta es la división que usa el video",
+   "cálculo propio del 02/12/2026, con código y fracciones exactas. Supuestos: depósito de 1.000 (en cualquier moneda) a un año, tasa efectiva anual, sin impuestos ni comisiones; tasa real exacta = (1 + tasa nominal) / (1 + inflación) − 1. Caso A: tasa 100% e inflación 150% → el depósito llega a 2.000 y lo que costaba 1.000 pasa a costar 2.500; 2.000 / 2.500 = 80% (falta 20%, es decir 500); tasa real = −20% exacto; poder de compra de los 1.000 un año después = 800. Caso B: tasa 5% e inflación 2% → 1.050 contra 1.020; tasa real = +2,94% (en la voz, «casi tres por ciento»; en pantalla, +2,9%); poder de compra = 1.029,41 (en pantalla, 1.029). Gráfico de líneas: 13 valores, mes a mes, con tasas mensuales constantes equivalentes (5,946% el depósito y 7,935% los precios), redondeados al entero",
+   "aclaraciones: las tres fuentes dan el concepto (la tasa nominal es la que se anuncia o se contrata; la real descuenta la inflación). El BCE y el Banco de España la calculan con una resta, que es una aproximación para tasas bajas: con las tasas del ejemplo la resta daría −50% y la cuenta exacta da −20%. Por eso el video muestra la cuenta en dinero (2.000 contra 2.500) y aclara en pantalla que restar solo sirve de aproximación con tasas bajas. La comparación final mide cada tasa contra la inflación de su propia moneda (sin tipo de cambio). Todo es un ejemplo hipotético: no describe ningún país ni producto",
+   "elección del tema: miércoles = CONCEPTO. De la lista de reserva, «regla del 72» ya está hecha (25/11/2026) y «inflación y poder de compra» se salteó porque el video del 22/11/2026 (efectivo en dólares contra la inflación) trata lo mismo; se hizo el siguiente, «tasa nominal vs. tasa real»",
+   "no se pudo abrir: la página de la Reserva Federal de St. Louis sobre tasas reales (redirige a federalreserveeducation.org y la herramienta de lectura pide un permiso que nadie puede dar en una corrida sin usuario); no se usó. Las tres páginas se leyeron con la herramienta de lectura web, como texto y en citas cortas: en el BCE y el Banco de la República el cuerpo llegó primero resumido y se volvió a leer como texto"
+  ],
+  "spec": "publicados/2026-12-02_tasa-nominal-vs-real.json"
  }
 ]

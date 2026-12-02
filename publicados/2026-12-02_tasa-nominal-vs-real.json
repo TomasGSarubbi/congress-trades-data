@@ -1,0 +1,338 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "CONCEPTO",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "TASA DE INTERÉS ANUAL",
+   "value": 100,
+   "suffix": "%",
+   "color": "amber",
+   "countDur": 0.6,
+   "label": "TU DINERO SE DUPLICA",
+   "valueCue": 0,
+   "labelCue": 1,
+   "labelDelay": 0,
+   "chips": [
+    {
+     "text": "¿Y AUN ASÍ PIERDES?",
+     "color": "coral",
+     "cue": 2
+    }
+   ],
+   "max": 2000,
+   "rows": [
+    {
+     "label": "Hoy",
+     "value": 1000,
+     "display": "1.000",
+     "color": "soft",
+     "cue": 0
+    },
+    {
+     "label": "En un año",
+     "value": 2000,
+     "display": "2.000",
+     "color": "amber",
+     "cue": 1
+    }
+   ],
+   "foot": "Ejemplo hipotético: un depósito de 1.000 a un año, en cualquier moneda.",
+   "lines": [
+    {
+     "tts": "Cien por ciento de interés anual: duplicas tu dinero y aun así puedes perder.",
+     "caps": [
+      [
+       "*100%* de interés anual:",
+       "Cien por ciento de interés anual:"
+      ],
+      "duplicas tu dinero",
+      "y aun así",
+      "puedes *perder.*"
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "title": "UN AÑO, MES A MES",
+   "yMin": 0,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": "0"
+    },
+    {
+     "v": 1000,
+     "label": "1.000"
+    },
+    {
+     "v": 2000,
+     "label": "2.000"
+    }
+   ],
+   "xTicks": [
+    {
+     "i": 0,
+     "label": "Hoy"
+    },
+    {
+     "i": 6,
+     "label": "Mes 6"
+    },
+    {
+     "i": 12,
+     "label": "Mes 12"
+    }
+   ],
+   "series": [
+    {
+     "name": "Tu depósito",
+     "color": "mint",
+     "area": true,
+     "values": [
+      1000,
+      1059,
+      1122,
+      1189,
+      1260,
+      1335,
+      1414,
+      1498,
+      1587,
+      1682,
+      1782,
+      1888,
+      2000
+     ]
+    },
+    {
+     "name": "Lo que costaba 1.000",
+     "color": "coral",
+     "area": false,
+     "values": [
+      1000,
+      1079,
+      1165,
+      1257,
+      1357,
+      1465,
+      1581,
+      1707,
+      1842,
+      1988,
+      2146,
+      2316,
+      2500
+     ]
+    }
+   ],
+   "marks": [
+    {
+     "i": 12,
+     "s": 0,
+     "label": "2.000",
+     "color": "mint",
+     "pos": "below"
+    },
+    {
+     "i": 12,
+     "s": 1,
+     "label": "2.500",
+     "color": "coral",
+     "cue": 3
+    }
+   ],
+   "drawCue": 0,
+   "drawDur": 3.9,
+   "lines": [
+    {
+     "tts": "Con una inflación del ciento cincuenta por ciento, lo que costaba mil pasa a costar dos mil quinientos.",
+     "caps": [
+      [
+       "Con una inflación del *150%,*",
+       "Con una inflación del ciento cincuenta por ciento,"
+      ],
+      [
+       "lo que costaba 1.000",
+       "lo que costaba mil"
+      ],
+      "pasa a costar",
+      [
+       "*2.500.*",
+       "dos mil quinientos."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ],
+   "hero": {
+    "text": "150%",
+    "sub": "DE INFLACIÓN ANUAL",
+    "color": "coral",
+    "cue": 0
+   }
+  },
+  {
+   "type": "split",
+   "title": "LO QUE COSTABA 1.000",
+   "center": {
+    "big": "2.500",
+    "small": "CUESTA AHORA",
+    "cue": 0
+   },
+   "parts": [
+    {
+     "label": "Tu depósito",
+     "value": 2000,
+     "display": "2.000",
+     "color": "mint",
+     "cue": 0
+    },
+    {
+     "label": "Lo que falta",
+     "value": 500,
+     "display": "500",
+     "color": "coral",
+     "cue": 2
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Tienes el doble de dinero, pero compras veinte por ciento menos.",
+     "caps": [
+      "Tienes *el doble* de dinero,",
+      "pero compras",
+      [
+       "*20% menos.*",
+       "veinte por ciento menos."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "CON INFLACIÓN DEL 150%",
+   "left": "NOMINAL 100%  ",
+   "op": "↓",
+   "right": "REAL −20%   ",
+   "leftCue": 0,
+   "kickerCue": 2,
+   "opCue": 2,
+   "rightCue": 3,
+   "foot": "Tasa real = (1 + tasa nominal) ÷ (1 + inflación) − 1. Restar la inflación solo sirve de aproximación con tasas bajas.",
+   "lines": [
+    {
+     "tts": "El cien por ciento es la tasa nominal.",
+     "caps": [
+      [
+       "El *100%*",
+       "El cien por ciento"
+      ],
+      "es la tasa *nominal.*"
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "Descontada la inflación, queda la real: menos veinte por ciento.",
+     "caps": [
+      "Descontada la inflación,",
+      "queda la *real:*",
+      [
+       "*−20%.*",
+       "menos veinte por ciento."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "PODER DE COMPRA DE 1.000",
+   "max": 1029.41,
+   "cues": [
+    0,
+    2
+   ],
+   "rows": [
+    {
+     "label": "Tasa 5%",
+     "sub": "inflación 2% · real +2,9%",
+     "value": 1029.41,
+     "display": "1.029",
+     "color": "mint"
+    },
+    {
+     "label": "Tasa 100%",
+     "sub": "inflación 150% · real −20%",
+     "value": 800,
+     "display": "800",
+     "color": "coral"
+    }
+   ],
+   "foot": "Lo que compra el depósito un año después, en dinero de hoy.",
+   "lines": [
+    {
+     "tts": "Una tasa del cinco por ciento, con inflación del dos, rinde más: casi tres por ciento real.",
+     "caps": [
+      [
+       "Una tasa del *5%,*",
+       "Una tasa del cinco por ciento,"
+      ],
+      [
+       "con inflación del 2%,",
+       "con inflación del dos,"
+      ],
+      "rinde más:",
+      [
+       "casi *3% real.*",
+       "casi tres por ciento real."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Concepto de tasa real: BCE, Banco de España y Banco de la República (Colombia). Ejemplo hipotético en cualquier moneda, con tasas mensuales constantes, sin impuestos ni comisiones: cálculo propio del 2/12/2026. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "TASA NOMINAL VS. REAL",
+  "cifra": "100",
+  "sufijo": "%",
+  "abajo": "DE INTERÉS",
+  "pregunta": "¿Y LA INFLACIÓN?",
+  "dibujo": {
+   "svg": "<g transform=\"translate(-6 -24) rotate(-10 100 100)\"><rect x=\"12\" y=\"50\" width=\"176\" height=\"104\" rx=\"14\" fill=\"#35E0A1\" stroke=\"#F5F2EA\" stroke-width=\"9\"/><rect x=\"27\" y=\"65\" width=\"146\" height=\"74\" rx=\"8\" fill=\"none\" stroke=\"#0B5A43\" stroke-width=\"5\"/><circle cx=\"92\" cy=\"102\" r=\"27\" fill=\"#0B5A43\"/><g transform=\"translate(92 102) scale(.3) translate(-96 -100)\"><path d=\"M126 76 q-9 -20 -30 -20 q-28 0 -28 24 q0 20 30 26 q30 6 30 28 q0 24 -30 24 q-24 0 -32 -20 M96 40 V160\" fill=\"none\" stroke=\"#DFFBEF\" stroke-width=\"17\" stroke-linecap=\"round\"/></g></g><path d=\"M136 84 H166 V138 H190 L151 188 L112 138 H136 Z\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linejoin=\"round\"/>"
+  },
+  "fondo": "rojo",
+  "titulo": "Tasa del 100% anual: duplicas tu dinero y compras 20% menos"
+ }
+}
