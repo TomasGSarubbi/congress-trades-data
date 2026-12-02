@@ -1,0 +1,225 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿CÓMO FUNCIONA?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "question",
+   "question": "¿POR QUÉ SE\nCALIENTA EL\nCELULAR?",
+   "lines": [
+    {
+     "tts": "¿Por qué se calienta el celular?",
+     "caps": [
+      "¿Por qué se calienta",
+      "el *celular?*"
+     ],
+     "gap": 0.6
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA RESPUESTA CORTA",
+   "left": "ELECTRICIDAD",
+   "op": "→",
+   "right": "CALOR",
+   "kickerCue": 0,
+   "leftCue": 0,
+   "opCue": 2,
+   "rightCue": 2,
+   "foot": "Fuente: Universidad Drexel, Facultad de Ingeniería.",
+   "lines": [
+    {
+     "tts": "Porque la electricidad que pasa por sus circuitos se convierte en calor.",
+     "caps": [
+      "Porque la *electricidad*",
+      "que pasa por sus circuitos",
+      "se convierte en *calor.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "MÁS TRABAJO, MÁS CALOR",
+   "cues": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "El chip trabaja más",
+     "color": "soft"
+    },
+    {
+     "chip": "2",
+     "text": "Pide más corriente",
+     "color": "amber"
+    },
+    {
+     "chip": "3",
+     "text": "Se calienta más",
+     "color": "coral"
+    },
+    {
+     "chip": "4",
+     "text": "La batería, igual",
+     "color": "amber"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Cuanto más trabaja el chip, más corriente pide y más se calienta.",
+     "caps": [
+      "Cuanto más trabaja el *chip,*",
+      "más corriente pide",
+      "y *más se calienta.*"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Con la batería pasa lo mismo.",
+     "caps": [
+      "Con la *batería* pasa lo mismo."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "SIN VENTILADOR GRANDE",
+   "left": "CALOR",
+   "op": "→",
+   "right": "CARCASA",
+   "kickerCue": 0,
+   "leftCue": 2,
+   "opCue": 2,
+   "rightCue": 3,
+   "lines": [
+    {
+     "tts": "Y como no tiene lugar para un ventilador grande, el calor sale por la carcasa.",
+     "caps": [
+      "Y como no tiene lugar",
+      "para un *ventilador* grande,",
+      "el calor sale",
+      "por la *carcasa.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "A PLENO, SUS CHIPS TRABAJAN A UNOS",
+   "value": 85,
+   "suffix": " °C",
+   "color": "amber",
+   "label": "POR DENTRO, NO EN LA SUPERFICIE",
+   "valueCue": 1,
+   "chips": [
+    {
+     "text": "RANGO ACEPTADO: 80 A 85 °C",
+     "color": "outline",
+     "cue": 1
+    }
+   ],
+   "foot": "Fuente: Universidad Drexel (temperatura de trabajo aceptada para chips comerciales).",
+   "lines": [
+    {
+     "tts": "Por dentro, sus chips están pensados para trabajar a pleno a unos ochenta y cinco grados.",
+     "caps": [
+      "Por dentro, sus chips están pensados",
+      [
+       "para trabajar a unos *85 °C.*",
+       "para trabajar a pleno a unos ochenta y cinco grados."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "SE PROTEGE SOLO",
+   "cues": [
+    0,
+    1,
+    2
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Sensores miden el calor",
+     "color": "soft"
+    },
+    {
+     "chip": "2",
+     "text": "Baja la velocidad",
+     "color": "mint"
+    },
+    {
+     "chip": "3",
+     "text": "Puede apagarse",
+     "color": "coral"
+    }
+   ],
+   "foot": "Fuente: Universidad Drexel.",
+   "lines": [
+    {
+     "tts": "Si se pasa, el celular se protege solo: baja la velocidad y hasta puede apagarse.",
+     "caps": [
+      [
+       "Si se pasa, se *protege solo:*",
+       "Si se pasa, el celular se protege solo:"
+      ],
+      "baja la *velocidad*",
+      "y hasta puede apagarse."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: Universidad Drexel (Facultad de Ingeniería) y Laboratorio Nacional de Oak Ridge. Pregunta de la lista «¿Por qué?» del Año en Búsquedas 2025 (Chile), Google. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "TU CELULAR",
+  "arriba": "SUS CHIPS, A",
+  "cifra": "85",
+  "sufijo": "°C",
+  "pregunta": "¿TANTO CALOR?",
+  "dibujo": {
+   "svg": "<rect x='52' y='10' width='96' height='180' rx='18' fill='#1B2233' stroke='#F5F2EA' stroke-width='9'/><rect x='84' y='22' width='32' height='7' rx='3.5' fill='#F5F2EA'/><path d='M108 52 L78 108 H100 L90 152 L124 92 H102 Z' fill='#FFC83D'/>"
+  },
+  "dibujo2": "rayo",
+  "fondo": "rojo",
+  "titulo": "¿Por qué se calienta el celular? La respuesta en 30 segundos"
+ }
+}
