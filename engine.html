@@ -177,6 +177,18 @@ svg.ic{display:block;fill:currentColor}
 .ou-w1{top:640px;line-height:1.05}.ou-w2{top:852px;line-height:1.05;color:var(--amber)}
 .ou-tag{top:1096px;font-weight:700;font-size:46px}
 .ou-foot{left:150px;width:780px;top:1168px;text-align:center;font-weight:500;font-size:25px;line-height:1.32;color:var(--muted)}
+
+/* cta: llamados a la accion. like = corazon + flecha hacia los botones de la derecha; seguir = cartel con flecha hacia la fila del canal */
+#zona{left:0;top:0;width:1080px;height:1920px;transform-origin:0 765px}
+.cta{position:absolute;opacity:0}
+.cta svg{display:block;position:absolute;overflow:visible}
+.cta-like{left:780px;width:150px;height:266px}
+.cta-like .h{left:23px;top:0;transform-origin:50% 60%;filter:drop-shadow(0 6px 0 rgba(0,0,0,.5))}
+.cta-like .a{left:0;top:104px;filter:drop-shadow(0 6px 0 rgba(0,0,0,.5))}
+.cta-like .tx{position:absolute;left:-10px;width:170px;top:204px;text-align:center;font-size:60px;line-height:1;color:#F5F2EA;text-shadow:0 5px 0 rgba(0,0,0,.6),0 0 16px rgba(10,15,30,.95)}
+.cta-seg{left:0;width:1080px;top:1514px;height:74px;display:flex;justify-content:center}
+.cta-seg .pill{position:relative;display:flex;align-items:center;height:74px;padding:0 78px 4px 28px;border-radius:16px;background:var(--amber);color:#17120a;font-size:50px;line-height:1;white-space:nowrap;box-shadow:0 7px 0 rgba(0,0,0,.5),0 0 36px rgba(255,200,61,.35)}
+.cta-seg .a{right:24px;top:12px}
 </style>
 </head>
 <body>
@@ -190,9 +202,9 @@ svg.ic{display:block;fill:currentColor}
   <svg class="abs" id="mk" style="left:0;top:1590px;opacity:.5" width="2160" height="330"><defs><linearGradient id="mkg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC83D" stop-opacity=".34"/><stop offset="1" stop-color="#FFC83D" stop-opacity="0"/></linearGradient></defs><g id="mkgrp"><path id="mka" fill="url(#mkg)"/><path id="mkl" fill="none" stroke="#FFC83D" stroke-width="4" stroke-linejoin="round"/></g></svg>
   <div class="vig"></div>
   <div class="abs" id="brand"><i></i><span id="brandtx"></span><em id="seriestx"></em></div>
-  <div id="scenes"></div>
-  <div class="abs" id="foot"></div>
+  <div class="abs" id="zona"><div id="scenes"></div><div class="abs" id="foot"></div></div>
   <div class="abs" id="cap"><span id="capin"></span></div>
+  <div id="ctas"></div>
 </div>
 <script>
 const SPEC = /*SPEC*/;
@@ -398,7 +410,36 @@ const SC = SPEC.scenes.map(sc=>{ const el=document.createElement('div'); el.clas
   return {...sc, el, refs, C:{s:sc.start, cue:k=>cues[Math.min(Math.max(0,k),cues.length-1)]}}; });
 const LINES = SPEC.scenes.flatMap(sc=>sc.lines);
 
-function render(t){
+/* Llamados a la accion (seccion 9 del README). Una escena lleva "cta": "like" | "seguir" y "ctaCue" (el subtitulo en el que aparece).
+   like: corazon y flecha hacia la columna de botones de la derecha, a la altura "ctaY" (la del boton de like). Si a esa altura hay
+   contenido, la escena se achica hacia la izquierda mientras dura el llamado: asi la flecha no tapa nada.
+   seguir: cartel con flecha hacia abajo, debajo del subtitulo, que apunta a la fila del canal (Suscribirse / Seguir). */
+const HEART='M50 86 C14 58 4 41 4 27 C4 13 14 4 27 4 C37 4 45 9 50 18 C55 9 63 4 73 4 C86 4 96 13 96 27 C96 41 86 58 50 86 Z';
+const CTA_X=780;   /* borde izquierdo del llamado de like: el contenido tiene que quedar a su izquierda */
+function medibles(root){   /* lo que se ve en este momento: elementos con texto propio y formas (fondos, bordes, trazos) */
+  const tope=root.parentElement, T=[], F=[];
+  const ve=e=>{ for(let x=e;x&&x!==tope;x=x.parentElement){ const cs=getComputedStyle(x); if(cs.display==='none'||cs.visibility==='hidden'||+cs.opacity<.06) return false; } return true; };
+  root.querySelectorAll('*').forEach(e=>{ const cs=getComputedStyle(e), m=/rgba?\(([^)]+)\)/.exec(cs.backgroundColor), p=m?m[1].split(','):[], al=m?(p.length>3?+p[3]:1):0;
+    const forma=e instanceof SVGGeometryElement||e.tagName==='use', borde=parseFloat(cs.borderTopWidth)>0&&cs.borderTopStyle!=='none', texto=[...e.childNodes].some(n=>n.nodeType===3&&n.nodeValue.trim());
+    if(!(forma||al>.05||borde||texto)||!ve(e)) return; if(texto) T.push(e); if(forma||al>.05||borde) F.push(e); });
+  return {T,F}; }
+function bordeDerecho(T,F,y0,y1){   /* hasta donde llegan hacia la derecha, entre las alturas y0 e y1 */
+  let mx=0; const R=document.createRange(), suma=r=>{ if(r.width>1&&r.height>1&&r.bottom>y0&&r.top<y1) mx=Math.max(mx,r.right); };
+  T.forEach(e=>e.childNodes.forEach(n=>{ if(n.nodeType===3&&n.nodeValue.trim()){ R.selectNodeContents(n); for(const r of R.getClientRects()) suma(r); } }));
+  F.forEach(e=>suma(e.getBoundingClientRect())); return mx; }
+let CTAS=[];
+function drawCta(t){ let tr='none';
+  for(const c of CTAS){ if(t<c.t0-1e-6||t>c.t1+1e-6||c.t1-c.t0<.8){ c.el.style.opacity=0; continue; }
+    const d0=c.like?.26:.05, d1=c.like?.42:.24, a=eo(pr(t,c.t0+d0,.22))*(1-eo(pr(t,c.t1-d1,.2))), w=Math.sin((t-c.t0)*Math.PI*2.6);
+    if(c.like){ const s=sm(pr(t,c.t0,.3))*(1-sm(pr(t,c.t1-.26,.26))); if(c.k<1&&s>0) tr=`scale(${(1-(1-c.k)*s).toFixed(4)})`;
+      st(c.el,a,`translateX(${((1-eo(pr(t,c.t0+.26,.32)))*-34).toFixed(1)}px)`);
+      c.a.style.transform=`translateX(${(Math.max(0,w)*12-6).toFixed(1)}px)`; c.h.style.transform=`scale(${(1+.12*Math.max(0,-w)).toFixed(3)})`; }
+    else { const e=pr(t,c.t0+.05,.3); st(c.el,a,`translateY(${((1-eo(e))*26).toFixed(1)}px) scale(${(.75+.25*(e<=0?0:eb(e))).toFixed(3)})`);
+      c.a.style.transform=`translateY(${(Math.max(0,w)*7-2).toFixed(1)}px)`; } }
+  $('zona').style.transform=tr; }
+function ctaInfo(){ return CTAS.map(c=>({tipo:c.sc.cta,t0:+c.t0.toFixed(2),t1:+c.t1.toFixed(2),escala:+c.k.toFixed(3)})); }
+
+function render(t,sinCta){
   $('grid').style.transform=`translateY(${(t*14)%90}px)`; $('mkgrp').setAttribute('transform',`translate(${-((t*44)%1080)},0)`);
   let k=0; SC.forEach((sc,i)=>{ if(t>=sc.start-1e-6) k=i; });
   SC.forEach((sc,i)=>{ sc.el.style.display=i===k?'block':'none'; });
@@ -410,7 +451,20 @@ function render(t){
   const cap=$('cap'), inn=$('capin');
   if(cur){ if(cap.dataset.k!==cur.text){ inn.innerHTML=mark(cur.text); cap.dataset.k=cur.text; } const p=pr(t,cur.start-.03,.13); st(cap,first?clamp(p*2.5):1,`scale(${.93+.07*eb(p)})`); }
   else { cap.style.opacity=0; cap.dataset.k=''; }
+  if(sinCta) $('zona').style.transform='none'; else drawCta(t);
 }
+CTAS=SC.filter(sc=>sc.cta).map(sc=>{ const like=sc.cta==='like', t0=sc.C.cue(sc.ctaCue??0)+(sc.ctaDelay??0), t1=Math.min(t0+(sc.ctaDur??2.4),sc.end-.06), y=sc.ctaY??1035, el=document.createElement('div');
+  el.className='cta '+(like?'cta-like':'cta-seg'); if(like) el.style.top=(y-150)+'px';
+  el.innerHTML=like
+    ? `<svg class="h" width="104" height="96" viewBox="0 0 100 92"><path d="${HEART}" fill="#FF6A3D" stroke="#F5F2EA" stroke-width="7" stroke-linejoin="round"/></svg><svg class="a" width="150" height="92" viewBox="0 0 150 92"><path d="M7 27 H78 V7 L143 46 L78 85 V65 H7 Z" fill="#FFC83D" stroke="#0A0F1E" stroke-width="7" stroke-linejoin="round"/></svg><div class="tx an">${esc(sc.ctaText||'LIKE')}</div>`
+    : `<div class="pill an"><span>${esc(sc.ctaText||'SÍGUENOS')}</span><svg class="a" width="38" height="47" viewBox="0 0 44 54"><path d="M14 3 H30 V26 H41 L22 51 L3 26 H14 Z" fill="#17120a"/></svg></div>`;
+  $('ctas').appendChild(el); return {sc,like,t0,t1,y,el,k:1,a:q(el,'.a'),h:q(el,'.h')}; });
+/* Cuanto hay que achicar la escena para que el llamado de like no tape nada: se anota todo lo que se ve mientras dura el llamado
+   y se mide donde queda al final de la escena, con las animaciones de entrada ya terminadas. */
+CTAS.filter(c=>c.like).forEach(c=>{ const T=new Set(), F=new Set();
+  for(let i=0;i<=8;i++){ render(c.t0+(c.t1-c.t0)*i/8,true); const m=medibles($('zona')); m.T.forEach(e=>T.add(e)); m.F.forEach(e=>F.add(e)); }
+  render(c.sc.end-.04,true); const lim=CTA_X-24;   /* solo se achica si algo llega a la altura del llamado; lo de mas abajo sube al achicar, por eso tambien se mide */
+  c.k=bordeDerecho(T,F,c.y-162,c.y+126)>lim?Math.max(.74,lim/bordeDerecho(T,F,c.y-162,1320)):1; });
 render(0);
 </script>
 </body>

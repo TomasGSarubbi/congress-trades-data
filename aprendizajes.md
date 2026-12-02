@@ -13,6 +13,13 @@ Hipótesis a comprobar con los primeros 20 videos:
 - Los temas con plata «de todos los días» (ahorro, inflación, tarjeta) traen más público
   nuevo; los de mercados y Congreso traen menos gente pero más suscriptores por vista.
 
+## Cambios en prueba (todavía sin datos)
+
+- **03/12/2026 · flechas de like y de seguir.** Desde ese día cada Short lleva una flecha hacia el botón de like (hacia la
+  mitad) y un cartel «SÍGUENOS» (antes del cierre), de unos 2 segundos cada uno (sección 9 del README). Los videos hasta
+  el 02/12/2026 no las tienen: sirven de comparación. Medir «me gusta» y suscriptores ganados por cada mil vistas, y si
+  cambia el porcentaje promedio visto.
+
 ## Registro de aprendizajes
 
 _(vacío: completar con el primer corte de métricas)_

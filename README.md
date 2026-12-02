@@ -27,7 +27,7 @@ Esta rama (`shorts-kit`) es independiente del resto del repo: no toca `main` ni 
 git clone --depth 1 --single-branch -b shorts-kit https://github.com/TomasGSarubbi/congress-trades-data kit
 bash kit/setup.sh                       # termina con "LISTO"; si dice "HAY FALTANTES", frenar y avisar
 W=trabajo; mkdir -p $W
-# escribir $W/spec.json (secciones 2 a 4), con su bloque "miniatura" (sección 8)
+# escribir $W/spec.json (secciones 2 a 4), con sus dos llamados a la acción (sección 9) y su bloque "miniatura" (sección 8)
 python3 -I kit/make_audio.py $W/spec.json $W                          # voz + control: "OIDO: N de N", sin "AVISO VOZ"
 python3 kit/render.py build  kit/engine.html $W/spec.timed.json $W    # valida: 0 errores, leer los avisos
 python3 kit/render.py stills $W                                       # mirar stills/sheet.jpg (sección 5)
@@ -45,6 +45,10 @@ python3 kit/miniatura.py $W/spec.json $W cifra-clave_AAAA-MM-DD_tema_miniatura.j
 - Un solo render completo por video: los errores se cazan antes, en los cuadros de revisión.
 - La miniatura es obligatoria: ningún video se entrega sin ella. Su bloque `miniatura` se escribe en el mismo `spec.json`;
   cambiarlo no obliga a rehacer ni el audio ni el video.
+- Cada video lleva dos llamados a la acción, solo gráficos: una flecha hacia el botón de like y otra hacia el de seguir
+  (sección 9). Son dos campos en dos escenas del `spec.json`; si falta alguno, `build` lo avisa. Conviene escribirlos antes
+  de generar el audio. Moverlos después no obliga a rehacerlo: se cambian en `spec.json` y en `spec.timed.json` y se
+  corre desde `build`.
 
 ---
 
@@ -177,6 +181,7 @@ Colores disponibles en cualquier campo `color`: `amber` (destacado), `mint` (pos
 El motor ya respeta las zonas seguras de Shorts: no hay que calcular posiciones.
 `foot` (opcional en cualquier escena) pone una línea chica de fuente debajo del gráfico;
 no usarlo en `line`, `split`, `columns` ni en `stat` con `dots`, que ocupan ese lugar.
+`cta` y `ctaCue` (en dos escenas de cada video) ponen las flechas de like y de seguir: sección 9.
 
 | `type` | Qué muestra | Campos (los `…Cue` son opcionales) |
 |---|---|---|
@@ -219,6 +224,8 @@ Los archivos de `publicados/` muestran casi todas las escenas en uso real: copia
 5. La marca y la serie se ven arriba a la izquierda; el cierre tiene fuente y aviso.
 6. Duración entre 25 y 45 segundos.
 7. La voz dijo lo que dice el guion: `make_audio.py` terminó con `OIDO: N de N frases confirmadas`.
+8. Están los dos llamados (sección 9): la flecha de like hacia la mitad y el cartel de seguir antes del cierre. `stills`
+   saca un cuadro en medio de cada uno y dice cuál mirar: que se lean y que no tapen nada.
 
 Corregir y repetir hasta que esté limpio. Después del render, mirar la hoja del archivo final
 (`render.py sheet`). El audio no se puede escuchar desde la sesión, pero `make_audio.py` lo controla
@@ -339,6 +346,65 @@ no diga.
 **Medir.** En YouTube Studio la miniatura se juzga con el «porcentaje de clics de las impresiones» de las fuentes donde
 se ve (búsqueda, páginas del canal, Inicio), no con las vistas del feed de Shorts. Según vidIQ, «Probar y comparar» no
 está disponible para Shorts: para comparar estilos, cambiar una sola cosa por vez y anotar el resultado en `aprendizajes.md`.
+
+---
+
+## 9. Llamados a la acción: like y seguir (en cada video)
+
+Desde el 03/12/2026 cada Short lleva dos flechas, de unos dos segundos cada una, que invitan a dar like y a seguir el
+canal. Las pidió el dueño del canal. Son solo gráficas: la voz no las dice, así no se corta la explicación.
+
+**Cómo se ponen.** Dos escenas del `spec.json` llevan los campos `cta` y `ctaCue`:
+
+```json
+{"type": "steps", "...": "...", "cta": "like",   "ctaCue": 2},
+{"type": "merge", "...": "...", "cta": "seguir", "ctaCue": 2}
+```
+
+| Campo | Qué es |
+|---|---|
+| `cta` | `"like"`: un corazón y una flecha que apunta a la derecha, hacia el botón de «me gusta». `"seguir"`: un cartel «SÍGUENOS» con una flecha hacia abajo, hacia la fila del canal. |
+| `ctaCue` | El subtítulo de esa escena en el que aparece (0, 1, 2…, igual que los demás `…Cue`). |
+| `ctaDur` | Opcional. Cuánto dura, en segundos: 2.4 por defecto (se ve unos 2 s). Nunca pasa del final de la escena. |
+| `ctaY` | Opcional, solo para `like`: la altura a la que apunta la flecha (1035 por defecto). |
+| `ctaText` | Opcional: otro texto en lugar de «LIKE» o «SÍGUENOS». |
+
+**Dónde van.**
+- `like`: hacia la mitad del video (entre el 35% y el 60%), en una escena de 4 segundos o más, cuando ya se dijo la
+  primera cifra fuerte.
+- `seguir`: en la última escena de contenido, la anterior al cierre, cuando ya se oyó la conclusión.
+- Nunca en la primera escena (es el gancho) ni en el cierre (ahí la voz ya dice «Síguenos»). Una sola vez cada uno y con
+  3 segundos o más entre los dos.
+- Mejor que no empiecen justo cuando aparece la cifra principal de la escena: elegir un `ctaCue` anterior o posterior.
+- `build` avisa si falta alguno, si se ve menos de 2 segundos, si están pegados o si cayó en el gancho o en el cierre.
+
+**Por qué no tapan nada.** La flecha de like ocupa una franja de 150 px contra el borde derecho. Si a esa altura hay
+contenido, el motor achica la escena hacia la izquierda mientras dura el llamado (como mucho, hasta el 74% de su tamaño)
+y después la devuelve a su lugar; `stills` informa cuánto la achicó. El cartel de seguir va debajo de los subtítulos, en
+una franja que ninguna escena usa. Un video sin `cta` sale exactamente igual que antes.
+
+**Dónde están los botones (por qué las flechas apuntan ahí).** El mismo video se sube a YouTube, Instagram y TikTok, así
+que cada flecha apunta a una zona que sirve en las tres:
+- *Like.* En las tres apps está en la columna de botones del borde derecho, en la mitad de abajo de la pantalla. En
+  YouTube Shorts es el primero de la columna (el pulgar) y justo debajo está «no me gusta». En Instagram Reels el corazón
+  también es el primero. En TikTok primero está la foto del perfil con el «+» de seguir y debajo el corazón. Por eso la
+  flecha apunta a la parte de arriba de la columna (altura 1035 sobre 1920): en YouTube cae en el like y nunca en el «no me
+  gusta»; en TikTok, entre el «+» y el corazón; en Instagram, apenas arriba del corazón.
+- *Seguir.* En YouTube («Suscribirse») y en Instagram («Seguir») el botón está abajo a la izquierda, al lado del nombre
+  del canal: la flecha hacia abajo lo señala. En TikTok en ese lugar está el nombre de la cuenta (tocarlo lleva al perfil)
+  y el «+» de seguir queda a la derecha, donde apunta la flecha de like. El cartel dice «SÍGUENOS», que vale para las tres.
+- Las alturas son aproximadas. Salen del orden de los botones en cada app y de las guías de zonas seguras publicadas en
+  2026 (por ejemplo, las mediciones de la plantilla de anuncios de TikTok ubican la columna de los 840 px hacia abajo;
+  Google y Meta solo publican márgenes para anuncios). Ninguna guía da la posición exacta de cada botón y cambia un poco
+  de un teléfono a otro: no se midió sobre capturas de pantalla reales. Si el dueño del canal avisa que una flecha cae
+  corrida, se corrige con `ctaY` y se anota acá el valor nuevo.
+
+**Control.** `render.py stills` agrega un cuadro en medio de cada llamado y dice cuál mirar. Revisar que se lean, que no
+tapen texto ni cifras y que el de like no se mezcle con otra flecha de la escena (por ejemplo, el `→` de una `equation`).
+
+**Medir.** Comparar en YouTube Studio los «me gusta» y los suscriptores ganados por cada mil vistas, y el porcentaje
+promedio visto, entre los videos con flechas y los anteriores (hasta el 02/12/2026 no las tenían). Anotarlo en
+`aprendizajes.md`.
 
 ---
 

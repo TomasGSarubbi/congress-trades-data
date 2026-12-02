@@ -3,7 +3,8 @@
 Uso:
   python3 render.py build  <engine.html> <spec.timed.json> <carpeta>   -> valida el spec y escribe <carpeta>/short.html
   python3 render.py stills <carpeta> [t1 t2 ...]                       -> <carpeta>/stills/tNN.NN.jpg + sheet.jpg
-                                                                          (sin tiempos: 2 cuadros por escena, mitad y final)
+                                                                          (sin tiempos: 2 cuadros por escena, mitad y final,
+                                                                           y uno en medio de cada llamado a la accion)
   python3 render.py video  <carpeta> [s3 s5 ...]                       -> <carpeta>/scenes/sN.mp4 (todas o las nombradas)
   python3 render.py finish <carpeta> <voz.wav> <salida.mp4>            -> une escenas, agrega el audio, revisa el archivo
   python3 render.py sheet  <video.mp4> <hoja.jpg>                      -> hoja de contactos del video final (1 cuadro cada 2 s)
@@ -15,6 +16,13 @@ TYPES = {  # tipo de escena -> campos obligatorios
     "question": ["question"], "merge": ["a", "b"], "payout": ["value"], "equation": ["left", "right"],
     "bars": ["rows"], "columns": ["cols"], "steps": ["nodes"], "stat": [], "line": ["series"], "split": ["parts"], "outro": [],
 }
+CTAS = ("like", "seguir")  # llamados a la accion: campo "cta" de una escena (seccion 9 del README)
+
+def cta_ventana(s):
+    """Inicio y fin, en segundos, del llamado de una escena ya cronometrada (la misma cuenta que hace engine.html)."""
+    caps = [c for l in s["lines"] for c in l["caps"]]
+    t0 = caps[min(max(0, int(s.get("ctaCue", 0))), len(caps) - 1)]["start"] + float(s.get("ctaDelay", 0))
+    return t0, min(t0 + float(s.get("ctaDur", 2.4)), s["end"] - .06)
 
 def check(spec):
     """Devuelve (errores, avisos). Los errores frenan el build; los avisos hay que leerlos y decidir."""
@@ -48,7 +56,23 @@ def check(spec):
         for key in [k for k in s if k.endswith("Cue")]:
             if isinstance(s[key], int) and s[key] >= ncap: W.append(f"escena {i}: {key}={s[key]} pero la escena tiene {ncap} fragmentos de subtitulo (0..{ncap-1})")
         if "start" in s and s["end"] - s["start"] < 1.5: W.append(f"escena {i}: dura {s['end']-s['start']:.1f}s, muy corta para leerla")
+        if s.get("cta") is not None:
+            if s["cta"] not in CTAS: E.append(f"escena {i}: 'cta' desconocido {s['cta']!r} (validos: {', '.join(CTAS)})")
+            else:
+                if ty == "outro": W.append(f"escena {i}: el cierre no lleva 'cta' (ahi la voz ya dice «Síguenos»): pasarlo a una escena anterior")
+                if i == 1: W.append(f"escena {i}: la primera escena es el gancho: el llamado '{s['cta']}' va mas adelante")
+                if not isinstance(s.get("ctaCue", 0), int): E.append(f"escena {i}: 'ctaCue' tiene que ser el numero de un subtitulo de la escena (0, 1, 2...)")
+                elif "start" in s:
+                    a, b = cta_ventana(s)
+                    if b - a < 1.9: W.append(f"escena {i}: el llamado '{s['cta']}' queda {b-a:.1f}s en pantalla (hacen falta unos 2): adelantar 'ctaCue' o pasarlo a una escena mas larga")
+                if s["cta"] == "like" and not 950 <= s.get("ctaY", 1035) <= 1120: W.append(f"escena {i}: 'ctaY'={s['ctaY']} queda lejos del boton de like (entre 950 y 1120; por defecto 1035)")
     if sc and sc[-1].get("type") != "outro": W.append("la ultima escena no es 'outro' (falta cierre con marca y aviso legal)")
+    puestos = [s.get("cta") for s in sc if s.get("cta") in CTAS]
+    for c in CTAS:
+        if puestos.count(c) == 0: W.append(f"falta el llamado '{c}': cada video lleva una flecha de like y una de seguir (seccion 9 del README)")
+        elif puestos.count(c) > 1: W.append(f"el llamado '{c}' esta {puestos.count(c)} veces: va una sola vez por video")
+    vent = sorted(cta_ventana(s) for s in sc if s.get("cta") in CTAS and "start" in s and isinstance(s.get("ctaCue", 0), int) and s.get("lines"))
+    if len(vent) > 1 and min(b[0] - a[1] for a, b in zip(vent, vent[1:])) < 3: W.append("los llamados quedan a menos de 3 s uno del otro: separarlos (like hacia la mitad, seguir cerca del final)")
     tot = spec.get("total")
     if tot is not None and not 18 <= tot <= 58: W.append(f"duracion {tot:.1f}s fuera del rango recomendado 25-45s (maximo 58)")
     return E, W
@@ -83,8 +107,10 @@ if cmd == "build":
     html = open(engine, encoding="utf-8").read().replace("/*SPEC*/", json.dumps(spec, ensure_ascii=False))
     os.makedirs(work, exist_ok=True)
     open(work + "/short.html", "w", encoding="utf-8").write(html)
-    json.dump({"fps": spec["fps"], "frames": spec["frames"], "total": spec["frames_total"]}, open(work + "/scenes.json", "w"))
+    ctas = [[round(a, 2), round(b, 2), s["cta"], i] for i, s in enumerate(spec["scenes"], 1) if s.get("cta") in CTAS for a, b in [cta_ventana(s)]]
+    json.dump({"fps": spec["fps"], "frames": spec["frames"], "total": spec["frames_total"], "cta": ctas}, open(work + "/scenes.json", "w"))
     print("short.html listo |", len(spec["scenes"]), "escenas |", spec["frames_total"], "cuadros |", round(spec["total"], 1), "s |", len(W), "aviso(s)")
+    for a, b, c, i in ctas: print(f"llamado '{c}': escena {i}, de {a:.1f} a {b:.1f} s")
 
 elif cmd == "stills":
     from playwright.sync_api import sync_playwright
@@ -92,13 +118,18 @@ elif cmd == "stills":
     if not times:
         S = json.load(open(work + "/scenes.json")); fps = S["fps"]; b = S["frames"] + [S["total"]]
         for i in range(len(b) - 1): times += [round((b[i] + (b[i + 1] - b[i]) * 0.45) / fps, 2), round((b[i + 1] - 4) / fps, 2)]
+        times = sorted(set(times + [round(a + (z - a) * .55, 2) for a, z, *_ in S.get("cta", [])]))   # un cuadro en medio de cada llamado
     os.makedirs(work + "/stills", exist_ok=True)
     for f in os.listdir(work + "/stills"): os.remove(work + "/stills/" + f)
     with sync_playwright() as p:
         b, pg = chrome(p); open_page(pg, work)
         for t in times:
             pg.evaluate(f"render({t})"); pg.screenshot(path=f"{work}/stills/t{t:05.2f}.jpg", type="jpeg", quality=90)
+        llamados = pg.evaluate("typeof ctaInfo === 'function' ? ctaInfo() : []")
         b.close()
+    for c in llamados:
+        nota = "" if c["escala"] >= 1 else f" | la escena se achica al {c['escala']*100:.0f}% para dejarle lugar" + (" (es el minimo: mirar que no tape nada)" if c["escala"] <= .745 else "")
+        print(f"llamado '{c['tipo']}': {c['t0']:.2f}-{c['t1']:.2f} s{nota} -> mirar el cuadro t{c['t0'] + (c['t1'] - c['t0']) * .55:05.2f}.jpg")
     cols = min(len(times), 8); rows = -(-len(times) // cols)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-pattern_type", "glob", "-i", work + "/stills/t*.jpg", "-vf", f"scale=380:-1,tile={cols}x{rows}:padding=6:color=white", "-frames:v", "1", work + "/stills/sheet.jpg"], check=True)
     print("stills:", " ".join(f"{t:.2f}" for t in times), "->", work + "/stills/sheet.jpg")
