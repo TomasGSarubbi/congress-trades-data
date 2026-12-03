@@ -141,8 +141,9 @@ repetido, de plantilla ni engañoso.
 ## 3. El guion
 
 - **70 a 95 palabras** en total, 6 a 8 escenas, la última siempre `outro`.
-- **Primera frase = gancho**: la pregunta, tal como la gente la busca, en los primeros dos segundos (escena `question` o `stat`).
-- **La respuesta corta llega antes del segundo 8.** Después viene el porqué, paso a paso, y un dato que sorprende.
+- **Primera frase = gancho que siembra la duda** (pedido del dueño, 03/12/2026): no se arranca diciendo el tema ni la respuesta, sino con un «¿Sabías que…?» con el dato más sorprendente o una intriga verdadera (variar la fórmula de un video a otro). Enseguida, la pregunta tal como se busca, en pantalla antes del segundo 4.
+- **La respuesta corta llega antes del segundo 10.**
+- `stat` con `dots` enciende siempre todos los puntos (no sirve para «59 de 100»: usar `split` o `people` con `mark`), y el sello `answer` de `question` queda tapado por los subtítulos: mejor no usarlo. Después viene el porqué, paso a paso, y un dato que sorprende.
 - Frases cortas. Una idea por escena. Cada frase cambia algo en pantalla.
 - Cierre fijo: `"Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave."`
 

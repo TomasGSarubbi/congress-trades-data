@@ -1,0 +1,203 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿DE DÓNDE VIENE?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "¿SABÍAS QUE…?",
+   "value": 26,
+   "suffix": " %",
+   "color": "amber",
+   "label": "DE UN PAÍS, BAJO EL NIVEL DEL MAR",
+   "valueCue": 1,
+   "chips": [
+    {
+     "text": "MÁS DE UN CUARTO",
+     "color": "outline",
+     "cue": 2
+    }
+   ],
+   "lines": [
+    {
+     "tts": "¿Sabías que una cuarta parte de un país de Europa está por debajo del nivel del mar?",
+     "caps": [
+      "¿Sabías que",
+      "una *cuarta parte* de un país",
+      "de Europa está por debajo",
+      "del *nivel del mar?*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR QUÉ SE\nLLAMAN PAÍSES\nBAJOS?",
+   "lines": [
+    {
+     "tts": "Son los Países Bajos. ¿Y por qué se llaman así?",
+     "caps": [
+      "Son los *Países Bajos.*",
+      "¿Y por qué se llaman así?"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Porque en su idioma, Nederland quiere decir tierra baja.",
+     "caps": [
+      "Porque en su idioma, *Nederland*",
+      "quiere decir *tierra baja.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "EL NOMBRE, POR PARTES",
+   "cues": [
+    0,
+    1,
+    2
+   ],
+   "nodes": [
+    {
+     "chip": "NEDER",
+     "text": "Más bajo",
+     "color": "amber"
+    },
+    {
+     "chip": "LAND",
+     "text": "Tierra",
+     "color": "mint"
+    },
+    {
+     "chip": "JUNTOS",
+     "text": "Tierra baja",
+     "color": "white"
+    }
+   ],
+   "foot": "Fuentes: Etymonline y Britannica.",
+   "lines": [
+    {
+     "tts": "Neder significa más bajo, land significa tierra. Y el nombre es literal: es un país muy plano, junto al mar del Norte.",
+     "caps": [
+      [
+       "*Neder* significa más bajo,",
+       "Neder significa más bajo,"
+      ],
+      [
+       "*land* significa tierra.",
+       "land significa tierra."
+      ],
+      "Y el nombre es literal:",
+      "es un país *muy plano,*",
+      "junto al mar del Norte."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "SU SUELO",
+   "center": {
+    "big": "59 %",
+    "small": "PODRÍA INUNDARSE"
+   },
+   "parts": [
+    {
+     "label": "Podría inundarse",
+     "value": 59,
+     "color": "coral",
+     "cue": 0
+    },
+    {
+     "label": "El resto",
+     "value": 41,
+     "color": "soft",
+     "cue": 1
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Casi seis de cada diez partes de su suelo podrían inundarse. Por eso está protegido con diques.",
+     "caps": [
+      "Casi *seis de cada diez* partes",
+      "de su suelo podrían inundarse.",
+      "Por eso está protegido",
+      "con *diques.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "Y UN DATO EXTRA",
+   "left": "HOLANDA",
+   "op": "≠",
+   "right": "PAÍSES BAJOS",
+   "kickerCue": 0,
+   "leftCue": 0,
+   "opCue": 1,
+   "rightCue": 1,
+   "foot": "Holanda: Holanda Septentrional y Meridional, 2 de 12 provincias (Britannica).",
+   "lines": [
+    {
+     "tts": "Y un dato extra: Holanda no es todo el país. Es el nombre de solo dos de sus doce provincias.",
+     "caps": [
+      "Y un dato extra: *Holanda*",
+      "no es todo el país.",
+      "Es el nombre de solo",
+      [
+       "*2 de sus 12* provincias.",
+       "dos de sus doce provincias."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: PBL (Agencia de Evaluación Ambiental de los Países Bajos), Britannica, Etymonline y National Geographic Kids. Pregunta de la lista «¿Por qué?» del Año en Búsquedas 2025 (Chile), Google. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Fue una de las preguntas más buscadas en Google en Chile. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Fue una de las preguntas",
+      "*más buscadas* en Google en Chile.",
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "PAÍSES BAJOS",
+  "arriba": "BAJO EL MAR",
+  "cifra": "26",
+  "sufijo": "%",
+  "pregunta": "¿QUÉ PAÍS?",
+  "dibujo": {
+   "svg": "<path d='M10 70 Q35 50 60 70 T110 70 T160 70 T190 70 V100 H10 Z' fill='#4FC3F7'/><path d='M10 70 Q35 50 60 70 T110 70 T160 70 T190 70' fill='none' stroke='#F5F2EA' stroke-width='7'/><path d='M10 104 H190' stroke='#F5F2EA' stroke-width='6' stroke-dasharray='14 10'/><path d='M70 100 L82 100 L90 120 L110 120 L118 100 L130 100 L130 190 L70 190 Z' fill='#FFC83D'/><path d='M10 190 V140 H70 V190 Z M130 190 V140 H190 V190 Z' fill='#7CCB6B'/>"
+  },
+  "dibujo2": "globo",
+  "fondo": "azul",
+  "titulo": "¿Por qué se llaman Países Bajos? En 30 segundos"
+ }
+}
