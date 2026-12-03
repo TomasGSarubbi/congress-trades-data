@@ -6,7 +6,21 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>9 congressional trades disclosed on 2 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>9 trades disclosed by 1 member (5 buys, 4 sells). Largest: David H Mccormick — SPRINGFIELD TWP SCH DIST PA GO, SELL, $500,001 – $1,000,000.</description>
+    </item>
+    <item>
+      <title>67 congressional trades disclosed on 1 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>67 trades disclosed by 1 member (3 buys, 64 sells). Largest: William R. Keating — Artisan Intl Value Fund Instl (APHKX), BUY, $50,001 – $100,000.</description>
+    </item>
     <item>
       <title>6 congressional trades disclosed on 29 Nov 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -202,20 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-10-21</guid>
       <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
       <description>17 trades disclosed by 1 member (10 buys, 7 sells). Largest: John Boozman — BondBloxx Bloomberg Two Year Target Duration US Treasury ETF (XTWO), BUY, $1,001 – $15,000.</description>
-    </item>
-    <item>
-      <title>2 congressional trades disclosed on 20 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-20</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <description>2 trades disclosed by 2 members (2 buys, 0 sells). Largest: James A. Himes — So Fine Foods LLC, BUY, $50,001 – $100,000.</description>
-    </item>
-    <item>
-      <title>8 congressional trades disclosed on 19 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-19</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <description>8 trades disclosed by 2 members (3 buys, 5 sells). Largest: Jonathan Jackson — Datadog, Inc. - Class A Common Stock (DDOG), BUY, $50,001 – $100,000.</description>
     </item>
   </channel>
 </rss>
