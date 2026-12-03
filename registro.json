@@ -301,5 +301,24 @@
    "no se pudo abrir: la página de la Reserva Federal de St. Louis sobre tasas reales (redirige a federalreserveeducation.org y la herramienta de lectura pide un permiso que nadie puede dar en una corrida sin usuario); no se usó. Las tres páginas se leyeron con la herramienta de lectura web, como texto y en citas cortas: en el BCE y el Banco de la República el cuerpo llegó primero resumido y se volvió a leer como texto"
   ],
   "spec": "publicados/2026-12-02_tasa-nominal-vs-real.json"
+ },
+ {
+  "fecha": "2026-12-03",
+  "serie": "RADAR DEL CONGRESO",
+  "tema": "congreso-rangos-1001-15000",
+  "titulo": "USD 1.001 o 15.000: el Congreso de EE. UU. los declara igual",
+  "cifra": "1.001",
+  "miniatura": "CONGRESO DE EE. UU. · USD 1.001 · = 15.000 · ¿CUÁNTO FUE? · capitolio + documento · violeta",
+  "fuentes": [
+   "https://uscode.house.gov/us/usc/119-120/t5/s13104/",
+   "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf",
+   "https://raw.githubusercontent.com/TomasGSarubbi/congress-trades-data/main/data/transactions.json",
+   "5 U.S.C. § 13104 leído en uscode.house.gov el 03/12/2026 (texto vigente hasta la Public Law 119-120, 07/10/2026): (a)(5) pide la fecha y la «category of value» de toda compra, venta o canje de acciones, bonos y otros títulos «which exceeds $1,000»; (d)(1) fija 10 categorías, de (A) «not more than $15,000» a (J) «greater than $50,000,000». Por eso el primer rango del formulario es USD 1.001–15.000",
+   "PTR de la Cámara de Representantes n.º 20035831 (Hon. David J. Taylor, Member, OH02), texto del PDF oficial leído el 03/12/2026: 19 filas, todas [ST] y de USD 1.001–15.000; columna de titular sin SP, JT ni DC (a su nombre; subcuentas «David Taylor Trust ⇒ Sardinia Ready Mix 401(k) - Dave» y «David Taylor Trust ⇒ Schwab Joint Brokerage #1 (Home Grown)»: 7 pares de filas iguales, una en cada subcuenta); operaciones del 03/11 y 05/11/2026, 9 compras y 10 ventas; firma digital del 12/11/2026. No se vio el PDF como imagen, solo el texto extraído",
+   "data/transactions.json de main (corrida del 02/12/2026, commit dd5c2191): 1.062 filas de la Cámara presentadas del 21/08 al 29/11/2026; 709 de USD 1.001–15.000 (66,8 %, «2 de cada 3») y 353 de más de USD 15.000. Cálculo propio. Solo reportes electrónicos (el tracker no lee los escaneados en papel) y con las filas idénticas unificadas por id",
+   "cálculo propio: 19 × 1.001 = 19.019 y 19 × 15.000 = 285.000 (USD)",
+   "No se usó: la historia del senador Alan Armstrong (22 bonos municipales en octubre, entre USD 5,5 y 11,3 millones según el tracker) porque la página oficial del Senado (efdsearch.senate.gov) pide aceptar condiciones y no se pudo abrir el PTR en esta sesión"
+  ],
+  "spec": "publicados/2026-12-03_congreso-rangos-1001-15000.json"
  }
 ]

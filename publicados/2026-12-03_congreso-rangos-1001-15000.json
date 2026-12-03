@@ -1,0 +1,324 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "RADAR DEL CONGRESO",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "CONGRESO DE EE. UU.",
+  "prefijo": "USD",
+  "cifra": "1.001",
+  "abajo": "= 15.000",
+  "pregunta": "¿CUÁNTO FUE?",
+  "dibujo": "capitolio",
+  "dibujo2": "documento",
+  "fondo": "violeta",
+  "titulo": "USD 1.001 o 15.000: el Congreso de EE. UU. los declara igual"
+ },
+ "scenes": [
+  {
+   "type": "columns",
+   "title": "DOS COMPRAS, EN USD",
+   "max": 15000,
+   "cues": [
+    0,
+    2
+   ],
+   "cols": [
+    {
+     "label": "1.001–15.000",
+     "sub": "rango declarado",
+     "value": 1001,
+     "display": "1.001",
+     "color": "soft"
+    },
+    {
+     "label": "1.001–15.000",
+     "sub": "rango declarado",
+     "value": 15000,
+     "display": "15.000",
+     "color": "amber",
+     "hl": true
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Comprar mil un dólares en acciones o quince mil: un congresista de Estados Unidos lo declara igual.",
+     "caps": [
+      [
+       "Comprar *USD 1.001*",
+       "Comprar mil un dólares"
+      ],
+      "en acciones",
+      [
+       "o *15.000:*",
+       "o quince mil:"
+      ],
+      [
+       "un congresista de EE. UU.",
+       "un congresista de Estados Unidos"
+      ],
+      "lo declara *igual.*"
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "ranges",
+   "title": "PRIMEROS RANGOS · USD",
+   "max": 100000,
+   "ticks": [
+    {
+     "v": 0,
+     "label": "0"
+    },
+    {
+     "v": 50000,
+     "label": "50 mil"
+    },
+    {
+     "v": 100000,
+     "label": "100 mil"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Rango 1",
+     "sub": "el más chico",
+     "lo": 1001,
+     "hi": 15000,
+     "label": "1.001 – 15.000"
+    },
+    {
+     "name": "Rango 2",
+     "sub": "",
+     "lo": 15001,
+     "hi": 50000,
+     "label": "15.001 – 50.000"
+    },
+    {
+     "name": "Rango 3",
+     "sub": "",
+     "lo": 50001,
+     "hi": 100000,
+     "label": "50.001 – 100.000"
+    }
+   ],
+   "highlight": {
+    "index": 0,
+    "cue": 2,
+    "valCue": 3,
+    "badge": "EL PRIMERO"
+   },
+   "foot": "Ley: 5 U.S.C. § 13104 · operaciones de más de USD 1.000, en 10 rangos",
+   "lines": [
+    {
+     "tts": "La ley no pide el monto, sino un rango.",
+     "caps": [
+      "La ley no pide *el monto,*",
+      "sino *un rango.*"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "El primero va de mil uno a quince mil dólares.",
+     "caps": [
+      [
+       "El primero va de *1.001*",
+       "El primero va de mil uno"
+      ],
+      [
+       "*a 15.000 dólares.*",
+       "a quince mil dólares."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "CÁMARA · AGO.–NOV. 2026",
+   "center": {
+    "big": "1.062",
+    "small": "OPERACIONES",
+    "cue": 0
+   },
+   "parts": [
+    {
+     "label": "1.001–15.000",
+     "value": 709,
+     "display": "709",
+     "color": "amber",
+     "cue": 1
+    },
+    {
+     "label": "Más de 15.000",
+     "value": 353,
+     "display": "353",
+     "color": "soft",
+     "cue": 2
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Ahí están dos de cada tres operaciones declaradas en la Cámara desde agosto.",
+     "caps": [
+      "Ahí están",
+      [
+       "*2 de cada 3* operaciones",
+       "dos de cada tres operaciones"
+      ],
+      "declaradas en la Cámara",
+      "desde agosto."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "UN EJEMPLO · NOV. 2026",
+   "value": 19,
+   "countDur": 0.5,
+   "color": "amber",
+   "label": "OPERACIONES DECLARADAS",
+   "valueCue": 3,
+   "chips": [
+    {
+     "text": "DAVID TAYLOR · OHIO",
+     "color": "outline",
+     "cue": 2
+    },
+    {
+     "text": "1.001–15.000",
+     "color": "amber",
+     "cue": 4
+    }
+   ],
+   "rows": [
+    {
+     "label": "Mínimo posible",
+     "sub": "19 × 1.001",
+     "value": 19019,
+     "display": "USD 19.019",
+     "color": "soft",
+     "cue": 6
+    },
+    {
+     "label": "Máximo posible",
+     "sub": "19 × 15.000",
+     "value": 285000,
+     "display": "USD 285.000",
+     "color": "amber",
+     "cue": 7
+    }
+   ],
+   "max": 285000,
+   "cta": "like",
+   "ctaCue": 4,
+   "foot": "PTR 20035831 (12/11/2026) · a su nombre · suma: cálculo propio",
+   "lines": [
+    {
+     "tts": "Un ejemplo: el representante David Taylor, de Ohio, declaró diecinueve operaciones, todas en ese rango.",
+     "caps": [
+      "Un ejemplo:",
+      "el representante",
+      "*David Taylor,* de Ohio,",
+      [
+       "declaró *19 operaciones,*",
+       "declaró diecinueve operaciones,"
+      ],
+      "todas en *ese rango.*"
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "Sumadas, pueden ser unos diecinueve mil dólares… o doscientos ochenta y cinco mil.",
+     "caps": [
+      "Sumadas, pueden ser",
+      [
+       "unos *USD 19.019…*",
+       "unos diecinueve mil dólares…"
+      ],
+      [
+       "o *285.000.*",
+       "o doscientos ochenta y cinco mil."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "LO QUE SE DECLARA",
+   "cues": [
+    0,
+    1,
+    2
+   ],
+   "nodes": [
+    {
+     "chip": "QUÉ",
+     "text": "La acción o el bono",
+     "color": "mint"
+    },
+    {
+     "chip": "CUÁNDO",
+     "text": "La fecha exacta",
+     "color": "mint"
+    },
+    {
+     "chip": "CUÁNTO",
+     "text": "Solo un rango",
+     "color": "amber"
+    }
+   ],
+   "cta": "seguir",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Se sabe qué y cuándo.",
+     "caps": [
+      "Se sabe *qué*",
+      "y *cuándo.*"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "¿Cuánto? Solo un rango.",
+     "caps": [
+      "¿*Cuánto?*",
+      "Solo *un rango.*"
+     ],
+     "gap": 0.7
+    }
+   ],
+   "ctaDelay": 0.3
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: 5 U.S.C. § 13104; PTR 20035831 de la Cámara de Representantes de EE. UU. (12/11/2026); 1.062 operaciones de reportes electrónicos de la Cámara, 21/08–29/11/2026 (cálculo propio). No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ]
+}
