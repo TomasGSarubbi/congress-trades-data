@@ -6,13 +6,27 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>9 congressional trades disclosed on 2 Dec 2026</title>
+      <title>2 congressional trades disclosed on 4 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>2 trades disclosed by 1 member (1 buys, 1 sells). Largest: Timothy P Sheehy — ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLCCompany:Primary Care Parent II, LLC (Louisville, KY)Description:Joint Venture Healthcare Provider, SELL, $1,001 – $15,000.</description>
+    </item>
+    <item>
+      <title>18 congressional trades disclosed on 3 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>18 trades disclosed by 5 members (8 buys, 10 sells). Largest: Sheri Biggs — JP Morgan Chase Finance, SELL, $500,001 – $1,000,000.</description>
+    </item>
+    <item>
+      <title>10 congressional trades disclosed on 2 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
       <guid isPermaLink="false">capitol-radar-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>9 trades disclosed by 1 member (5 buys, 4 sells). Largest: David H Mccormick — SPRINGFIELD TWP SCH DIST PA GO, SELL, $500,001 – $1,000,000.</description>
+      <description>10 trades disclosed by 2 members (5 buys, 5 sells). Largest: David H Mccormick — SPRINGFIELD TWP SCH DIST PA GO, SELL, $500,001 – $1,000,000.</description>
     </item>
     <item>
       <title>67 congressional trades disclosed on 1 Dec 2026</title>
@@ -202,20 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
       <description>34 trades disclosed by 4 members (1 buys, 33 sells). Largest: Pete Sessions — Costco Wholesale Corporation - Common Stock (COST), SELL, $250,001 – $500,000.</description>
-    </item>
-    <item>
-      <title>6 congressional trades disclosed on 22 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-22</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <description>6 trades disclosed by 2 members (5 buys, 1 sells). Largest: Darrell E. Issa — US Treasury Note 3.375% due 09/15/28 CUSIP 91282CNY3, SELL, $5,000,001 – $25,000,000.</description>
-    </item>
-    <item>
-      <title>17 congressional trades disclosed on 21 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <description>17 trades disclosed by 1 member (10 buys, 7 sells). Largest: John Boozman — BondBloxx Bloomberg Two Year Target Duration US Treasury ETF (XTWO), BUY, $1,001 – $15,000.</description>
     </item>
   </channel>
 </rss>
