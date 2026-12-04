@@ -66,5 +66,21 @@
    "https://kids.nationalgeographic.com/geography/countries/article/netherlands",
    "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
   ]
+ },
+ {
+  "fecha": "2026-12-04",
+  "serie": "¿POR QUÉ?",
+  "tema": "espacio-oscuro",
+  "pregunta": "¿Por qué el espacio es oscuro?",
+  "origen": "Año en Búsquedas 2025 (España): blog oficial de Google España cita «la oscuridad del espacio» entre los «porqués» del año (las listas completas están en imagen/PDF y no se pudieron abrir; tendencias de hoy no se pudieron abrir en la sesión)",
+  "titulo": "¿Por qué el espacio es oscuro? La respuesta en 30 segundos",
+  "cifra": "NEGRO",
+  "miniatura": "CIELO LUNAR · NEGRO · DE DÍA · ¿Y EL SOL? · luna + sol · violeta",
+  "spec": "publicados/2026-12-04_espacio-oscuro.json",
+  "fuentes": [
+   "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html",
+   "https://www.livescience.com/why-does-space-look-black.html",
+   "https://blog.google/intl/es-es/productos/2025-en-busquedas-de-google-espana-busca-respuestas-entre-el-apagon-la-ia-consultas-financieras-y-muchas-mas-preguntas/"
+  ]
  }
 ]

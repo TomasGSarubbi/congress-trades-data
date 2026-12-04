@@ -1,0 +1,185 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "EN LA LUNA, DE DÍA",
+   "text": "NEGRO",
+   "color": "white",
+   "label": "ASÍ SE VE EL CIELO, CON EL SOL ARRIBA",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "SIN AIRE",
+     "color": "amber",
+     "cue": 1
+    }
+   ],
+   "lines": [
+    {
+     "tts": "En la Luna, el cielo es negro incluso de día.",
+     "caps": [
+      "En la Luna, el cielo es *negro*",
+      "incluso *de día.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR QUÉ EL\nESPACIO ES\nOSCURO?",
+   "lines": [
+    {
+     "tts": "¿Por qué el espacio es oscuro, si ahí también brilla el Sol?",
+     "caps": [
+      "¿Por qué el espacio es *oscuro,*",
+      "si ahí también brilla el Sol?"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Porque no hay aire que esparza su luz hacia tus ojos.",
+     "caps": [
+      "Porque no hay *aire*",
+      "que esparza su luz",
+      "hacia tus ojos."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "EN LA TIERRA",
+   "cues": [
+    0,
+    1,
+    2
+   ],
+   "nodes": [
+    {
+     "chip": "SOL",
+     "text": "Sale la luz",
+     "color": "amber"
+    },
+    {
+     "chip": "AIRE",
+     "text": "La desvía",
+     "color": "white"
+    },
+    {
+     "chip": "AZUL",
+     "text": "Se desvía más",
+     "color": "mint"
+    }
+   ],
+   "foot": "Fuentes: NASA StarChild y Live Science.",
+   "lines": [
+    {
+     "tts": "En la Tierra, el aire desvía la luz del Sol para todos lados, sobre todo el azul. Por eso el cielo es azul.",
+     "caps": [
+      "En la Tierra, el *aire* desvía",
+      "la luz del Sol para todos lados,",
+      "sobre todo el *azul.*",
+      "Por eso el cielo es azul."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "EN EL ESPACIO, LA LUZ VIAJA",
+   "value": 8,
+   "suffix": " MIN",
+   "color": "amber",
+   "label": "DEL SOL HASTA LA TIERRA",
+   "valueCue": 1,
+   "chips": [
+    {
+     "text": "CASI SIN CHOCAR",
+     "color": "coral",
+     "cue": 2
+    }
+   ],
+   "foot": "Cálculo: 149,6 millones de km ÷ 299.792 km/s ≈ 8 min 19 s.",
+   "lines": [
+    {
+     "tts": "En el espacio, la luz viaja unos ocho minutos sin chocar con casi nada, y el fondo se ve negro.",
+     "caps": [
+      "En el espacio, la luz viaja",
+      [
+       "unos *8 minutos*",
+       "unos ocho minutos"
+      ],
+      "sin chocar con casi nada,",
+      "y el fondo se ve *negro.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "¿Y LAS ESTRELLAS?",
+   "left": "LUZ LEJANA",
+   "op": "→",
+   "right": "AÚN NO LLEGA",
+   "kickerCue": 0,
+   "leftCue": 1,
+   "opCue": 2,
+   "rightCue": 2,
+   "foot": "Fuente: NASA StarChild (paradoja de Olbers).",
+   "lines": [
+    {
+     "tts": "¿Y las estrellas? El universo no existe desde siempre: la luz de las más lejanas todavía no llega.",
+     "caps": [
+      "¿Y las estrellas? El universo",
+      "no existe *desde siempre:*",
+      "la luz de las más lejanas",
+      "todavía *no llega.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: NASA StarChild y Live Science. Tema citado entre los «porqués» del Año en Búsquedas 2025 de Google España. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "EL ESPACIO",
+  "arriba": "CIELO LUNAR",
+  "cifra": "NEGRO",
+  "abajo": "DE DÍA",
+  "pregunta": "¿Y EL SOL?",
+  "dibujo": "luna",
+  "dibujo2": "sol",
+  "fondo": "violeta",
+  "titulo": "¿Por qué el espacio es oscuro? La respuesta en 30 segundos"
+ }
+}
