@@ -1,0 +1,207 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "AL AMASAR, TU GATO REVIVE SUS PRIMERAS",
+   "value": 8,
+   "suffix": " SEMANAS",
+   "color": "amber",
+   "label": "DE VIDA, CUANDO MAMABA",
+   "valueCue": 1,
+   "chips": [
+    {
+     "text": "DE CACHORRO",
+     "color": "amber",
+     "cue": 1
+    }
+   ],
+   "lines": [
+    {
+     "tts": "¿Sabías que al amasar, tu gato revive sus primeras ocho semanas?",
+     "caps": [
+      "¿Sabías que al *amasar,*",
+      [
+       "tu gato revive sus primeras *8 semanas?*",
+       "tu gato revive sus primeras ocho semanas?"
+      ]
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR QUÉ\nLOS GATOS\nAMASAN?",
+   "lines": [
+    {
+     "tts": "¿Por qué los gatos amasan? Fue una de las preguntas más buscadas en Google.",
+     "caps": [
+      "¿Por qué los gatos *amasan?*",
+      "Fue una de las preguntas",
+      "más buscadas en Google."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA RESPUESTA CORTA",
+   "left": "AMASAR",
+   "op": "=",
+   "right": "MAMAR",
+   "kickerCue": 0,
+   "leftCue": 1,
+   "opCue": 1,
+   "rightCue": 1,
+   "lines": [
+    {
+     "tts": "La explicación más aceptada: es un recuerdo de cuando tomaba la leche de su madre.",
+     "caps": [
+      "La explicación más aceptada:",
+      "es un *recuerdo* de cuando tomaba",
+      "la leche de su madre."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "DE CACHORRO",
+   "cues": [
+    0,
+    1,
+    3
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Empuja con las patas",
+     "color": "white"
+    },
+    {
+     "chip": "2",
+     "text": "Sale más leche",
+     "color": "mint"
+    },
+    {
+     "chip": "8 SEM.",
+     "text": "Deja de mamar",
+     "color": "amber"
+    }
+   ],
+   "foot": "Fuentes: Scientific American, Live Science y PetMD.",
+   "lines": [
+    {
+     "tts": "De cachorro, empujaba la panza de su madre con las patas para que saliera más leche.",
+     "caps": [
+      "De cachorro, *empujaba* la panza",
+      "de su madre con las patas",
+      "para que saliera *más leche.*"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Hacia las ocho semanas deja de mamar, pero el gesto se queda.",
+     "caps": [
+      [
+       "Hacia las *8 semanas* deja de mamar,",
+       "Hacia las ocho semanas deja de mamar,"
+      ],
+      "pero el gesto *se queda.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "DE ADULTO, AMASA CUANDO SE SIENTE",
+   "text": "SEGURO",
+   "color": "mint",
+   "label": "CÓMODO Y TRANQUILO",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "A VECES RONRONEA",
+     "color": "amber",
+     "cue": 2
+    }
+   ],
+   "lines": [
+    {
+     "tts": "De adulto, suele amasar cuando se siente seguro y cómodo, muchas veces ronroneando.",
+     "caps": [
+      "De adulto, suele amasar",
+      "cuando se siente *seguro* y cómodo,",
+      "muchas veces *ronroneando.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "PATAS CON AROMA",
+   "left": "AMASARTE",
+   "op": "→",
+   "right": "TE MARCA",
+   "kickerCue": 0,
+   "leftCue": 1,
+   "opCue": 2,
+   "rightCue": 2,
+   "foot": "Fuentes: The Conversation y Scientific American.",
+   "lines": [
+    {
+     "tts": "Y hay más: sus patas tienen glándulas de olor. Al amasarte, te deja su aroma, como diciendo que eres suyo.",
+     "caps": [
+      "Y hay más: sus patas tienen",
+      "*glándulas de olor.* Al amasarte,",
+      "te deja su aroma, como diciendo",
+      "que eres *suyo.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Pregunta del Año en Búsquedas 2025 de Google (Chile). Fuentes: Scientific American, Live Science, The Conversation y PetMD. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "MAMANDO HASTA",
+  "cifra": "8",
+  "sufijo": "SEMANAS",
+  "pregunta": "¿QUÉ RECUERDA?",
+  "dibujo": "huella",
+  "dibujo2": "corazon",
+  "fondo": "verde",
+  "titulo": "¿Por qué los gatos amasan? La respuesta en 30 segundos"
+ }
+}
