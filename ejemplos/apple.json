@@ -1,0 +1,1628 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "HISTORIAS DE EMPRESAS",
+ "title": "APPLE · EL 10% POR 800 DÓLARES",
+ "fps": 30,
+ "lead": 0.5,
+ "gap": 0.65,
+ "tail": 2.2,
+ "scenes": [
+  {
+   "type": "contrato",
+   "chip": "1976",
+   "narr": [
+    "En {1976|mil novecientos setenta y seis}, uno de los tres fundadores de Apple decidió irse y vendió su parte.",
+    "Era el *{10%|diez por ciento}* de la empresa, y lo entregó por *{800 dólares|ochocientos dólares}*.",
+    "¿El peor negocio de la historia? Veamos."
+   ],
+   "cues": {
+    "firma": {
+     "s": 0,
+     "at": "vendió"
+    },
+    "precio": {
+     "s": 1,
+     "at": "800 dólares"
+    },
+    "sub": {
+     "s": 1,
+     "at": "800 dólares",
+     "off": 0.9
+    },
+    "duda": {
+     "s": 2,
+     "at": "¿El"
+    }
+   },
+   "year": "1976",
+   "kicker": "UN CONTRATO DE",
+   "price": "USD 800",
+   "priceSize": 300,
+   "sub": "fue lo que recibió por<br>el 10% de Apple",
+   "docTitle": "CONTRATO DE SOCIEDAD",
+   "docPlace": "Abril de 1976",
+   "doubt": "¿EL PEOR NEGOCIO?",
+   "kicker2": "VENDIÓ SU PARTE POR",
+   "art": [
+    {
+     "ic": "coin",
+     "x": 1650,
+     "y": 690,
+     "w": 170,
+     "at": "precio",
+     "d": 0.35,
+     "rot": 10
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "",
+   "kicker": "EN ESTA HISTORIA",
+   "hold": 0.6,
+   "narr": [
+    "En esta historia hay un garaje, un contrato, una salida a la bolsa, una casi quiebra y un teléfono.",
+    "Vamos por partes."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "garaje,"
+    },
+    "c1": {
+     "s": 0,
+     "at": "contrato,"
+    },
+    "c2": {
+     "s": 0,
+     "at": "salida"
+    },
+    "c3": {
+     "s": 0,
+     "at": "casi"
+    },
+    "c4": {
+     "s": 0,
+     "at": "teléfono."
+    }
+   },
+   "cards": [
+    {
+     "ic": "garage",
+     "big": "GARAJE",
+     "label": "1976"
+    },
+    {
+     "ic": "doc",
+     "big": "CONTRATO",
+     "label": "1976"
+    },
+    {
+     "ic": "chart",
+     "big": "BOLSA",
+     "label": "1980"
+    },
+    {
+     "ic": "down",
+     "big": "CASI QUIEBRA",
+     "label": "1997"
+    },
+    {
+     "ic": "smartphone",
+     "big": "TELÉFONO",
+     "label": "2007"
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1976",
+   "kicker": "1976 · EL COMIENZO",
+   "hold": 0.6,
+   "narr": [
+    "Todo empezó en California, en el garaje de los padres de Steve Jobs.",
+    "Ahí, {Jobs|Yobs} y su amigo Steve Wozniak dieron los primeros pasos de Apple.",
+    "Y sumaron a un tercer socio: Ronald Wayne, el mayor de los tres, que ya había visto fracasar una empresa propia."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "garaje"
+    },
+    "c1": {
+     "s": 1,
+     "at": "Jobs"
+    },
+    "c2": {
+     "s": 2,
+     "at": "tercer"
+    }
+   },
+   "cards": [
+    {
+     "ic": "garage",
+     "big": "EL GARAJE",
+     "label": "de los padres de Steve Jobs, en California"
+    },
+    {
+     "ic": "person",
+     "big": "DOS AMIGOS",
+     "label": "Steve Jobs y Steve Wozniak"
+    },
+    {
+     "ic": "person",
+     "col": "#35E0A1",
+     "big": "EL TERCERO",
+     "label": "Ronald Wayne, el mayor de los tres"
+    }
+   ]
+  },
+  {
+   "type": "torta",
+   "chip": "1976",
+   "kicker": "1 DE ABRIL DE 1976 · EL CONTRATO",
+   "head": "ASÍ SE REPARTIÓ APPLE",
+   "hold": 0.8,
+   "narr": [
+    "En abril de {1976|mil novecientos setenta y seis}, los tres firmaron el contrato que creó la empresa.",
+    "Lo redactó el propio Wayne, que además dibujó el primer logo.",
+    "{Jobs|Yobs} y Wozniak se quedaron con el *{45%|cuarenta y cinco por ciento}* cada uno, y Wayne con el *{10%|diez por ciento}*."
+   ],
+   "cues": {
+    "redacto": {
+     "s": 1,
+     "at": "redactó"
+    },
+    "logo": {
+     "s": 1,
+     "at": "dibujó"
+    },
+    "p0": {
+     "s": 2,
+     "at": "45%"
+    },
+    "p1": {
+     "s": 2,
+     "at": "45%",
+     "off": 0.5
+    },
+    "p2": {
+     "s": 2,
+     "at": "10%"
+    }
+   },
+   "ic": "doc",
+   "parts": [
+    {
+     "v": 45,
+     "big": "45%",
+     "label": "Steve Jobs",
+     "color": "amber"
+    },
+    {
+     "v": 45,
+     "big": "45%",
+     "label": "Steve Wozniak",
+     "color": "coral"
+    },
+    {
+     "v": 10,
+     "big": "10%",
+     "label": "Ronald Wayne",
+     "sub": "redactó el contrato y dibujó el primer logo",
+     "color": "mint"
+    }
+   ],
+   "art": [
+    {
+     "ic": "pen",
+     "x": 900,
+     "y": 400,
+     "w": 300,
+     "at": "redacto",
+     "outS": 2,
+     "rot": -4
+    },
+    {
+     "ic": "spark",
+     "x": 1330,
+     "y": 430,
+     "w": 230,
+     "at": "logo",
+     "outS": 2,
+     "rot": 8
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1976",
+   "kicker": "EL PRIMER GRAN PEDIDO",
+   "hold": 0.7,
+   "narr": [
+    "Apple ya tenía su primer gran pedido.",
+    "Una tienda llamada {Byte Shop|Byteshop} quería computadoras armadas, a *{500 dólares|quinientos dólares}* cada una, y pagaba contra entrega.",
+    "Para fabricarlas, {Jobs|Yobs} se endeudó por unos *{15.000 dólares|quince mil dólares}* en piezas."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "pedido."
+    },
+    "c1": {
+     "s": 1,
+     "at": "500 dólares"
+    },
+    "c2": {
+     "s": 2,
+     "at": "15.000 dólares"
+    }
+   },
+   "cards": [
+    {
+     "ic": "shop",
+     "big": "BYTE SHOP",
+     "label": "la tienda que hizo el pedido"
+    },
+    {
+     "ic": "board",
+     "big": "USD 500",
+     "label": "por cada computadora armada, contra entrega"
+    },
+    {
+     "ic": "bill",
+     "big": "USD 15.000",
+     "label": "la deuda para comprar las piezas"
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1976",
+   "kicker": "EL MIEDO DE WAYNE",
+   "hold": 0.8,
+   "narr": [
+    "Y ahí empezó el problema para Wayne.",
+    "Apple era una sociedad de personas: si algo salía mal, cada socio respondía por las deudas con sus propios bienes.",
+    "A él le habían dicho que esa tienda tenía fama de no pagar.",
+    "Y sí tenía algo que perder: una casa, un auto y sus ahorros."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "problema"
+    },
+    "c1": {
+     "s": 2,
+     "at": "fama"
+    },
+    "c2": {
+     "s": 3,
+     "at": "casa,"
+    }
+   },
+   "cards": [
+    {
+     "ic": "scale",
+     "big": "LAS DEUDAS",
+     "label": "cada socio respondía con sus propios bienes"
+    },
+    {
+     "ic": "shop",
+     "big": "MALA FAMA",
+     "label": "le habían dicho que esa tienda no pagaba"
+    },
+    {
+     "ic": "house",
+     "big": "SU CASA",
+     "label": "su auto y sus ahorros, en juego"
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "1976",
+   "kicker": "12 DE ABRIL DE 1976 · WAYNE SE VA",
+   "hold": 0.9,
+   "big": "USD 800",
+   "unit": "POR EL 10% DE APPLE",
+   "sub": "menos de dos semanas después de firmar",
+   "chips": [
+    "+ USD 1.500 tiempo después",
+    "total: USD 2.300 (cálculo propio)"
+   ],
+   "ic": "door",
+   "artW": 420,
+   "artX": 1300,
+   "artY": 260,
+   "narr": [
+    "El {12|doce} de abril, menos de dos semanas después de firmar, Wayne fue al registro y se retiró de la sociedad.",
+    "A cambio de su {10%|diez por ciento} recibió *{800 dólares|ochocientos dólares}*.",
+    "Tiempo después le pagaron otros {1.500|mil quinientos}, para que renunciara a cualquier reclamo.",
+    "En total: {2.300 dólares|dos mil trescientos dólares}."
+   ],
+   "cues": {
+    "dia": {
+     "s": 0,
+     "at": "12"
+    },
+    "art": {
+     "s": 0,
+     "at": "Wayne"
+    },
+    "big": {
+     "s": 1,
+     "at": "800 dólares"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "1.500,"
+    },
+    "chip1": {
+     "s": 3,
+     "at": "2.300 dólares."
+    }
+   },
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "12",
+     "x": 270,
+     "y": 300,
+     "w": 300,
+     "at": "dia",
+     "out": "big",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1976–1977",
+   "kicker": "MIENTRAS TANTO, EN APPLE",
+   "hold": 0.8,
+   "narr": [
+    "¿Y el pedido? Se cumplió: en julio, la tienda ya vendía la primera computadora de Apple.",
+    "Y en enero de {1977|mil novecientos setenta y siete}, Apple se convirtió en sociedad anónima: el tipo de empresa en la que los socios ya no arriesgan su casa.",
+    "Habían pasado menos de nueve meses desde la salida de Wayne."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "julio,"
+    },
+    "c1": {
+     "s": 1,
+     "at": "enero"
+    },
+    "c2": {
+     "s": 2,
+     "at": "nueve"
+    }
+   },
+   "cards": [
+    {
+     "ic": "board",
+     "big": "APPLE I",
+     "label": "en venta desde julio de 1976, a USD 666,66"
+    },
+    {
+     "ic": "doc",
+     "big": "3 ENE 1977",
+     "label": "Apple pasa a ser una sociedad anónima"
+    },
+    {
+     "ic": "hourglass",
+     "big": "9 MESES",
+     "label": "menos de eso, desde la salida de Wayne (cálculo propio)"
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1977",
+   "kicker": "1977 · LA APPLE II",
+   "hold": 0.8,
+   "narr": [
+    "Ese mismo año llegó la Apple {II|dos}: una computadora lista para usar, con teclado incluido, que se conectaba al televisor.",
+    "Costaba *{1.298 dólares|mil doscientos noventa y ocho dólares}*, y fue el primer gran éxito de la empresa."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "llegó"
+    },
+    "c1": {
+     "s": 0,
+     "at": "conectaba"
+    },
+    "c2": {
+     "s": 1,
+     "at": "1.298 dólares,"
+    }
+   },
+   "cards": [
+    {
+     "ic": "computer",
+     "big": "APPLE II",
+     "label": "lista para usar, con teclado incluido"
+    },
+    {
+     "ic": "tv",
+     "big": "AL TELEVISOR",
+     "label": "se conectaba y lo usaba de pantalla"
+    },
+    {
+     "ic": "coin",
+     "big": "USD 1.298",
+     "label": "el primer gran éxito de la empresa"
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "1980",
+   "kicker": "12 DE DICIEMBRE DE 1980 · SALIDA A LA BOLSA",
+   "hold": 0.9,
+   "big": "USD 22",
+   "unit": "POR ACCIÓN",
+   "sub": "4,6 millones de acciones · más de USD 100 millones",
+   "chips": [
+    "la mayor desde la de Ford, en 1956",
+    "valor al cierre: USD 1.778 millones"
+   ],
+   "ic": "chart",
+   "artW": 400,
+   "artX": 1320,
+   "artY": 250,
+   "narr": [
+    "El {12|doce} de diciembre de {1980|mil novecientos ochenta}, Apple salió a la bolsa.",
+    "Vendió {4,6 millones|cuatro coma seis millones} de acciones a *{22 dólares|veintidós dólares}* cada una, y recaudó más de {100 millones|cien millones}.",
+    "Fue la mayor salida a la bolsa desde la de Ford, en {1956|mil novecientos cincuenta y seis}.",
+    "Al cierre de ese día, la empresa valía {1.778 millones|casi mil ochocientos millones} de dólares."
+   ],
+   "cues": {
+    "dia": {
+     "s": 0,
+     "at": "12"
+    },
+    "art": {
+     "s": 0,
+     "at": "salió"
+    },
+    "big": {
+     "s": 1,
+     "at": "22 dólares"
+    },
+    "sub": {
+     "s": 1,
+     "at": "recaudó"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "mayor"
+    },
+    "chip1": {
+     "s": 3,
+     "at": "1.778 millones"
+    }
+   },
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "12",
+     "x": 270,
+     "y": 300,
+     "w": 300,
+     "at": "dia",
+     "out": "big",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1984",
+   "kicker": "24 DE ENERO DE 1984 · LA MACINTOSH",
+   "hold": 0.8,
+   "narr": [
+    "En enero de {1984|mil novecientos ochenta y cuatro}, {Jobs|Yobs} presentó la Macintosh, con un anuncio de televisión que se hizo famoso.",
+    "Costaba *{2.495 dólares|dos mil cuatrocientos noventa y cinco dólares}*."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "presentó"
+    },
+    "c1": {
+     "s": 0,
+     "at": "anuncio"
+    },
+    "c2": {
+     "s": 1,
+     "at": "2.495 dólares."
+    }
+   },
+   "cards": [
+    {
+     "ic": "mouse",
+     "big": "MACINTOSH",
+     "label": "la presentó Jobs, en enero de 1984"
+    },
+    {
+     "ic": "tv",
+     "big": "EL ANUNCIO",
+     "label": "de televisión que se hizo famoso"
+    },
+    {
+     "ic": "coin",
+     "big": "USD 2.495",
+     "label": "su precio de lanzamiento"
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1985",
+   "kicker": "1985 · JOBS SE VA DE APPLE",
+   "hold": 0.8,
+   "narr": [
+    "Un año después pasó algo difícil de creer.",
+    "Apple ya era, según contaría el propio {Jobs|Yobs}, una empresa de {2.000 millones|dos mil millones} de dólares con más de {4.000|cuatro mil} empleados.",
+    "Pero él perdió una pelea de poder con el director ejecutivo y terminó afuera, a los {30|treinta} años.",
+    "{«Me|Me} {despidieron»,|despidieron,} diría después. Y fundó otra empresa de computadoras: {NeXT|Next}."
+   ],
+   "cues": {
+    "c0": {
+     "s": 1,
+     "at": "Apple"
+    },
+    "c1": {
+     "s": 2,
+     "at": "perdió"
+    },
+    "c2": {
+     "s": 3,
+     "at": "«Me"
+    },
+    "c3": {
+     "s": 3,
+     "at": "NeXT."
+    }
+   },
+   "cards": [
+    {
+     "ic": "bag",
+     "big": "USD 2.000 M",
+     "label": "y más de 4.000 empleados: así era Apple, según Jobs"
+    },
+    {
+     "ic": "door",
+     "big": "1985",
+     "label": "Jobs deja Apple, a los 30 años"
+    },
+    {
+     "ic": "person",
+     "big": "«ME DESPIDIERON»",
+     "label": "Steve Jobs, en Stanford, 2005 (traducción)"
+    },
+    {
+     "ic": "computer",
+     "big": "NeXT",
+     "label": "la empresa que fundó al irse"
+    }
+   ],
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "1985",
+     "x": 810,
+     "y": 330,
+     "w": 300,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "barras",
+   "chip": "1995–1997",
+   "kicker": "GANANCIA O PÉRDIDA DE APPLE · MILLONES DE DÓLARES",
+   "hold": 0.9,
+   "narr": [
+    "Apple siguió adelante sin él. Pero a mediados de los noventa, los números se dieron vuelta.",
+    "En {1995|mil novecientos noventa y cinco}, todavía ganaba {424 millones|cuatrocientos veinticuatro millones} de dólares.",
+    "En {1996|mil novecientos noventa y seis}, perdió *{816 millones|ochocientos dieciséis millones}*.",
+    "Y en {1997|mil novecientos noventa y siete}, *{1.045 millones|mil cuarenta y cinco millones}*."
+   ],
+   "cues": {
+    "cae": {
+     "s": 0,
+     "at": "números"
+    },
+    "b0": {
+     "s": 1,
+     "at": "424 millones"
+    },
+    "b1": {
+     "s": 2,
+     "at": "816 millones"
+    },
+    "b2": {
+     "s": 3,
+     "at": "1.045 millones"
+    }
+   },
+   "bars": [
+    {
+     "label": "1995",
+     "v": 424,
+     "text": "+424",
+     "color": "mint"
+    },
+    {
+     "label": "1996",
+     "v": -816,
+     "text": "−816"
+    },
+    {
+     "label": "1997",
+     "v": -1045,
+     "text": "−1.045"
+    }
+   ],
+   "note": "Años fiscales. Fuente: informe anual de Apple ante la SEC (1997).",
+   "art": [
+    {
+     "ic": "down",
+     "x": 1500,
+     "y": 150,
+     "w": 200,
+     "at": "cae",
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1997",
+   "kicker": "FEBRERO DE 1997 · EL REGRESO",
+   "hold": 0.8,
+   "narr": [
+    "Para salir del pozo, Apple necesitaba un sistema operativo nuevo. Y lo encontró en {NeXT|Next}, la empresa de {Jobs|Yobs}.",
+    "La compró en febrero de {1997|mil novecientos noventa y siete} por *{427 millones|cuatrocientos veintisiete millones}* de dólares.",
+    "Con la compra volvió {Jobs|Yobs}, y ese mismo año quedó otra vez al mando."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "encontró"
+    },
+    "c1": {
+     "s": 1,
+     "at": "427 millones"
+    },
+    "c2": {
+     "s": 2,
+     "at": "volvió"
+    }
+   },
+   "cards": [
+    {
+     "ic": "computer",
+     "big": "NeXT",
+     "label": "Apple la compra en febrero de 1997"
+    },
+    {
+     "ic": "bag",
+     "big": "USD 427 M",
+     "label": "el precio total, según su informe anual"
+    },
+    {
+     "ic": "person",
+     "big": "JOBS VUELVE",
+     "label": "y ese mismo año queda al mando"
+    }
+   ],
+   "art": [
+    {
+     "ic": "down",
+     "x": 1340,
+     "y": 370,
+     "w": 290,
+     "at": 0.15,
+     "outS": 1,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "1997",
+   "kicker": "6 DE AGOSTO DE 1997 · EL ACUERDO CON MICROSOFT",
+   "hold": 0.8,
+   "big": "USD 150",
+   "unit": "MILLONES",
+   "sub": "en acciones de Apple, sin derecho a voto",
+   "chips": [
+    "y sus programas siguen en la Macintosh"
+   ],
+   "ic": "buoy",
+   "artW": 400,
+   "artX": 1320,
+   "artY": 250,
+   "narr": [
+    "En agosto llegó un anuncio difícil de imaginar: un acuerdo con Microsoft, su rival de siempre.",
+    "Microsoft iba a invertir *{150 millones|ciento cincuenta millones}* de dólares en acciones de Apple, sin derecho a voto.",
+    "Y seguiría haciendo sus programas para la Macintosh."
+   ],
+   "cues": {
+    "uno": {
+     "s": 0,
+     "at": "anuncio"
+    },
+    "otro": {
+     "s": 0,
+     "at": "Microsoft,"
+    },
+    "art": {
+     "s": 0,
+     "at": "acuerdo"
+    },
+    "big": {
+     "s": 1,
+     "at": "150 millones"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "programas"
+    }
+   },
+   "art": [
+    {
+     "ic": "person",
+     "x": 230,
+     "y": 320,
+     "w": 250,
+     "at": "uno",
+     "out": "big",
+     "rot": -3
+    },
+    {
+     "ic": "person",
+     "col": "#2B6FD6",
+     "x": 540,
+     "y": 320,
+     "w": 250,
+     "at": "otro",
+     "out": "big",
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "cita",
+   "chip": "1997",
+   "kicker": "6 DE OCTUBRE DE 1997 · MICHAEL DELL",
+   "hold": 1.0,
+   "text": "¿Qué haría yo? <b>La cerraría</b> y les devolvería el dinero a los accionistas.",
+   "by": "Michael Dell, 6 de octubre de 1997 (traducción)",
+   "ic": "sign",
+   "artW": 400,
+   "artX": 1340,
+   "artY": 330,
+   "narr": [
+    "No todos creían que alcanzara.",
+    "Dos meses después le preguntaron a Michael Dell, fundador de la empresa de computadoras Dell, qué haría él con Apple.",
+    "Su respuesta: la cerraría, y les devolvería el dinero a los accionistas."
+   ],
+   "cues": {
+    "pregunta": {
+     "s": 0,
+     "at": "No"
+    },
+    "text": {
+     "s": 2,
+     "at": "Su"
+    },
+    "art": {
+     "s": 2,
+     "at": "cerraría,"
+    }
+   },
+   "art": [
+    {
+     "ic": "computer",
+     "x": 560,
+     "y": 340,
+     "w": 320,
+     "at": "pregunta",
+     "outS": 2,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "1997",
+   "kicker": "ASÍ LO RECORDÓ STEVE JOBS EN 2010",
+   "hold": 0.9,
+   "big": "90 DÍAS",
+   "unit": "DE LA QUIEBRA",
+   "sub": "así estaba Apple cuando él volvió, según contó",
+   "ic": "hourglass",
+   "artW": 400,
+   "artX": 1320,
+   "artY": 250,
+   "narr": [
+    "¿Tan grave era la situación?",
+    "Años después, el propio {Jobs|Yobs} lo contó así: cuando él volvió, Apple estaba a unos *{90 días|noventa días}* de la quiebra."
+   ],
+   "cues": {
+    "cuenta": {
+     "s": 1,
+     "at": "propio"
+    },
+    "art": {
+     "s": 0,
+     "at": "grave"
+    },
+    "big": {
+     "s": 1,
+     "at": "90 días"
+    }
+   },
+   "art": [
+    {
+     "ic": "person",
+     "x": 330,
+     "y": 310,
+     "w": 290,
+     "at": "cuenta",
+     "out": "big",
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "type": "barras",
+   "chip": "1998",
+   "kicker": "GANANCIA O PÉRDIDA DE APPLE · MILLONES DE DÓLARES",
+   "hold": 0.9,
+   "narr": [
+    "La empresa se achicó: en un año pasó de {8.437|ocho mil cuatrocientos treinta y siete} empleados a {6.658|seis mil seiscientos cincuenta y ocho}.",
+    "En agosto de {1998|mil novecientos noventa y ocho}, lanzó una computadora nueva: la iMac.",
+    "Y ese año fiscal volvió a ganar dinero: *{309 millones|trescientos nueve millones}* de dólares."
+   ],
+   "cues": {
+    "b3": {
+     "s": 2,
+     "at": "309 millones"
+    },
+    "sube": {
+     "s": 2,
+     "at": "volvió"
+    }
+   },
+   "bars": [
+    {
+     "label": "1995",
+     "v": 424,
+     "text": "+424",
+     "color": "soft"
+    },
+    {
+     "label": "1996",
+     "v": -816,
+     "text": "−816"
+    },
+    {
+     "label": "1997",
+     "v": -1045,
+     "text": "−1.045"
+    },
+    {
+     "label": "1998",
+     "v": 309,
+     "text": "+309",
+     "color": "mint"
+    }
+   ],
+   "note": "Años fiscales. Fuente: informes anuales de Apple ante la SEC (1997 y 1998).",
+   "art": [
+    {
+     "ic": "chart",
+     "x": 1075,
+     "y": 212,
+     "w": 165,
+     "at": "sube",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "2001",
+   "kicker": "23 DE OCTUBRE DE 2001 · EL IPOD",
+   "hold": 0.8,
+   "big": "1.000",
+   "unit": "CANCIONES EN EL BOLSILLO",
+   "unitSize": 72,
+   "sub": "el primer iPod · 5 GB · USD 399",
+   "ic": "headphones",
+   "artW": 420,
+   "artX": 1310,
+   "artY": 250,
+   "narr": [
+    "Después vino el giro: Apple dejó de vender solamente computadoras.",
+    "En octubre de {2001|dos mil uno} presentó el iPod, un reproductor de música con *{1.000 canciones|mil canciones}* en el bolsillo.",
+    "Costaba {399 dólares|trescientos noventa y nueve dólares}."
+   ],
+   "cues": {
+    "compus": {
+     "s": 0,
+     "at": "vender"
+    },
+    "art": {
+     "s": 0,
+     "at": "giro:"
+    },
+    "big": {
+     "s": 1,
+     "at": "1.000 canciones"
+    },
+    "sub": {
+     "s": 2,
+     "at": "399 dólares."
+    }
+   },
+   "art": [
+    {
+     "ic": "computer",
+     "x": 300,
+     "y": 300,
+     "w": 330,
+     "at": "compus",
+     "out": "big",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "2007",
+   "kicker": "9 DE ENERO DE 2007 · EL IPHONE",
+   "head": "TRES PRODUCTOS EN UNO",
+   "hold": 0.8,
+   "narr": [
+    "Y el {9|nueve} de enero de {2007|dos mil siete} llegó el teléfono.",
+    "Apple presentó el iPhone como tres productos en uno: un teléfono, un iPod de pantalla ancha y un aparato para navegar por internet.",
+    "El modelo más barato costaba *{499 dólares|cuatrocientos noventa y nueve dólares}*."
+   ],
+   "cues": {
+    "c0": {
+     "s": 1,
+     "at": "teléfono,"
+    },
+    "c1": {
+     "s": 1,
+     "at": "iPod"
+    },
+    "c2": {
+     "s": 1,
+     "at": "aparato"
+    },
+    "c3": {
+     "s": 2,
+     "at": "499 dólares."
+    }
+   },
+   "cards": [
+    {
+     "ic": "smartphone",
+     "big": "TELÉFONO",
+     "label": "móvil"
+    },
+    {
+     "ic": "headphones",
+     "big": "IPOD",
+     "label": "de pantalla ancha"
+    },
+    {
+     "ic": "globe",
+     "big": "INTERNET",
+     "label": "correo, web y mapas"
+    },
+    {
+     "ic": "coin",
+     "big": "USD 499",
+     "label": "el modelo de 4 GB"
+    }
+   ]
+  },
+  {
+   "type": "linea",
+   "chip": "2011–2026",
+   "kicker": "QUIÉN DIRIGIÓ APPLE DESPUÉS",
+   "hold": 0.8,
+   "narr": [
+    "Steve Jobs murió en octubre de {2011|dos mil once}.",
+    "Tim Cook dirigió la empresa durante los quince años siguientes.",
+    "Y desde septiembre de {2026|dos mil veintiséis}, el director ejecutivo es John Ternus."
+   ],
+   "cues": {
+    "p0": {
+     "s": 0,
+     "at": "murió"
+    },
+    "p1": {
+     "s": 1,
+     "at": "Tim"
+    },
+    "p2": {
+     "s": 2,
+     "at": "John"
+    }
+   },
+   "pts": [
+    {
+     "y": "2011",
+     "label": "muere Steve Jobs, en octubre",
+     "ic": "hourglass"
+    },
+    {
+     "y": "15 AÑOS",
+     "label": "con Tim Cook al frente",
+     "ic": "person",
+     "col": "#FFC83D"
+    },
+    {
+     "y": "SEP 2026",
+     "label": "asume John Ternus",
+     "ic": "person",
+     "col": "#35E0A1"
+    }
+   ]
+  },
+  {
+   "type": "barras",
+   "chip": "2018–2026",
+   "kicker": "VALOR DE APPLE EN LA BOLSA · BILLONES DE DÓLARES",
+   "hold": 1.0,
+   "narr": [
+    "Mientras tanto, su valor en la bolsa batía récords.",
+    "En {2018|dos mil dieciocho} fue la primera empresa de Estados Unidos en valer un billón de dólares: un millón de millones.",
+    "Llegó a dos billones en {2020|dos mil veinte}, a tres en {2022|dos mil veintidós} y a cuatro en {2025|dos mil veinticinco}.",
+    "Y en julio de {2026|dos mil veintiséis} tocó por primera vez los *cinco billones*."
+   ],
+   "cues": {
+    "record": {
+     "s": 0,
+     "at": "récords."
+    },
+    "b0": {
+     "s": 1,
+     "at": "2018"
+    },
+    "b1": {
+     "s": 2,
+     "at": "2020,"
+    },
+    "b2": {
+     "s": 2,
+     "at": "2022"
+    },
+    "b3": {
+     "s": 2,
+     "at": "2025."
+    },
+    "b4": {
+     "s": 3,
+     "at": "2026"
+    }
+   },
+   "bars": [
+    {
+     "label": "2018",
+     "v": 1,
+     "text": "1",
+     "color": "soft"
+    },
+    {
+     "label": "2020",
+     "v": 2,
+     "text": "2",
+     "color": "soft"
+    },
+    {
+     "label": "2022",
+     "v": 3,
+     "text": "3",
+     "color": "soft"
+    },
+    {
+     "label": "2025",
+     "v": 4,
+     "text": "4",
+     "color": "soft"
+    },
+    {
+     "label": "JUL 2026",
+     "v": 5,
+     "text": "5",
+     "color": "amber"
+    }
+   ],
+   "note": "1 billón = 1 millón de millones. Año en que alcanzó cada marca por primera vez.",
+   "art": [
+    {
+     "ic": "medal",
+     "x": 330,
+     "y": 250,
+     "w": 190,
+     "at": "record",
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "HOY",
+   "kicker": "VENTAS DE APPLE · AÑO FISCAL 2026",
+   "hold": 0.9,
+   "big": "478.834",
+   "unit": "MILLONES DE DÓLARES",
+   "unitSize": 72,
+   "sub": "año fiscal cerrado en septiembre de 2026",
+   "chips": [
+    "más de USD 1.300 millones por día (cálculo propio)"
+   ],
+   "ic": "globe",
+   "artW": 420,
+   "artX": 1310,
+   "artY": 250,
+   "narr": [
+    "Hoy Apple vale unos cinco billones de dólares, y es la empresa más valiosa del mundo.",
+    "En su último año fiscal vendió *{478.834 millones|casi cuatrocientos setenta y nueve mil millones}* de dólares.",
+    "Son más de {1.300 millones|mil trescientos millones} por día."
+   ],
+   "cues": {
+    "vale": {
+     "s": 0,
+     "at": "vale"
+    },
+    "art": {
+     "s": 0,
+     "at": "valiosa"
+    },
+    "big": {
+     "s": 1,
+     "at": "478.834 millones"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "1.300 millones"
+    }
+   },
+   "art": [
+    {
+     "ic": "medal",
+     "x": 330,
+     "y": 300,
+     "w": 300,
+     "at": "vale",
+     "out": "big",
+     "rot": -5
+    }
+   ]
+  },
+  {
+   "type": "torta",
+   "chip": "HOY",
+   "kicker": "DE DÓNDE VIENEN ESAS VENTAS · AÑO FISCAL 2026",
+   "hold": 1.0,
+   "narr": [
+    "¿Y de dónde viene todo ese dinero?",
+    "Más de la mitad, el *{53%|cincuenta y tres por ciento}*, de un solo producto: el iPhone.",
+    "Otro {26%|veintiséis por ciento}, de los servicios.",
+    "Y las computadoras Mac, con las que empezó todo, hoy son apenas el {8%|ocho por ciento}."
+   ],
+   "cues": {
+    "p0": {
+     "s": 1,
+     "at": "53%,"
+    },
+    "p1": {
+     "s": 2,
+     "at": "26%,"
+    },
+    "p2": {
+     "s": 3,
+     "at": "8%."
+    }
+   },
+   "ic": "smartphone",
+   "parts": [
+    {
+     "v": 254098,
+     "big": "53%",
+     "label": "iPhone",
+     "color": "amber"
+    },
+    {
+     "v": 123301,
+     "big": "26%",
+     "label": "Servicios",
+     "color": "mint"
+    },
+    {
+     "v": 37929,
+     "big": "8%",
+     "label": "Computadoras Mac",
+     "color": "coral"
+    },
+    {
+     "v": 63506,
+     "big": "13%",
+     "label": "Todo lo demás",
+     "sub": "iPad, relojes, audífonos y accesorios",
+     "color": "soft"
+    }
+   ],
+   "note": "Cálculo propio sobre las ventas por categoría que informa la empresa."
+  },
+  {
+   "type": "dato",
+   "chip": "HOY",
+   "kicker": "GANANCIA DE APPLE · AÑO FISCAL 2026",
+   "hold": 1.0,
+   "big": "USD 4.200",
+   "unit": "POR SEGUNDO",
+   "sub": "USD 132.175 millones ÷ los segundos del año (cálculo propio)",
+   "chips": [
+    "USD 800 = 0,2 segundos"
+   ],
+   "ic": "coin",
+   "artW": 400,
+   "artX": 1330,
+   "artY": 250,
+   "narr": [
+    "¿Y la ganancia? Más de {132.000 millones|ciento treinta y dos mil millones} de dólares en el año.",
+    "Hagamos la cuenta: son unos *{4.200 dólares|cuatro mil doscientos dólares}* por segundo.",
+    "Los ochocientos dólares de Wayne, Apple los gana hoy en menos de un segundo."
+   ],
+   "cues": {
+    "gana": {
+     "s": 0,
+     "at": "132.000 millones"
+    },
+    "art": {
+     "s": 0,
+     "at": "ganancia?"
+    },
+    "big": {
+     "s": 1,
+     "at": "4.200 dólares"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "menos"
+    }
+   },
+   "art": [
+    {
+     "ic": "bag",
+     "x": 320,
+     "y": 300,
+     "w": 310,
+     "at": "gana",
+     "out": "big",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "venta",
+   "chip": "¿Y EL 10%?",
+   "kicker": "¿CUÁNTO VALDRÍA HOY AQUEL 10%?",
+   "hold": 0.9,
+   "narr": [
+    "Volvamos entonces a la pregunta: ¿cuánto valdría hoy aquel {10%|diez por ciento}?",
+    "Si se hubiera mantenido intacto, unos *{500.000 millones|quinientos mil millones}* de dólares.",
+    "Pero esa cuenta tiene trampa."
+   ],
+   "cues": {
+    "costo": {
+     "s": 0,
+     "at": "¿cuánto"
+    },
+    "venta": {
+     "s": 1,
+     "at": "500.000 millones"
+    },
+    "sello": {
+     "s": 2,
+     "at": "Pero"
+    }
+   },
+   "a": {
+    "label": "1976 · LO QUE RECIBIÓ WAYNE POR SU 10%",
+    "value": 800
+   },
+   "b": {
+    "label": "HOY · EL 10% DE APPLE, SI NADA HUBIERA CAMBIADO",
+    "value": 500000000000
+   },
+   "mult": "×625 MILLONES",
+   "stamp": "PERO HAY TRAMPA",
+   "note": "Cálculo propio, redondeado: 10% del valor en bolsa al 4/12/2026 (USD 5,03 billones), sin dilución.",
+   "noteY": 842,
+   "art": [
+    {
+     "ic": "bag",
+     "x": 1460,
+     "y": 168,
+     "w": 150,
+     "at": "venta",
+     "d": 0.5,
+     "rot": -5
+    },
+    {
+     "ic": "coin",
+     "x": 1640,
+     "y": 196,
+     "w": 112,
+     "at": "venta",
+     "d": 0.7,
+     "rot": 8
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "BALANCE",
+   "kicker": "LA TRAMPA DE ESA CUENTA",
+   "hold": 0.9,
+   "narr": [
+    "Primero: ese {10%|diez por ciento} no habría seguido siendo un {10%|diez por ciento}.",
+    "Cada vez que entran inversores nuevos, la parte de los socios se achica.",
+    "Segundo: había que aguantar medio siglo, casi quiebra incluida.",
+    "El propio Wayne escribió que no perdió miles de millones: como mucho, decenas de millones."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "Primero:"
+    },
+    "c1": {
+     "s": 2,
+     "at": "Segundo:"
+    },
+    "c2": {
+     "s": 3,
+     "at": "Wayne"
+    }
+   },
+   "cards": [
+    {
+     "ic": "chart",
+     "big": "SE ACHICA",
+     "label": "con cada inversor nuevo, la parte de los socios"
+    },
+    {
+     "ic": "hourglass",
+     "big": "50 AÑOS",
+     "label": "había que aguantar, casi quiebra incluida"
+    },
+    {
+     "ic": "pen",
+     "big": "«DECENAS»",
+     "label": "«Quizás perdí decenas de millones»: Wayne, 2012 (traducción)"
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "2011",
+   "kicker": "EL OTRO PAPEL DE ESTA HISTORIA",
+   "hold": 0.9,
+   "narr": [
+    "Eso sí: hay un papel de esta historia que terminó valiendo una fortuna.",
+    "El contrato original, con las tres firmas. Ronald Wayne lo vendió a un coleccionista en los años noventa.",
+    "En {2011|dos mil once} se remató en *{1.594.500 dólares|casi un millón seiscientos mil dólares}*: unas dos mil veces lo que él había cobrado por su parte."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "papel"
+    },
+    "c1": {
+     "s": 2,
+     "at": "1.594.500 dólares:"
+    },
+    "c2": {
+     "s": 2,
+     "at": "unas"
+    }
+   },
+   "cards": [
+    {
+     "ic": "doc",
+     "big": "EL CONTRATO",
+     "label": "el original de 1976, con las tres firmas"
+    },
+    {
+     "ic": "gavel",
+     "big": "USD 1.594.500",
+     "label": "remate de diciembre de 2011, con comisión"
+    },
+    {
+     "ic": "coin",
+     "big": "×1.993",
+     "label": "veces los USD 800 de Wayne (cálculo propio)"
+    }
+   ]
+  },
+  {
+   "type": "cita",
+   "chip": "WAYNE",
+   "kicker": "LO QUE DICE RONALD WAYNE",
+   "hold": 1.0,
+   "text": "Nunca fui rico. Pero <b>tampoco pasé hambre</b>.",
+   "by": "Ronald Wayne, en la radio pública NPR, 2010 (traducción)",
+   "ic": "person",
+   "col": "#35E0A1",
+   "artW": 380,
+   "artX": 1350,
+   "artY": 330,
+   "narr": [
+    "¿Y él qué dice de todo esto? Que nunca se arrepintió de haberse ido.",
+    "En {2010|dos mil diez} lo resumió así, en la radio pública de Estados Unidos: nunca fui rico, pero tampoco pasé hambre."
+   ],
+   "cues": {
+    "art": {
+     "s": 0,
+     "at": "¿Y"
+    },
+    "text": {
+     "s": 1,
+     "at": "lo"
+    }
+   }
+  },
+  {
+   "type": "cartas",
+   "chip": "BALANCE",
+   "kicker": "ENTONCES, ¿FUE EL PEOR NEGOCIO?",
+   "hold": 0.9,
+   "narr": [
+    "Entonces, ¿fue el peor negocio de la historia?",
+    "Mirado desde hoy, con una empresa de cinco billones de dólares, parece que sí.",
+    "Mirado desde {1976|mil novecientos setenta y seis}, fue otra cosa: alguien que prefirió no arriesgar su casa por una deuda que no controlaba.",
+    "Las decisiones se toman con lo que se sabe en el momento. Los números de hoy llegaron después."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "peor"
+    },
+    "c1": {
+     "s": 2,
+     "at": "1976,"
+    },
+    "c2": {
+     "s": 3,
+     "at": "decisiones"
+    }
+   },
+   "cards": [
+    {
+     "ic": "globe",
+     "big": "DESDE HOY",
+     "label": "una empresa de 5 billones de dólares"
+    },
+    {
+     "ic": "house",
+     "big": "DESDE 1976",
+     "label": "no arriesgar su casa por una deuda que no controlaba"
+    },
+    {
+     "ic": "scale",
+     "big": "LA CLAVE",
+     "label": "se decide con lo que se sabe en el momento"
+    }
+   ]
+  },
+  {
+   "type": "linea",
+   "chip": "RESUMEN",
+   "kicker": "EL RECORRIDO",
+   "hold": 1.0,
+   "narr": [
+    "Repasemos el recorrido.",
+    "{1976|Mil novecientos setenta y seis}: ochocientos dólares por el diez por ciento.",
+    "{1980|Mil novecientos ochenta}: sale a la bolsa a veintidós dólares la acción.",
+    "{1997|Mil novecientos noventa y siete}: a noventa días de la quiebra, según {Jobs|Yobs}.",
+    "Y hoy vale unos cinco billones de dólares."
+   ],
+   "cues": {
+    "p0": {
+     "s": 1,
+     "at": "1976:"
+    },
+    "p1": {
+     "s": 2,
+     "at": "1980:"
+    },
+    "p2": {
+     "s": 3,
+     "at": "1997:"
+    },
+    "p3": {
+     "s": 4,
+     "at": "hoy"
+    }
+   },
+   "pts": [
+    {
+     "y": "1976",
+     "label": "USD 800 por el 10%",
+     "ic": "doc"
+    },
+    {
+     "y": "1980",
+     "label": "sale a la bolsa a USD 22 la acción",
+     "ic": "chart"
+    },
+    {
+     "y": "1997",
+     "label": "a 90 días de la quiebra, según Jobs",
+     "ic": "hourglass"
+    },
+    {
+     "y": "HOY",
+     "label": "vale unos 5 billones de dólares",
+     "ic": "globe"
+    }
+   ]
+  },
+  {
+   "type": "cierre",
+   "chip": "",
+   "narr": [
+    "*{800 dólares|Ochocientos dólares}* por el diez por ciento de Apple.",
+    "Y hoy, una empresa de *cinco billones*.",
+    "Esto fue Cifra Clave: historias de empresas, contadas con datos. Si te gustó, suscríbete para ver la próxima."
+   ],
+   "cues": {
+    "recapA": {
+     "s": 0,
+     "at": "800 dólares"
+    },
+    "recapB": {
+     "s": 1,
+     "at": "una"
+    },
+    "marca": {
+     "s": 2,
+     "at": "Esto"
+    }
+   },
+   "tag": "Historias de empresas, contadas con datos.",
+   "sources": "Fuentes: Apple (preguntas frecuentes para inversores; comunicados de 2001, 2007 y 2026), informes anuales de Apple ante la SEC (1997 y 1998), comunicado de Microsoft (1997), catálogo de Sotheby's (2011), Computer History Museum, Universidad de Stanford, NPR, Reuters, Fortune, Computerworld, MacRumors, Snopes y CompaniesMarketCap. Consultadas el 5/12/2026.",
+   "legal": "Contenido informativo. No es recomendación de inversión. Voz generada con IA.",
+   "recapSize": 178,
+   "recap": [
+    {
+     "big": "USD 800",
+     "label": "EL 10% DE APPLE EN 1976"
+    },
+    {
+     "big": "5 BILLONES",
+     "label": "DE DÓLARES: SU VALOR HOY"
+    }
+   ]
+  }
+ ]
+}

@@ -12,7 +12,35 @@ import sys, os, re, json, subprocess, time
 
 W, H = 1920, 1080
 TYPES = {"contrato": ["year", "price", "sub", "docTitle"], "origen": ["yearFrom", "yearTo", "price", "count"], "compra": ["total", "from", "to"],
-         "propuesta": ["a", "b", "stamp"], "red": ["cols", "rows", "from", "toText"], "venta": ["a", "b"], "hoy": ["big", "bigUnit", "chain"], "cierre": ["tag", "legal"], "cartas": ["cards"], "dato": ["ic"], "cita": ["text", "ic"], "linea": ["pts"]}
+         "propuesta": ["a", "b", "stamp"], "red": ["cols", "rows", "from", "toText"], "venta": ["a", "b"], "hoy": ["big", "bigUnit", "chain"], "cierre": ["tag", "legal"], "cartas": ["cards"], "dato": ["ic"], "cita": ["text", "ic"], "linea": ["pts"],
+         "torta": ["parts"], "barras": ["bars"]}
+
+# --- pies: mismo calculo que largo_audio.py, para poder cambiarlos sin rehacer la voz (ver "merge") ---
+TOK = re.compile(r"\{([^{}|]*)\|([^{}]*)\}([^\s*{}]*)|([^\s*{}]+)|(\*)")
+def fichas(frase):
+    out = []
+    for m in TOK.finditer(frase):
+        if m.group(5): continue
+        if m.group(4) is not None: d = s = m.group(4)
+        else: d, s = m.group(1) + m.group(3), m.group(2) + m.group(3)
+        if out and re.fullmatch(r"[,.;:!?…]+", d): out[-1]["d"] += d; out[-1]["s"] += s; continue
+        out.append({"d": d, "s": s})
+    return out
+def peso(f):
+    return len(re.sub(r"[^0-9a-záéíóúüñ]", "", f["s"].lower())) + (3 if f["s"][-1:] in ",;" else 4 if f["s"][-1:] == ":" else 0)
+def pies(sc, i):
+    F = [fichas(x) for x in sc["narr"]]; cue = {}
+    for name, c in (sc.get("cues") or {}).items():
+        fs = F[c["s"]]; t0, t1 = sc["sent"][c["s"]]["t0"], sc["sent"][c["s"]]["t1"]
+        if c.get("end"): t = t1
+        else:
+            W = [peso(f) for f in fs]; lim = lambda x: re.sub(r"^[^\w¿¡]+|[^\w]+$", "", x.lower())
+            idx = next((k for k, f in enumerate(fs) if lim(f["d"]) == lim(c["at"])), None)
+            if idx is None: idx = next((k for k, f in enumerate(fs) if c["at"].lower() in f["d"].lower()), None)
+            if idx is None: raise SystemExit(f"escena {i}: el pie '{name}' busca «{c['at']}» y no esta en la frase {c['s']+1}")
+            t = t0 + (t1 - t0) * sum(W[:idx]) / sum(W)
+        cue[name] = round(t + c.get("off", 0), 3)
+    return cue
 
 def check(spec):
     E, Wn = [], []
@@ -63,8 +91,10 @@ elif cmd == "merge":
     new = json.load(open(src, encoding="utf-8")); old = json.load(open(work + "/spec.timed.json", encoding="utf-8"))
     TIEMPOS = ("a0", "a1", "sent", "caps", "cue", "T0", "T1")
     for i, (a, b) in enumerate(zip(new["scenes"], old["scenes"]), 1):
-        if a["narr"] != b["narr"] or a.get("cues") != b.get("cues"): raise SystemExit(f"escena {i}: cambio el guion o los pies -> volver a correr largo_audio.py")
+        if a["narr"] != b["narr"]: raise SystemExit(f"escena {i}: cambio el guion -> volver a correr largo_audio.py")
+        if a.get("hold", 0) != b.get("hold", 0): print(f"AVISO: escena {i}: cambio 'hold'; no se aplica sin volver a correr largo_audio.py")
         for k in TIEMPOS: a[k] = b[k]
+        if a.get("cues") != b.get("cues"): a["cue"] = pies(a, i); print(f"escena {i}: pies recalculados sobre la misma voz")
     for k in ("frames", "frames_total", "total", "voz"): new[k] = old[k]
     json.dump(new, open(work + "/spec.timed.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("spec.timed.json actualizado con lo visual de", src)

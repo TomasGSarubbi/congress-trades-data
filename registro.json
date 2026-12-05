@@ -1,2 +1,3 @@
-{"publicados": [{"fecha": "2026-11-28", "empresa": "Coca-Cola", "titulo": "Coca-Cola: el contrato de 1 dólar", "spec": "ejemplos/coca-cola.json"}],
- "proximas": ["Apple", "Netflix", "Amazon", "McDonald's", "Nike", "Mercado Libre", "Disney", "Toyota", "Lego", "Nintendo"]}
+{"publicados": [{"fecha": "2026-11-28", "empresa": "Coca-Cola", "titulo": "Coca-Cola: el contrato de 1 dólar", "spec": "ejemplos/coca-cola.json"},
+  {"fecha": "2026-12-05", "empresa": "Apple", "titulo": "Apple: el fundador que vendió su 10% por 800 dólares", "spec": "ejemplos/apple.json"}],
+ "proximas": ["Netflix", "Amazon", "McDonald's", "Nike", "Mercado Libre", "Disney", "Toyota", "Lego", "Nintendo"]}

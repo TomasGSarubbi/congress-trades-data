@@ -135,7 +135,48 @@ const ART = {
   squig: (w, col = '#F5F2EA') => svg(w, `<path d="M10 60 q22 -50 44 0 t44 0 t44 0 t44 0" stroke="${col}" stroke-width="10" stroke-linecap="round"/>`, '0 0 200 110'),
   plus: (w, col = '#35E0A1') => svg(w, `<path d="M100 30 V170 M30 100 H170" stroke="${col}" stroke-width="26" stroke-linecap="round"/>`),
   ring: (w, col = '#FF6A3D') => svg(w, `<circle cx="100" cy="100" r="74" stroke="${col}" stroke-width="20"/>`),
+  // --- agregados para Apple (05/12/2026): todos genericos, sin logos ni productos reconocibles ---
+  garage: w => svg(w, `<path d="M22 98 L100 34 L178 98 V184 H22 Z" fill="#2B3A86" ${SW}/><path d="M8 102 L100 26 L192 102" ${SW} stroke-width="10"/><rect x="48" y="114" width="104" height="70" rx="4" fill="#FFC83D" ${SW}/>
+    <path d="M50 137 H150 M50 160 H150" stroke="#1c1400" stroke-opacity=".35" stroke-width="5"/><circle cx="100" cy="76" r="10" fill="#35E0A1" ${SW} stroke-width="5"/>`),
+  house: w => svg(w, `<rect x="134" y="32" width="24" height="52" fill="#C97A3A" ${SW} stroke-width="6"/><rect x="32" y="98" width="136" height="86" rx="4" fill="#2B3A86" ${SW}/><path d="M12 104 L100 30 L188 104 Z" fill="#FF6A3D" ${SW}/>
+    <rect x="84" y="128" width="34" height="56" rx="4" fill="#FFC83D" ${SW} stroke-width="6"/><rect x="128" y="124" width="28" height="26" rx="3" fill="#35E0A1" ${SW} stroke-width="5"/><rect x="44" y="124" width="28" height="26" rx="3" fill="#35E0A1" ${SW} stroke-width="5"/>`),
+  computer: w => svg(w, `<rect x="34" y="16" width="132" height="106" rx="12" fill="#C9D2E8" ${SW}/><rect x="52" y="32" width="96" height="68" rx="6" fill="#141C48" ${SW} stroke-width="6"/>
+    <path d="M64 50 H104 M64 66 H124 M64 82 H92" stroke="#35E0A1" stroke-width="6" stroke-linecap="round"/><path d="M78 122 L70 146 H130 L122 122" fill="#8E9BBA" ${SW} stroke-width="6"/>
+    <rect x="20" y="150" width="160" height="36" rx="8" fill="#F3EBD8" ${SW}/><path d="M38 162 H162 M44 175 H156" stroke="#141C48" stroke-opacity=".45" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>`),
+  board: w => svg(w, `<rect x="14" y="40" width="172" height="124" rx="8" fill="#46704A" ${SW}/><rect x="34" y="60" width="50" height="30" rx="3" fill="#141C48" stroke="#F5F2EA" stroke-width="4"/><rect x="100" y="60" width="66" height="22" rx="3" fill="#141C48" stroke="#F5F2EA" stroke-width="4"/>
+    <rect x="34" y="110" width="34" height="34" rx="3" fill="#141C48" stroke="#F5F2EA" stroke-width="4"/><path d="M84 74 H100 M68 126 H96 V98 H132 V82 M132 98 H166 M96 126 V144 H128" stroke="#FFC83D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="150" cy="128" r="11" fill="#FF6A3D" stroke="#F5F2EA" stroke-width="4"/><circle cx="116" cy="120" r="7" fill="#FFC83D" stroke="#F5F2EA" stroke-width="4"/>
+    <path d="M40 166 V180 M60 166 V180 M80 166 V180 M100 166 V180 M120 166 V180 M140 166 V180 M160 166 V180" stroke="#FFC83D" stroke-width="7" stroke-linecap="round"/>`),
+  smartphone: w => svg(w, `<rect x="52" y="10" width="96" height="180" rx="18" fill="#141C48" ${SW}/><rect x="64" y="30" width="72" height="130" rx="6" fill="#2B6FD6"/>
+    <rect x="72" y="42" width="22" height="22" rx="6" fill="#FFC83D"/><rect x="106" y="42" width="22" height="22" rx="6" fill="#35E0A1"/><rect x="72" y="76" width="22" height="22" rx="6" fill="#FF6A3D"/><rect x="106" y="76" width="22" height="22" rx="6" fill="#F5F2EA"/>
+    <rect x="72" y="110" width="22" height="22" rx="6" fill="#35E0A1"/><rect x="106" y="110" width="22" height="22" rx="6" fill="#FFC83D"/><path d="M86 175 H114" stroke="#F5F2EA" stroke-width="6" stroke-linecap="round"/>`),
+  headphones: w => svg(w, `<path d="M38 126 V100 C38 22 162 22 162 100 V126" ${SW} stroke-width="12"/><rect x="18" y="108" width="42" height="74" rx="14" fill="#FF6A3D" ${SW}/><rect x="140" y="108" width="42" height="74" rx="14" fill="#FF6A3D" ${SW}/>
+    <path d="M92 166 V120 L122 112 V156" stroke="#FFC83D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="83" cy="167" rx="11" ry="8" fill="#FFC83D"/><ellipse cx="113" cy="157" rx="11" ry="8" fill="#FFC83D"/>`),
+  chart: w => svg(w, `<rect x="18" y="18" width="164" height="164" rx="14" fill="#2B3A86" ${SW}/><path d="M42 150 L78 116 L104 132 L152 64" stroke="#35E0A1" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M124 58 H158 V92" stroke="#35E0A1" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`),
+  down: w => svg(w, `<rect x="18" y="18" width="164" height="164" rx="14" fill="#2B3A86" ${SW}/><path d="M42 52 L78 88 L104 70 L152 138" stroke="#FF6A3D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M124 144 H158 V110" stroke="#FF6A3D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`),
+  doc: w => svg(w, `<path d="M42 14 H130 L162 46 V186 H42 Z" fill="#F3EBD8" ${SW}/><path d="M130 14 V46 H162 Z" fill="#C9D2E8" ${SW} stroke-width="6"/><path d="M60 72 H144 M60 94 H144 M60 116 H124" stroke="#141C48" stroke-opacity=".4" stroke-width="7" stroke-linecap="round"/>
+    <path d="M58 160 q10 -24 20 -4 t18 -2 t16 2" stroke="#141C48" stroke-width="5" stroke-linecap="round"/><circle cx="134" cy="152" r="17" fill="#FF6A3D" stroke="#F5F2EA" stroke-width="5"/>`),
+  gavel: w => svg(w, `<rect x="16" y="160" width="112" height="26" rx="8" fill="#C97A3A" ${SW}/><path d="M106 96 L176 166" stroke="#F5F2EA" stroke-width="26" stroke-linecap="round"/><path d="M106 96 L176 166" stroke="#C97A3A" stroke-width="12" stroke-linecap="round"/>
+    <g transform="rotate(-45 92 82)"><rect x="42" y="56" width="100" height="52" rx="10" fill="#FFC83D" ${SW}/><path d="M62 56 V108 M122 56 V108" stroke="#1c1400" stroke-opacity=".3" stroke-width="6"/></g>`),
+  buoy: w => svg(w, `<circle cx="100" cy="100" r="58" stroke="#F5F2EA" stroke-width="40"/><circle cx="100" cy="100" r="58" stroke="#FF6A3D" stroke-width="40" stroke-dasharray="45.55 45.55" transform="rotate(22.5 100 100)"/>
+    <circle cx="100" cy="100" r="80" ${SW}/><circle cx="100" cy="100" r="36" ${SW}/>`),
+  door: w => svg(w, `<rect x="38" y="16" width="100" height="170" rx="6" fill="#141C48" ${SW}/><path d="M38 16 L108 36 V186 H38 Z" fill="#C97A3A" ${SW}/><circle cx="94" cy="110" r="7" fill="#FFC83D"/>
+    <path d="M128 104 H186 M164 80 L188 104 L164 128" stroke="#35E0A1" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`),
+  calendar: (w, txt = '90') => svg(w, `<rect x="22" y="34" width="156" height="152" rx="14" fill="#F3EBD8" ${SW}/><path d="M22 80 H178 V48 Q178 34 164 34 H36 Q22 34 22 48 Z" fill="#FF6A3D" ${SW}/><path d="M62 18 V50 M138 18 V50" ${SW} stroke-width="12"/>
+    <text x="100" y="162" text-anchor="middle" font-family="Anton" font-size="${txt.length > 2 ? 58 : 78}" fill="#141C48">${txt}</text>`),
+  scale: w => svg(w, `<path d="M100 30 V170" ${SW} stroke-width="10"/><path d="M58 182 H142" ${SW} stroke-width="14"/><path d="M34 58 H166" ${SW} stroke-width="10"/><circle cx="100" cy="32" r="12" fill="#FFC83D" ${SW} stroke-width="6"/>
+    <path d="M34 58 L14 112 M34 58 L54 112 M166 58 L146 112 M166 58 L186 112" ${SW} stroke-width="5"/><path d="M6 112 H62 Q58 140 34 140 Q10 140 6 112 Z" fill="#35E0A1" ${SW} stroke-width="6"/><path d="M138 112 H194 Q190 140 166 140 Q142 140 138 112 Z" fill="#FF6A3D" ${SW} stroke-width="6"/>`),
+  mouse: w => svg(w, `<path d="M100 62 C100 34 132 40 126 8" ${SW} stroke-width="7"/><rect x="54" y="60" width="92" height="128" rx="44" fill="#F3EBD8" ${SW}/><path d="M56 112 H144 M100 62 V112" stroke="#141C48" stroke-opacity=".5" stroke-width="6"/><rect x="92" y="76" width="16" height="26" rx="8" fill="#FF6A3D"/>`),
+  tv: w => svg(w, `<path d="M70 12 L100 46 L134 8" ${SW} stroke-width="7"/><rect x="16" y="46" width="168" height="126" rx="16" fill="#C97A3A" ${SW}/><rect x="32" y="62" width="106" height="94" rx="12" fill="#2B6FD6" ${SW} stroke-width="6"/>
+    <path d="M46 134 L70 102 L90 122 L110 90 L126 110" stroke="#F5F2EA" stroke-opacity=".65" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="161" cy="86" r="9" fill="#FFC83D" ${SW} stroke-width="4"/><circle cx="161" cy="118" r="9" fill="#FFC83D" ${SW} stroke-width="4"/>
+    <path d="M48 172 L40 192 M152 172 L160 192" ${SW}/>`),
+  sign: (w, txt = 'CERRADO') => svg(w, `<path d="M100 22 L44 80 M100 22 L156 80" ${SW} stroke-width="6"/><circle cx="100" cy="20" r="9" fill="#FFC83D" ${SW} stroke-width="5"/><rect x="12" y="80" width="176" height="86" rx="10" fill="#FF6A3D" ${SW}/>
+    <text x="100" y="141" text-anchor="middle" font-family="Anton" font-size="${Math.min(50, 330 / txt.length)}" fill="#F5F2EA">${txt}</text>`),
 };
+const COL = { amber: '#FFC83D', coral: '#FF6A3D', mint: '#35E0A1', soft: '#C9D2E8', blue: '#2B6FD6', muted: '#8E9BBA', white: '#F5F2EA' };
+const colr = (c, alt = 'amber') => COL[c] || c || COL[alt];
 function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
 const REG = {};
@@ -153,7 +194,7 @@ REG.contrato = {
       <div class="abs kick k1" style="left:832px;top:226px">${s.kicker}</div>
       <div class="abs kick k2" style="left:832px;top:226px;color:var(--amber)">${s.kicker2 || ''}</div>
       <div class="abs an yr" style="left:822px;top:286px;font-size:330px;transform-origin:0 50%">${s.year}</div>
-      <div class="abs an pr" style="left:822px;top:262px;font-size:400px;color:var(--amber);transform-origin:38% 55%">${s.price}</div>
+      <div class="abs an pr" style="left:822px;top:${262 + (400 - (s.priceSize || 400)) * .55}px;font-size:${s.priceSize || 400}px;color:var(--amber);transform-origin:38% 55%;white-space:nowrap">${s.price}</div>
       <div class="abs sub" style="left:832px;top:706px;font-weight:600;font-size:44px;line-height:1.28;color:var(--soft)">${s.sub}</div>
       <div class="abs chipx c-coral dd" style="left:1392px;top:150px;height:76px;font-size:36px;transform-origin:50% 50%">${s.doubt || ''}</div>`;
     const L = Q(r, '.lines'); [92, 100, 84, 96, 70, 100, 88, 58].forEach(w => { const d = $('div', 'ln'); d.style.width = w + '%'; L.appendChild(d); });
@@ -319,11 +360,11 @@ REG.venta = {
   build(r, s) {
     let dots = ''; for (let i = 0; i < 54; i++) dots += `<i style="position:absolute;left:${(i % 27) * 22}px;top:${Math.floor(i / 27) * 22}px;width:12px;height:12px;border-radius:50%;background:#FFC83D"></i>`;
     const m = Math.round(s.b.value / s.a.value / 10) * 10;
-    r.innerHTML = `
+    r.innerHTML = (s.kicker ? head(s) : '') + `
       <div class="abs kick fk" style="left:150px;top:372px">${s.flowKick || ''}</div>
-      <div class="abs fl" style="left:150px;top:170px;display:flex;align-items:center;gap:26px">
+      <div class="abs fl" style="left:150px;top:170px;display:flex;align-items:center;gap:26px">` + (s.flow ? `
         ${IC.flask(74)}<span class="an" style="font-size:50px">${s.flow[0]}</span>${IC.arrow(130)}
-        <span style="position:relative;display:inline-block;width:594px;height:36px">${dots}</span><span class="an" style="font-size:50px">${s.flow[1]}</span></div>
+        <span style="position:relative;display:inline-block;width:594px;height:36px">${dots}</span><span class="an" style="font-size:50px">${s.flow[1]}</span>` : '') + `</div>
       <div class="abs ra" style="left:150px;top:346px;width:1620px">
         <div class="kick" style="font-size:28px">${s.a.label}</div>
         <div style="display:flex;align-items:center;gap:26px;margin-top:14px"><div style="width:6px;height:64px;background:var(--amber);border-radius:3px"></div><div class="an" style="font-size:72px">USD ${nf(s.a.value)}</div></div></div>
@@ -331,11 +372,12 @@ REG.venta = {
         <div class="kick" style="font-size:28px">${s.b.label}</div>
         <div style="position:relative;margin-top:14px;height:96px;background:rgba(255,255,255,.06);border-radius:12px;overflow:hidden"><div class="bar" style="position:absolute;left:0;top:0;height:100%;width:0;background:var(--amber);border-radius:12px"></div></div>
         <div class="an vv" style="font-size:124px;color:var(--amber);margin-top:16px">USD 0</div></div>
-      <div class="abs mu an" style="left:1318px;top:350px;font-size:104px;background:var(--coral);color:#1b0b05;border-radius:20px;padding:10px 30px 16px;transform-origin:50% 50%">×${nf(m)}</div>
-      <div class="abs nt" style="right:150px;top:806px;font-weight:600;font-size:26px;color:var(--muted)">${s.note}</div>`;
+      <div class="abs mu an" style="right:150px;top:350px;font-size:104px;background:var(--coral);color:#1b0b05;border-radius:20px;padding:10px 30px 16px;transform-origin:50% 50%;white-space:nowrap">${s.mult || '×' + nf(m)}</div>
+      <div class="abs nt" style="right:150px;top:${s.noteY || 806}px;font-weight:600;font-size:26px;color:var(--muted)">${s.note}</div>` + (s.stamp ? `
+      <div class="abs sp" style="right:150px;top:690px;transform-origin:70% 50%"><span class="chipx c-amber" style="height:80px;font-size:38px">${s.stamp}</span></div>` : '');
   },
   draw(r, s, t) {
-    const c = s.cue, fl = Q(r, '.fl');
+    const c = s.cue, fl = Q(r, '.fl'); if (s.kicker) drawHead(r, s, t); if (s.stamp) slam(Q(r, '.sp'), t, c.sello ?? 1e9, .4, -3);
     const up = eio((t - c.costo + .55) / .55); fl.style.opacity = cl((t - s.T0 - .15) / .3); fl.style.transformOrigin = '0 50%'; fl.style.transform = `translateY(${(1 - up) * 306}px) scale(${1.08 - .08 * up})`; pop(Q(r, '.fk'), t, s.a0 + .1); if (up > 0) Q(r, '.fk').style.opacity = Math.min(+Q(r, '.fk').style.opacity, 1 - up * 1.6); fl.querySelectorAll('i').forEach((d, i) => { d.style.opacity = cl((t - s.a0 - .8 - i * .03) / .15); });
     if (t > c.costo - .3) fl.style.opacity = 1 - .55 * cl((t - c.costo + .3) / .4);
     pop(Q(r, '.ra'), t, c.costo, .45, 40); pop(Q(r, '.rb'), t, c.venta - .45, .45, 40);
@@ -377,13 +419,14 @@ REG.cierre = {
     const R = s.recap || [];
     r.innerHTML = `
       <div class="abs rc" style="left:0;top:236px;width:1920px;display:flex;justify-content:center;align-items:center;gap:70px">
-        <div class="ra" style="text-align:center;transform-origin:50% 50%"><div class="an" style="font-size:300px;color:var(--amber)">${R[0] ? R[0].big : ''}</div><div class="kick" style="margin-top:18px">${R[0] ? R[0].label : ''}</div></div>
+        <div class="ra" style="text-align:center;transform-origin:50% 50%"><div class="an" style="font-size:${s.recapSize || 300}px;color:var(--amber);white-space:nowrap">${R[0] ? R[0].big : ''}</div><div class="kick" style="margin-top:18px">${R[0] ? R[0].label : ''}</div></div>
         <div class="rx">${IC.arrow(170, '#8E9BBA')}</div>
-        <div class="rb" style="text-align:center;transform-origin:50% 50%"><div class="an" style="font-size:300px">${R[1] ? R[1].big : ''}</div><div class="kick" style="margin-top:18px">${R[1] ? R[1].label : ''}</div></div></div>
+        <div class="rb" style="text-align:center;transform-origin:50% 50%"><div class="an" style="font-size:${s.recapSize || 300}px;white-space:nowrap">${R[1] ? R[1].big : ''}</div><div class="kick" style="margin-top:18px">${R[1] ? R[1].label : ''}</div></div></div>
       <div class="abs an br" style="left:0;top:226px;width:1920px;text-align:center;font-size:230px;color:var(--amber);transform-origin:50% 50%">${SPEC.brand}</div>
       <div class="abs tg" style="left:0;top:488px;width:1920px;text-align:center;font-weight:700;font-size:52px">${s.tag}</div>
-      <div class="abs so" style="left:310px;top:636px;width:1300px;text-align:center;font-weight:500;font-size:27px;line-height:1.4;color:var(--muted)">${s.sources}</div>
-      <div class="abs lg" style="left:0;top:760px;width:1920px;text-align:center;font-weight:700;font-size:30px;color:var(--soft)">${s.legal}</div>`;
+      <div class="abs" style="left:0;top:${s.sourcesY || 636}px;width:1920px;display:flex;flex-direction:column;align-items:center">
+        <div class="so" style="width:${s.sourcesW || 1300}px;text-align:center;font-weight:500;font-size:27px;line-height:1.4;color:var(--muted)">${s.sources}</div>
+        <div class="lg" style="margin-top:${(s.sources || '').length > 300 ? 22 : 48}px;text-align:center;font-weight:700;font-size:30px;color:var(--soft)">${s.legal}</div></div>`;
   },
   draw(r, s, t) {
     const c = s.cue, m = c.marca ?? s.a0;
@@ -474,6 +517,55 @@ REG.linea = {
     Q(r, '.lf').style.width = cl(prog) * 100 + '%';
   }
 };
+// torta: una dona que se reparte en 2 a 5 partes. parts: [{v, big, label, sub, color}] ; ic = dibujo del centro ; note. Pies p0, p1...
+REG.torta = {
+  build(r, s) {
+    const R = 190, C = 2 * Math.PI * R, P = s.parts, N = P.length, tot = P.reduce((a, p) => a + p.v, 0), top = s.head ? 326 : 262, rh = Math.min(150, (s.head ? 520 : 584) / N), bf = Math.min(112, rh * .78);
+    let acc = 0; const mw = Math.max(...P.map(p => p.big.length)) * bf * .5 + 10;
+    const arcs = P.map(p => { const a0 = acc / tot; acc += p.v; p._len = p.v / tot * C;
+      return `<circle class="sl" cx="260" cy="260" r="${R}" fill="none" stroke="${colr(p.color)}" stroke-width="96" stroke-dasharray="0 ${C}" transform="rotate(${-90 + a0 * 360} 260 260)"/>`; }).join('');
+    r.innerHTML = head(s) + `
+      <div class="abs dn" style="left:160px;top:${s.head ? 322 : 290}px;width:520px;height:520px">
+        <svg width="520" height="520" viewBox="0 0 520 520"><circle cx="260" cy="260" r="${R}" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="96"/>${arcs}</svg>
+        <div class="dc" style="position:absolute;left:0;top:0;width:520px;height:520px;display:flex;align-items:center;justify-content:center;transform-origin:50% 55%">${s.ic ? wob(s.ic, s.artW || 180, s.col) : ''}</div></div>
+      <div class="abs lg" style="left:790px;top:${top + ((s.head ? 520 : 584) - rh * N) / 2}px;width:980px">` + P.map(p => `
+        <div class="lr" style="display:flex;align-items:center;gap:28px;height:${rh}px">
+          <div style="flex:none;width:30px;height:${rh * .6}px;border-radius:8px;background:${colr(p.color)}"></div>
+          <div class="an" style="flex:none;font-size:${bf}px;min-width:${mw}px;color:${colr(p.color)};white-space:nowrap">${p.big}</div>
+          <div><div style="font-weight:800;font-size:${N > 3 ? 40 : 46}px;line-height:1.1">${p.label}</div>${p.sub ? `<div style="font-weight:600;font-size:${N > 3 ? 27 : 30}px;line-height:1.2;color:var(--soft);margin-top:6px">${p.sub}</div>` : ''}</div></div>`).join('') + `</div>
+      <div class="abs nt" style="right:150px;top:872px;font-weight:600;font-size:24px;color:var(--muted)">${s.note || ''}</div>`;
+    s._C = C;
+  },
+  draw(r, s, t) {
+    drawHead(r, s, t); pop(Q(r, '.dn'), t, s.a0 + .05, .5, 50); Q(r, '.dc').style.transform = `scale(${tw(t, s.a0 + .3, .5, ebk)})`;
+    const sl = r.querySelectorAll('.sl'), lr = r.querySelectorAll('.lr'); let prev = s.a0;
+    s.parts.forEach((p, i) => { const t0 = cueOr(s, 'p' + i, i ? prev + .55 : s.a0 + .5); prev = t0; const q = tw(t, t0, .7, eio);
+      sl[i].setAttribute('stroke-dasharray', `${Math.max(0, p._len * q - 7)} ${s._C}`); pop(lr[i], t, t0 + .05, .45, 30); });
+    pop(Q(r, '.nt'), t, prev + 1.1);
+  }
+};
+// barras: 2 a 7 barras verticales, con negativos. bars: [{label, v, text, color}] ; note ; valSize. Pies b0, b1...
+REG.barras = {
+  build(r, s) {
+    const B = s.bars, N = B.length, top = s.head ? 336 : 262, bot = 826, x0 = 170, x1 = 1750, slot = (x1 - x0) / N, bw = Math.min(230, slot * .58), vs = s.valSize || 68;
+    const mx = Math.max(0, ...B.map(b => b.v)), mn = Math.min(0, ...B.map(b => b.v)), lab = 62, val = vs + 22;
+    const padT = mx > 0 ? val : lab, padB = mn < 0 ? val : lab, H = bot - top - padT - padB, k = H / ((mx - mn) || 1), zy = top + padT + mx * k;
+    r.innerHTML = head(s) + `<div class="abs ax" style="left:${x0}px;top:${zy - 3}px;width:${x1 - x0}px;height:6px;border-radius:3px;background:rgba(255,255,255,.3)"></div>` + B.map((b, i) => {
+      const cx = x0 + slot * (i + .5), h = Math.max(6, Math.abs(b.v) * k), neg = b.v < 0, col = colr(b.color, neg ? 'coral' : 'amber');
+      return `<div class="abs br" style="left:${cx - bw / 2}px;top:${neg ? zy + 3 : zy - 3 - h}px;width:${bw}px;height:${h}px;background:${col};border-radius:${neg ? '0 0 14px 14px' : '14px 14px 0 0'};transform-origin:50% ${neg ? '0%' : '100%'}"></div>
+        <div class="abs an bv" style="left:${cx - slot / 2}px;top:${neg ? zy + h + 14 : zy - h - vs - 18}px;width:${slot}px;text-align:center;font-size:${vs}px;color:${col};white-space:nowrap">${b.text != null ? b.text : nf(b.v)}</div>
+        <div class="abs bl" style="left:${cx - slot / 2}px;top:${neg ? zy - lab + 4 : zy + 14}px;width:${slot}px;text-align:center;font-weight:800;font-size:38px;letter-spacing:.04em;color:var(--soft);white-space:nowrap">${b.label}</div>`; }).join('') + `
+      <div class="abs nt" style="right:150px;top:872px;font-weight:600;font-size:24px;color:var(--muted)">${s.note || ''}</div>`;
+  },
+  draw(r, s, t) {
+    drawHead(r, s, t); pop(Q(r, '.ax'), t, s.T0 + .25, .4, 0);
+    const br = r.querySelectorAll('.br'), bv = r.querySelectorAll('.bv'), bl = r.querySelectorAll('.bl'); let prev = s.T0;
+    s.bars.forEach((b, i) => { const t0 = cueOr(s, 'b' + i, i ? prev + .25 : s.T0 + .4); prev = t0;
+      br[i].style.opacity = cl((t - t0) / .08); br[i].style.transform = `scaleY(${tw(t, t0, .7, eio)})`; pop(bv[i], t, t0 + .5, .4, neg(b) ? -24 : 24); pop(bl[i], t, t0 - .05, .35, 0); });
+    pop(Q(r, '.nt'), t, prev + 1.2);
+  }
+};
+const neg = b => b.v < 0;
 
 // ---------- montaje ----------
 const SC = SPEC.scenes, host = document.getElementById('scenes'), roots = [];

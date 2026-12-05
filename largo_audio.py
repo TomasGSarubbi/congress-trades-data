@@ -3,6 +3,7 @@
 Uso:
   python3 -I largo_audio.py <spec.json> <carpeta_de_trabajo> [--voz M1] [--vel 1.0] [--pasos 16]
   python3 -I largo_audio.py <spec.json> <carpeta_de_trabajo> --externo <carpeta_con_l01.mp3_l02.mp3_...>
+  python3 -I largo_audio.py <spec.json> <carpeta_de_trabajo> --solo 4,11     (rehace solo esas escenas; las otras tomas se reutilizan)
 
 Escribe <carpeta>/voz.wav (-14 LUFS) y <carpeta>/spec.timed.json (tiempos de escenas, frases, subtitulos y pies).
 
@@ -28,6 +29,8 @@ def opt(name, default=None):
         i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
     return default
 VOZ, VEL, PASOS, EXTERNO = opt("--voz", "M1"), float(opt("--vel", "1.0")), int(opt("--pasos", "16")), opt("--externo")
+SOLO = opt("--solo")                                    # "4,11": rehace solo esas escenas; las demas reutilizan <carpeta>/lineas/lNN.wav
+SOLO = {int(x) for x in SOLO.split(",")} if SOLO else None
 SPEC, WORK = args[0], args[1]
 os.makedirs(WORK, exist_ok=True)
 spec = json.load(open(SPEC, encoding="utf-8"))
@@ -86,11 +89,15 @@ try:
     from num2words import num2words
 except ImportError:
     num2words = None
+ROMANOS = {"ii": "dos", "iii": "tres", "iv": "cuatro", "vi": "seis", "vii": "siete", "viii": "ocho", "ix": "nueve", "xi": "once", "xii": "doce"}   # "Apple II" dicho "Apple dos"
 def plano(t):
     t = t.lower().replace("-", " ")
     t = re.sub(r"\$\s*(\d[\d.,]*\d|\d)", r"\1 dolares", t)          # "$2,300" -> "2,300 dolares"
     t = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", t)                   # separador de miles a la inglesa
     t = re.sub(r"(\d)\s*¢", r"\1 centavos", t)
+    t = re.sub(r"(\d)\s*%", r"\1 por ciento", t)                    # "10%" -> "10 por ciento"
+    for _ in range(3): t = re.sub(r"(\d)\.(\d{3})(?!\d)", r"\1\2", t)   # 36.000 -> 36000 (para no confundirlo con un decimal)
+    t = re.sub(r"(\d+)[.,](\d{1,2})(?!\d)", r"\1 coma \2", t)       # "666,66" o "4.6" -> "666 coma 66"
     if num2words:
         def rep(m):
             try: return " " + num2words(int(re.sub(r"[.,]", "", m.group(0))), lang="es") + " "
@@ -98,9 +105,22 @@ def plano(t):
         t = re.sub(r"\d[\d.]*\d|\d", rep, t)
     t = "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
     w = re.sub(r"[^a-zñ ]+", " ", t).split()
-    return ["un" if x in ("uno", "una") else x for x in w]
+    w = [x for k, x in enumerate(w) if not (x == "dolares" and k and w[k - 1] == "dolares")]   # el oido a veces escribe "$22 dolares"
+    return ["un" if x in ("uno", "una") else ROMANOS.get(x, x) for x in w]
+ALIAS = {}   # nombres escritos como suenan, {Jobs|Yobs}: si el oido escribe "Jobs", vale igual que "Yobs"
+def alias(F):
+    for fs in F:
+        for f in fs:
+            d, s = plano(f["d"]), plano(f["s"])
+            if d and s and d != s and not re.search(r"\d", f["d"]): ALIAS[" ".join(d)] = " ".join(s)
 def parecido(ref, hyp):
     a, b = plano(ref), plano(hyp)
+    if ALIAS:                                              # en los dos lados: "Steve Jobs" y "Yobs" quedan iguales
+        def un(w):
+            t = " " + " ".join(w) + " "
+            for d, s in ALIAS.items(): t = t.replace(" " + d + " ", " " + s + " ")
+            return t.split()
+        a, b = un(a), un(b)
     sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
     dif = [(" ".join(a[i1:i2]) or "-") + " -> " + (" ".join(b[j1:j2]) or "-") for tag, i1, i2, j1, j2 in sm.get_opcodes() if tag != "equal"]
     return sm.ratio(), dif
@@ -175,14 +195,16 @@ def ubicar(s, pesos):
 lead, gap, tail = spec.get("lead", 0.5), spec.get("gap", 0.65), spec.get("tail", 2.0)
 pistas, T, avisos = [], lead, []
 for i, sc in enumerate(spec["scenes"]):
-    F = [fichas(x) for x in sc["narr"]]
+    F = [fichas(x) for x in sc["narr"]]; alias(F)
     texto = " ".join(dicho(f) for f in F)
-    mejor = None
-    for intento in range(1, 2 if EXTERNO else 6):
-        s = recorta(externo(i) if EXTERNO else supertonic(texto))
+    mejor = None; guardada = f"{WORK}/lineas/l{i+1:02d}.wav"
+    reusar = SOLO is not None and (i + 1) not in SOLO and os.path.exists(guardada)
+    for intento in range(1, 2 if (EXTERNO or reusar) else 7):
+        if reusar: s = sf.read(guardada, dtype="float32")[0]
+        else: s = recorta(externo(i) if EXTERNO else supertonic(texto))
         r, dif = parecido(texto, oir(s, SR))
         if mejor is None or r > mejor[1]: mejor = (s, r, dif, intento)
-        if r >= 0.985: break
+        if r >= 0.999: break                                   # se queda con la primera toma perfecta; si no hay, con la mejor de seis
     s, r, dif, intento = mejor
     frases = ubicar(s, [sum(peso(f) for f in fs) for fs in F])
     ok_fr = []
@@ -232,9 +254,15 @@ for a0, s in pistas: mix[int(a0 * SR): int(a0 * SR) + len(s)] += s
 mix = mix[: int(total * SR)]
 sf.write(WORK + "/voz_cruda.wav", mix, SR)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", WORK + "/voz_cruda.wav", "-af", NIVEL, "-ar", "48000", "-ac", "2", WORK + "/voz.wav"], check=True)
-err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", WORK + "/voz.wav", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
-summ = err[err.rfind("Summary:"):]
-lufs = re.search(r"I:\s+(-?[\d.]+) LUFS", summ).group(1); pico = re.search(r"Peak:\s+(-?[\d.]+) dBFS", summ).group(1)
+def medir():
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", WORK + "/voz.wav", "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    summ = err[err.rfind("Summary:"):]
+    return re.search(r"I:\s+(-?[\d.]+) LUFS", summ).group(1), re.search(r"Peak:\s+(-?[\d.]+) dBFS", summ).group(1)
+lufs, pico = medir()
+g = min(-14.0 - float(lufs), -1.5 - float(pico))            # loudnorm en una pasada suele quedar corto: se sube lo que falta sin pasar de -1,5 dBFS de pico
+if g > 0.2:
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", WORK + "/voz.wav", "-af", f"volume={g:.2f}dB", "-ar", "48000", "-ac", "2", WORK + "/voz_g.wav"], check=True)
+    os.replace(WORK + "/voz_g.wav", WORK + "/voz.wav"); lufs, pico = medir()
 spec["voz"] = {"motor": "externo" if EXTERNO else "supertonic-3", "voz": os.path.basename(EXTERNO.rstrip("/")) if EXTERNO else VOZ, "velocidad": VEL, "lufs": float(lufs)}
 json.dump(spec, open(WORK + "/spec.timed.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 pal = sum(len(" ".join(dicho(fichas(x)) for x in s_["narr"]).split()) for s_ in sc)
