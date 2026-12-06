@@ -1,0 +1,295 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "COMPARACIÓN",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "FONDOS VS. ÍNDICE",
+  "cifra": "92,6",
+  "sufijo": "%",
+  "abajo": "NO GANÓ",
+  "pregunta": "¿QUÉ LES PASÓ?",
+  "dibujo": "grafico",
+  "fondo": "azul",
+  "titulo": "9 de 10 fondos activos no le ganaron al S&P 500 en 20 años"
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "FONDOS ACTIVOS VS. S&P 500",
+   "value": 92.6,
+   "decimals": 1,
+   "suffix": "%",
+   "countDur": 0.5,
+   "color": "amber",
+   "label": "NO LE GANÓ AL ÍNDICE",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "ACCIONES DE EE. UU.",
+     "color": "outline",
+     "cue": 1
+    },
+    {
+     "text": "EN 20 AÑOS",
+     "color": "amber",
+     "cue": 3
+    }
+   ],
+   "max": 100,
+   "rows": [
+    {
+     "label": "No le ganaron",
+     "value": 92.61,
+     "display": "92,6%",
+     "color": "coral",
+     "cue": 2
+    },
+    {
+     "label": "Le ganaron",
+     "value": 7.39,
+     "display": "7,4%",
+     "color": "mint",
+     "cue": 4
+    }
+   ],
+   "foot": "Fondos activos de acciones de empresas grandes de EE. UU., 20 años al 30/6/2026. Cerrados o fusionados: «no le ganaron». Fuente: SPIVA.",
+   "lines": [
+    {
+     "tts": "Nueve de cada diez fondos que eligen acciones no le ganaron en veinte años al ese y pe quinientos.",
+     "caps": [
+      [
+       "*9 de cada 10* fondos",
+       "Nueve de cada diez fondos"
+      ],
+      "que eligen acciones",
+      "no le ganaron",
+      [
+       "en *20 años*",
+       "en veinte años"
+      ],
+      [
+       "al *S&P 500.*",
+       "al ese y pe quinientos."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "LOS FONDOS DE 2006, 20 AÑOS DESPUÉS",
+   "center": {
+    "big": "690",
+    "small": "FONDOS",
+    "cue": 0
+   },
+   "parts": [
+    {
+     "label": "Cerraron o se fusionaron",
+     "value": 63.48,
+     "pct": "63,5",
+     "color": "coral",
+     "cue": 1
+    },
+    {
+     "label": "Siguen y sí le ganaron",
+     "value": 7.39,
+     "pct": "7,4",
+     "color": "mint",
+     "cue": 3
+    },
+    {
+     "label": "Siguen y no le ganaron",
+     "value": 29.13,
+     "pct": "29,1",
+     "color": "soft",
+     "cue": 3
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Eran seiscientos noventa: casi dos de cada tres ya no existen.",
+     "caps": [
+      [
+       "Eran *690:*",
+       "Eran seiscientos noventa:"
+      ],
+      [
+       "casi *2 de cada 3*",
+       "casi dos de cada tres"
+      ],
+      "ya no existen."
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "Solo el siete por ciento siguió y le ganó.",
+     "caps": [
+      [
+       "Solo el *7%*",
+       "Solo el siete por ciento"
+      ],
+      "siguió y le ganó."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "DESPUÉS DE COMISIONES",
+   "left": "FONDO CON COSTOS",
+   "op": "VS.",
+   "right": "ÍNDICE SIN COSTOS",
+   "leftCue": 0,
+   "kickerCue": 1,
+   "opCue": 3,
+   "rightCue": 3,
+   "cta": "like",
+   "ctaCue": 1,
+   "foot": "No se puede invertir directamente en un índice, y su rendimiento no descuenta comisiones ni gastos. Fuente: S&P Dow Jones Indices.",
+   "lines": [
+    {
+     "tts": "La cuenta es después de comisiones: el fondo las cobra; el índice no.",
+     "caps": [
+      "La cuenta es",
+      "después de *comisiones:*",
+      "el fondo *las cobra;*",
+      "el *índice* no."
+     ],
+     "gap": 0.4
+    }
+   ],
+   "ctaDur": 2.24
+  },
+  {
+   "type": "columns",
+   "title": "LE GANARON AL S&P 500 · A JUN. 2026",
+   "cues": [
+    0,
+    0,
+    3
+   ],
+   "cols": [
+    {
+     "label": "20 AÑOS",
+     "sub": "desde jul. 2006",
+     "value": 7.39,
+     "display": "7,4%",
+     "color": "amber"
+    },
+    {
+     "label": "1 AÑO",
+     "sub": "desde jul. 2025",
+     "value": 21.31,
+     "display": "21,3%",
+     "color": "soft"
+    },
+    {
+     "label": "6 MESES",
+     "sub": "desde ene. 2026",
+     "value": 32.82,
+     "display": "32,8%",
+     "color": "mint",
+     "hl": true
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Pero en el primer semestre de dos mil veintiséis le ganó casi uno de cada tres.",
+     "caps": [
+      "Pero en el",
+      "primer semestre",
+      [
+       "de *2026*",
+       "de dos mil veintiséis"
+      ],
+      "le ganó",
+      [
+       "casi *1 de cada 3.*",
+       "casi uno de cada tres."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "SUPERADOS POR SU ÍNDICE EN 10 AÑOS",
+   "max": 100,
+   "cues": [
+    0,
+    4
+   ],
+   "rows": [
+    {
+     "label": "México",
+     "sub": "41 fondos · índice S&P/BMV IRT",
+     "value": 75.61,
+     "display": "75,6%",
+     "color": "amber"
+    },
+    {
+     "label": "Chile",
+     "sub": "42 fondos · índice S&P Chile BMI",
+     "value": 88.1,
+     "display": "88,1%",
+     "color": "coral"
+    }
+   ],
+   "foot": "Fondos de acciones locales, 10 años al 30/6/2026. Incluye cerrados o fusionados: 17% de los fondos en México, 71% en Chile. Fuente: SPIVA.",
+   "cta": "seguir",
+   "ctaCue": 4,
+   "lines": [
+    {
+     "tts": "En México, a diez años, quedaron atrás tres de cada cuatro; en Chile, casi nueve de cada diez.",
+     "caps": [
+      "En *México,*",
+      [
+       "a 10 años,",
+       "a diez años,"
+      ],
+      "quedaron atrás",
+      [
+       "*3 de cada 4;*",
+       "tres de cada cuatro;"
+      ],
+      "en *Chile,*",
+      [
+       "casi *9 de cada 10.*",
+       "casi nueve de cada diez."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ],
+   "ctaDelay": 0.3
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuente: informes SPIVA de S&P Dow Jones Indices (que elabora esos índices), EE. UU. y América Latina, datos al 30/6/2026. «Le ganaron» y cerrados o fusionados: cálculo propio. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ]
+}
