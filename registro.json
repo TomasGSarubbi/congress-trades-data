@@ -101,5 +101,22 @@
    "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml",
    "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
   ]
+ },
+ {
+  "fecha": "2026-12-06",
+  "serie": "¿DE DÓNDE VIENE?",
+  "tema": "gentrificacion",
+  "pregunta": "¿Qué es la gentrificación?",
+  "origen": "Año en Búsquedas 2025 (Colombia), lista «Qué es…», según Xataka Colombia (tendencias de hoy y la página oficial de Google no se pudieron abrir en la sesión)",
+  "titulo": "¿Qué es la gentrificación y de dónde viene?",
+  "cifra": "1964",
+  "miniatura": "NACIÓ EN LONDRES · 1964 · ¿QUÉ PALABRA? · casa + calendario · azul",
+  "spec": "publicados/2026-12-06_gentrificacion.json",
+  "fuentes": [
+   "https://dle.rae.es/gentrificar",
+   "https://www.ucl.ac.uk/bartlett/ideas/100-years-bartlett/ruth-glass-and-coining-gentrification",
+   "https://www.kqed.org/news/136343/gentrification-a-word-from-another-place-and-time",
+   "https://www.xataka.com.co/aplicaciones/year-in-search-2025-que-busco-colombia-google-durante-este-ano-eliminatorias-al-mundial-magnicidio-lista-clinton-ascenso-leon-xiv-busquedas-populares/amp"
+  ]
  }
 ]

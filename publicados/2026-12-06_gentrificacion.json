@@ -1,0 +1,195 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿DE DÓNDE VIENE?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "¿SABÍAS QUE…?",
+   "text": "1964",
+   "color": "amber",
+   "label": "UNA PALABRA NACIÓ EN LONDRES",
+   "valueCue": 1,
+   "chips": [
+    {
+     "text": "HACE 62 AÑOS",
+     "color": "outline",
+     "cue": 1
+    }
+   ],
+   "lines": [
+    {
+     "tts": "¿Sabías que esta palabra nació en Londres hace sesenta y dos años?",
+     "caps": [
+      "¿Sabías que esta palabra",
+      [
+       "nació en *Londres* hace *62 años?*",
+       "nació en Londres hace sesenta y dos años?"
+      ]
+     ],
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿QUÉ ES LA\nGENTRIFI-\nCACIÓN?",
+   "lines": [
+    {
+     "tts": "¿Qué es la gentrificación? Fue de lo más buscado en Google en Colombia.",
+     "caps": [
+      "¿Qué es la *gentrificación?*",
+      "Fue de lo más buscado",
+      "en Google en *Colombia.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "LA RESPUESTA CORTA",
+   "cues": [
+    0,
+    1,
+    2
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Un barrio popular se renueva",
+     "color": "white"
+    },
+    {
+     "chip": "2",
+     "text": "Llega gente con más dinero",
+     "color": "amber"
+    },
+    {
+     "chip": "3",
+     "text": "Los vecinos de antes se van",
+     "color": "coral"
+    }
+   ],
+   "foot": "Definición: Diccionario de la lengua española (RAE).",
+   "lines": [
+    {
+     "tts": "Es cuando un barrio popular se renueva, llega gente con más dinero, y quienes vivían ahí terminan yéndose.",
+     "caps": [
+      "Es cuando un barrio popular *se renueva,*",
+      "llega gente con *más dinero,*",
+      "y quienes vivían ahí",
+      "terminan *yéndose.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "¿Y POR QUÉ ESE NOMBRE?",
+   "left": "GENTRY",
+   "op": "=",
+   "right": "CLASE ALTA",
+   "kickerCue": 0,
+   "leftCue": 1,
+   "opCue": 2,
+   "rightCue": 2,
+   "lines": [
+    {
+     "tts": "¿Y por qué ese nombre? Viene de la palabra inglesa gentry, que significa clase social alta.",
+     "caps": [
+      "¿Y por qué ese nombre?",
+      "Viene de la palabra inglesa *gentry,*",
+      "que significa *clase social alta.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "LONDRES, 1964",
+   "text": "ISLINGTON",
+   "color": "mint",
+   "label": "BARRIOS OBREROS QUE CAMBIARON",
+   "valueCue": 1,
+   "chips": [
+    {
+     "text": "RUTH GLASS, SOCIÓLOGA",
+     "color": "amber",
+     "cue": 0
+    }
+   ],
+   "foot": "Fuentes: UCL (University College London) y KQED.",
+   "lines": [
+    {
+     "tts": "La usó primero la socióloga Ruth Glass, al ver cambiar barrios obreros de Londres, como Islington.",
+     "caps": [
+      "La usó primero la socióloga",
+      "*Ruth Glass,* al ver cambiar",
+      "barrios obreros de Londres,",
+      "como *Islington.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "EN ESPAÑOL, SEGÚN LA RAE",
+   "left": "GENTRY",
+   "op": "→",
+   "right": "GENTRIFICAR",
+   "kickerCue": 0,
+   "leftCue": 0,
+   "opCue": 1,
+   "rightCue": 1,
+   "lines": [
+    {
+     "tts": "Hoy el diccionario de la Real Academia Española ya incluye el verbo gentrificar.",
+     "caps": [
+      "Hoy el diccionario de la",
+      "*Real Academia Española*",
+      "ya incluye el verbo *gentrificar.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Pregunta del Año en Búsquedas 2025 de Google (Colombia). Fuentes: RAE, UCL y KQED. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "NACIÓ EN LONDRES",
+  "cifra": "1964",
+  "pregunta": "¿QUÉ PALABRA?",
+  "dibujo": "casa",
+  "dibujo2": "calendario",
+  "fondo": "azul",
+  "titulo": "¿Qué es la gentrificación y de dónde viene?"
+ }
+}
