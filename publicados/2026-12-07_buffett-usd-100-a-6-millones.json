@@ -1,0 +1,290 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "MERCADOS",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "BERKSHIRE · 1965–2025",
+  "arriba": "BUFFETT: USD 100 →",
+  "cifra": "6",
+  "abajo": "MILLONES",
+  "pregunta": "¿CÓMO LO HIZO?",
+  "dibujo": {
+   "svg": "<circle cx=\"100\" cy=\"100\" r=\"90\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"9\"/><rect x=\"46\" y=\"136\" width=\"108\" height=\"28\" rx=\"14\" fill=\"#FFC83D\"/><rect x=\"56\" y=\"110\" width=\"88\" height=\"28\" rx=\"14\" fill=\"#FFE08A\"/><path d=\"M72 124 H128 M64 150 H136\" stroke=\"#9a6a00\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M100 110 V60\" stroke=\"#35E0A1\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M100 90 C72 90 56 74 54 48 C82 48 98 64 100 90 Z\" fill=\"#35E0A1\"/><path d=\"M100 72 C126 72 142 56 144 30 C118 30 102 46 100 72 Z\" fill=\"#35E0A1\"/>"
+  },
+  "fondo": "violeta",
+  "titulo": "Warren Buffett (1930–2026): Berkshire subió 6.099.294%"
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "WARREN BUFFETT · 1930–2026",
+   "prefix": "USD",
+   "value": 6099394,
+   "from": 100,
+   "countDur": 1.3,
+   "color": "amber",
+   "label": "POR CADA USD 100 DE 1964 · A FIN DE 2025",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "MURIÓ EL 1 DIC. 2026",
+     "color": "outline",
+     "cue": 4
+    },
+    {
+     "text": "A LOS 96 AÑOS",
+     "color": "amber",
+     "cue": 5
+    }
+   ],
+   "dots": {
+    "count": 61,
+    "cols": 16,
+    "color": "amber",
+    "cue": 1,
+    "dur": 1.6,
+    "label": "61 años al mando de Berkshire Hathaway: 1965–2025"
+   },
+   "lines": [
+    {
+     "tts": "Cien dólares convertidos en seis millones.",
+     "caps": [
+      [
+       "*USD 100* convertidos",
+       "Cien dólares convertidos"
+      ],
+      [
+       "en *6 millones.*",
+       "en seis millones."
+      ]
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Es la cifra que deja Warren Buffett: murió el primero de diciembre, a los noventa y seis.",
+     "caps": [
+      "Es la *cifra* que deja",
+      "*Warren Buffett:*",
+      [
+       "murió el 1 de diciembre,",
+       "murió el primero de diciembre,"
+      ],
+      [
+       "a los *96.*",
+       "a los noventa y seis."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "BERKSHIRE HATHAWAY · 1965–2025",
+   "nodes": [
+    {
+     "chip": "1965",
+     "text": "Buffett toma el control de la empresa",
+     "color": "amber"
+    },
+    {
+     "chip": "2025",
+     "text": "Su último año como director ejecutivo",
+     "color": "soft"
+    },
+    {
+     "chip": "TOTAL",
+     "text": "La acción subió 6.099.294%",
+     "color": "mint"
+    }
+   ],
+   "cues": [
+    0,
+    2,
+    3
+   ],
+   "foot": "Variación del valor de mercado por acción, 1964–2025. Fuente: informe anual 2025 de Berkshire Hathaway.",
+   "lines": [
+    {
+     "tts": "Eso rindió la acción de Berkshire Hathaway en sus sesenta y un años al mando.",
+     "caps": [
+      "Eso rindió",
+      "la acción de",
+      "*Berkshire Hathaway*",
+      [
+       "en sus *61 años*",
+       "en sus sesenta y un años"
+      ],
+      "al mando."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "TASA ANUAL COMPUESTA · 1965–2025",
+   "max": 19.7,
+   "cues": [
+    1,
+    2
+   ],
+   "cols": [
+    {
+     "label": "BERKSHIRE",
+     "sub": "la acción",
+     "value": 19.7,
+     "display": "19,7%",
+     "color": "amber",
+     "hl": true
+    },
+    {
+     "label": "S&P 500",
+     "sub": "con dividendos",
+     "value": 10.5,
+     "display": "10,5%",
+     "color": "soft"
+    }
+   ],
+   "cta": "like",
+   "ctaCue": 3,
+   "lines": [
+    {
+     "tts": "La clave: casi veinte por ciento anual; el ese y pe quinientos, diez coma cinco. Parece el doble.",
+     "caps": [
+      "*La clave:*",
+      [
+       "casi *20%* anual;",
+       "casi veinte por ciento anual;"
+      ],
+      [
+       "el *S&P 500,*",
+       "el ese y pe quinientos,"
+      ],
+      [
+       "*10,5.*",
+       "diez coma cinco."
+      ],
+      "Parece el *doble.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "USD 100 DE 1964, A FIN DE 2025",
+   "max": 6099394,
+   "cues": [
+    0,
+    1
+   ],
+   "rows": [
+    {
+     "label": "BERKSHIRE",
+     "sub": "la acción: +6.099.294%",
+     "value": 6099394,
+     "display": "USD 6.099.394",
+     "color": "amber"
+    },
+    {
+     "label": "S&P 500",
+     "sub": "con dividendos: +46.061%",
+     "value": 46161,
+     "display": "USD 46.161",
+     "color": "soft"
+    }
+   ],
+   "foot": "Cálculo propio con el informe anual 2025, sin impuestos ni costos. Barra del S&P 500 agrandada para verla: a escala, un cuarto.",
+   "lines": [
+    {
+     "tts": "Con interés compuesto, cien dólares en el índice serían cuarenta y seis mil.",
+     "caps": [
+      "Con *interés compuesto,*",
+      [
+       "*USD 100* en el índice",
+       "cien dólares en el índice"
+      ],
+      [
+       "serían *46.000.*",
+       "serían cuarenta y seis mil."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "BERKSHIRE CLASE B · CIERRE EN USD",
+   "text": "+0,39",
+   "suffix": "%",
+   "color": "mint",
+   "label": "AL DÍA SIGUIENTE DE LA NOTICIA",
+   "valueCue": 3,
+   "max": 575.96,
+   "rows": [
+    {
+     "label": "Martes 1 dic.",
+     "sub": "antes de la noticia",
+     "value": 573.72,
+     "display": "USD 573,72",
+     "color": "soft",
+     "cue": 1
+    },
+    {
+     "label": "Miércoles 2 dic.",
+     "sub": "el día después",
+     "value": 575.96,
+     "display": "USD 575,96",
+     "color": "mint",
+     "cue": 2
+    }
+   ],
+   "foot": "Cierres en la Bolsa de Nueva York. La noticia se conoció el 1/12, con el mercado ya cerrado. Fuente: TipRanks.",
+   "cta": "seguir",
+   "ctaCue": 4,
+   "ctaDelay": 0.3,
+   "lines": [
+    {
+     "tts": "¿Y el mercado? Al día siguiente de la noticia, la acción subió cero coma cuatro por ciento.",
+     "caps": [
+      "¿Y el *mercado?*",
+      "Al día siguiente",
+      "de la noticia,",
+      "la acción subió",
+      [
+       "*0,4%.*",
+       "cero coma cuatro por ciento."
+      ]
+     ],
+     "gap": 0.75
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: Berkshire Hathaway (informe anual 2025 y comunicado del 1/12/2026) y TipRanks (cierres del 1 y 2/12/2026). USD 100: cálculo propio, sin impuestos ni costos. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.6
+    }
+   ]
+  }
+ ]
+}
