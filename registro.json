@@ -118,5 +118,23 @@
    "https://www.kqed.org/news/136343/gentrification-a-word-from-another-place-and-time",
    "https://www.xataka.com.co/aplicaciones/year-in-search-2025-que-busco-colombia-google-durante-este-ano-eliminatorias-al-mundial-magnicidio-lista-clinton-ascenso-leon-xiv-busquedas-populares/amp"
   ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "serie": "¿POR QUÉ?",
+  "tema": "bostezos",
+  "pregunta": "¿Por qué bostezamos y por qué se contagia?",
+  "origen": "Año en Búsquedas 2025 (España): el blog oficial de Google España cita «el contagio de los bostezos» entre los «porqués» del año (tendencias de hoy no se pudieron abrir: el RSS de Trends vino vacío desde la sesión)",
+  "titulo": "¿Por qué bostezamos y por qué se contagia?",
+  "cifra": "2 DE 3",
+  "miniatura": "BOSTEZAN · 2 DE 3 · ¿SOLO AL VERLO? · luna + reloj · violeta",
+  "spec": "publicados/2026-12-07_bostezos.json",
+  "fuentes": [
+   "https://corporate.dukehealth.org/news/contagious-yawning-may-not-be-linked-empathy-still-largely-unexplained",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954725",
+   "https://kids.frontiersin.org/articles/10.3389/frym.2017.00052",
+   "https://www.britannica.com/story/why-do-we-yawn",
+   "https://blog.google/intl/es-es/productos/2025-en-busquedas-de-google-espana-busca-respuestas-entre-el-apagon-la-ia-consultas-financieras-y-muchas-mas-preguntas/"
+  ]
  }
 ]

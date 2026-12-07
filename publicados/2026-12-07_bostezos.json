@@ -1,0 +1,228 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "people",
+   "count": 3,
+   "big": "2 DE 3",
+   "title": "BOSTEZARON AL VER UN VIDEO",
+   "subtitle": "222 de 328 personas",
+   "mark": {
+    "count": 2,
+    "color": "amber",
+    "cue": 0
+   },
+   "lines": [
+    {
+     "tts": "Ver bostezos hizo bostezar a dos de cada tres personas.",
+     "caps": [
+      [
+       "Ver bostezos hizo bostezar",
+       "Ver bostezos hizo bostezar"
+      ],
+      [
+       "a *2 de cada 3* personas.",
+       "a dos de cada tres personas."
+      ]
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR QUÉ\nBOSTEZAMOS\nY SE CONTAGIA?",
+   "lines": [
+    {
+     "tts": "¿Por qué bostezamos? ¿Y por qué se contagia?",
+     "caps": [
+      "¿Por qué *bostezamos?*",
+      "¿Y por qué se *contagia?*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA EXPLICACIÓN MÁS ESTUDIADA",
+   "left": "BOSTEZAR",
+   "op": "=",
+   "right": "ENFRIAR",
+   "kickerCue": 0,
+   "leftCue": 0,
+   "opCue": 1,
+   "rightCue": 1,
+   "lines": [
+    {
+     "tts": "La explicación más estudiada: bostezar ayuda a enfriar el cerebro.",
+     "caps": [
+      "La explicación más estudiada:",
+      "bostezar ayuda a *enfriar el cerebro.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "ASÍ LO ENFRÍA",
+   "cues": [
+    0,
+    2,
+    3
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "La mandíbula se estira",
+     "color": "white"
+    },
+    {
+     "chip": "2",
+     "text": "Llega sangre nueva",
+     "color": "amber"
+    },
+    {
+     "chip": "3",
+     "text": "El aire fresco la enfría",
+     "color": "mint"
+    }
+   ],
+   "foot": "Fuentes: Frontiers for Young Minds y Britannica.",
+   "lines": [
+    {
+     "tts": "La boca se abre al máximo y empuja la sangre de la cabeza.",
+     "caps": [
+      "La boca se abre *al máximo*",
+      "y empuja la sangre de la cabeza."
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Entonces entra sangre nueva, y el aire fresco que inspiramos la enfría.",
+     "caps": [
+      "Entonces entra *sangre nueva,*",
+      "y el *aire fresco*",
+      "que inspiramos la enfría."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "UNA PERSONA BOSTEZA UNAS",
+   "value": 8,
+   "suffix": " VECES",
+   "color": "amber",
+   "label": "POR DÍA",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "MÁS AL VER OTROS",
+     "color": "mint",
+     "cue": 1
+    },
+    {
+     "text": "MENOS CON HIELO",
+     "color": "outline",
+     "cue": 3
+    }
+   ],
+   "rows": [],
+   "foot": "Fuente: Britannica (estudio de Gallup, 2007).",
+   "lines": [
+    {
+     "tts": "Bostezamos unas ocho veces por día, y más si otros bostezan.",
+     "caps": [
+      [
+       "Bostezamos unas *8 veces* por día,",
+       "Bostezamos unas ocho veces por día,"
+      ],
+      "y más si otros bostezan."
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "En un experimento, con hielo en la frente, la gente bostezó menos.",
+     "caps": [
+      "En un experimento,",
+      "con *hielo* en la frente,",
+      "la gente bostezó *menos.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "CONTAGIO COMPROBADO EN",
+   "left": "HUMANOS",
+   "op": "+",
+   "right": "CHIMPANCÉS",
+   "kickerCue": 0,
+   "leftCue": 3,
+   "opCue": 3,
+   "rightCue": 3,
+   "foot": "Fuentes: Duke Health y PLoS ONE (2014).",
+   "lines": [
+    {
+     "tts": "¿Y el contagio? La ciencia todavía no lo explica del todo.",
+     "caps": [
+      "¿Y el *contagio?*",
+      "La ciencia todavía",
+      "no lo explica del todo."
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Por ahora, solo se comprobó en humanos y en chimpancés.",
+     "caps": [
+      "Por ahora, solo se comprobó",
+      "en *humanos* y en *chimpancés.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Uno de los «porqués» del Año en Búsquedas 2025 de Google (España). Fuentes: Duke Health, PLoS ONE, Frontiers for Young Minds y Britannica. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Fue uno de los porqués más buscados en Google España. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Fue uno de los porqués",
+      "más buscados en *Google España.*",
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "BOSTEZAN",
+  "cifra": "2 DE 3",
+  "pregunta": "¿SOLO AL VERLO?",
+  "dibujo": "luna",
+  "dibujo2": "reloj",
+  "fondo": "violeta",
+  "titulo": "¿Por qué bostezamos y por qué se contagia?"
+ }
+}
