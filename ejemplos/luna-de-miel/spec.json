@@ -1,0 +1,65 @@
+{
+ "brand": "DOS PALITOS",
+ "series": "LUNA DE MIEL",
+ "voice": {
+  "name": "M1",
+  "speed": 1.05
+ },
+ "scenes": [
+  {
+   "type": "episodio",
+   "lines": [
+    {
+     "tts": "Mucha gente le pregunta a Google cuándo termina la luna de miel.",
+     "caps": [
+      "Mucha gente le pregunta",
+      "a Google cuándo termina",
+      "la luna de miel."
+     ]
+    },
+    {
+     "tts": "Mes uno: él le cocina, y ella se ríe de todos sus chistes.",
+     "caps": [
+      "Mes uno: él le cocina,",
+      "y ella se ríe",
+      "de todos sus chistes."
+     ]
+    },
+    {
+     "tts": "Año tres: él hace fideos solos, y ella ni levanta la vista del celular.",
+     "caps": [
+      "Año tres:",
+      "él hace fideos solos,",
+      "y ella ni levanta",
+      "la vista del celular."
+     ]
+    },
+    {
+     "tts": "Pero a la noche, ella le guarda el último pedazo de pizza.",
+     "caps": [
+      "Pero a la noche,",
+      "ella le guarda el último",
+      "pedazo de pizza."
+     ]
+    },
+    {
+     "tts": "Quizás la luna de miel termina. Lo que viene después es mejor.",
+     "caps": [
+      "Quizás la luna",
+      "de miel termina.",
+      "Lo que viene después",
+      "es mejor."
+     ]
+    },
+    {
+     "tts": "Etiqueta a quien te guarda la pizza, y sigue a Dos Palitos.",
+     "caps": [
+      "Etiqueta a quien",
+      "te guarda la pizza,",
+      "y sigue a Dos Palitos."
+     ]
+    }
+   ]
+  }
+ ]
+}

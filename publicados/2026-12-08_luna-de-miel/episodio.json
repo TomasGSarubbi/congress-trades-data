@@ -1,0 +1,413 @@
+{
+ "titulo": "¿Cuándo termina la luna de miel?",
+ "musica": "carefree",
+ "tomas": [
+  {
+   "hasta": "c3",
+   "escenario": "living",
+   "titulo": "LA PREGUNTA",
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 400,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "neutro"
+      ],
+      [
+       "c1",
+       "pensar",
+       "duda"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 850,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c1+0.3",
+       "encoger",
+       "duda"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "nico",
+     "t": "c1+0.1",
+     "dur": 1.6
+    },
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c1+0.5",
+     "dur": 1.2
+    }
+   ],
+   "sonidos": [
+    [
+     "c1+0.1",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c6",
+   "escenario": "cocina",
+   "titulo": "MES 1",
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 360,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "feliz"
+      ],
+      [
+       "c4",
+       "manos_cara",
+       "risa"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 760,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "ofrecer",
+       "orgullo"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       930
+      ],
+      [
+       1.0,
+       760
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "desde": 0,
+      "args": {
+       "comida": "panqueque"
+      }
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c4+0.2",
+     "dur": 1.6
+    },
+    {
+     "que": "brillo",
+     "sobre": "nico",
+     "t": "c3+0.9",
+     "dur": 1.0,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c3+0.9",
+     "bing"
+    ],
+    [
+     "c4+0.2",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c10",
+   "escenario": "living",
+   "titulo": "AÑO 3",
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_celular",
+       "aburrido"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 760,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "neutro"
+      ],
+      [
+       "c8",
+       "ofrecer",
+       "esperanza"
+      ],
+      [
+       "c8+1.3",
+       "triste",
+       "triste"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       880
+      ],
+      [
+       1.3,
+       760
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "desde": 0,
+      "hasta": "c8+1.3"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "gota",
+     "sobre": "nico",
+     "t": "c8+1.4",
+     "dur": 0.9,
+     "dx": 50
+    }
+   ],
+   "sonidos": [
+    [
+     "c8+1.4",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c13",
+   "escenario": "living",
+   "noche": true,
+   "titulo": "PERO A LA NOCHE...",
+   "zoom": 1.2,
+   "foco": 520,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_der",
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "triste"
+      ],
+      [
+       "c11+0.6",
+       "sentado",
+       "enamorado"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 380,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "feliz"
+      ],
+      [
+       "c11",
+       "sostener",
+       "enamorado"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       260
+      ],
+      [
+       1.0,
+       380
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "desde": 0,
+      "args": {
+       "comida": "pizza"
+      }
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c11+0.7",
+     "dur": 1.4
+    }
+   ],
+   "sonidos": [
+    [
+     "c11+0.7",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "escenario": "comedor",
+   "titulo": "AL FINAL",
+   "sin": [
+    "silla"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 540,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "abrazar",
+       "feliz"
+      ],
+      [
+       "c15",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c17",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       420
+      ],
+      [
+       0.8,
+       540
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 740,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "abrazar",
+       "feliz"
+      ],
+      [
+       "c15",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c17",
+       "saludar_frente",
+       "risa"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       860
+      ],
+      [
+       0.8,
+       740
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 640,
+     "y": 900,
+     "t": "c15+0.2",
+     "dur": 1.6
+    },
+    {
+     "que": "brillo",
+     "x": 640,
+     "y": 820,
+     "t": "c19",
+     "dur": 1.6,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c15+0.2",
+     "pop"
+    ],
+    [
+     "c19",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "LUNA DE MIEL",
+  "grande": "¿SE TERMINA?",
+  "pregunta": "¿Y USTEDES?",
+  "fondo": "coral",
+  "nico": [
+   "sostener",
+   "esperanza",
+   "plato"
+  ],
+  "sofi": [
+   "celular",
+   "aburrido",
+   "celular"
+  ]
+ }
+}
