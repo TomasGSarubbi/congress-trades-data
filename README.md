@@ -14,7 +14,8 @@ El nombre del canal es provisorio: si cambia, se cambian `brand`, `brandLines` y
 | `setup.sh` | Prepara una sesión nueva (voz, fuentes, Chrome). Correrlo siempre primero. |
 | `make_audio.py` | Voz (Supertonic 3, `M1`) + control automático de pronunciación + tiempos de cada subtítulo. |
 | `engine.html` | Motor de escenas animadas. No se edita para un video normal. |
-| `render.py` | Valida el spec, saca cuadros de revisión, filma y arma el `.mp4`. |
+| `hf/` | Gráficos con HyperFrames (desde el 08/12/2026): `armar.py` arma el proyecto, `hf.sh` corre la CLI fijada, `final.py` revisa el `.mp4`. Sección 1b. |
+| `render.py` | Motor anterior (respaldo) y hoja de contactos del video final (`sheet`). |
 | `miniatura.py` | Hace la miniatura vertical (9:16) de cada video y su hoja de control (sección 8). |
 | `publicados/` | El spec de cada video ya hecho de este canal. Permiten rehacer un video (por ejemplo, si cambia el nombre del canal). |
 | `ejemplos/` | Tres specs de Cifra Clave, solo como modelo de cómo se escriben las escenas (`stat`, `line`, `steps`, `bars`, `question`…). Su tema y su cierre no se copian. |
@@ -30,25 +31,73 @@ El nombre del canal es provisorio: si cambia, se cambian `brand`, `brandLines` y
 git clone --depth 1 --single-branch -b preguntas-kit https://github.com/TomasGSarubbi/congress-trades-data kit
 bash kit/setup.sh                       # termina con "LISTO"; si dice "HAY FALTANTES", frenar y avisar
 W=trabajo; mkdir -p $W
-# escribir $W/spec.json (secciones 2 a 4), con su bloque "miniatura" (sección 8)
-python3 -I kit/make_audio.py $W/spec.json $W                          # voz + control: "OIDO: N de N", sin "AVISO VOZ"
-python3 kit/render.py build  kit/engine.html $W/spec.timed.json $W    # valida: 0 errores, leer los avisos
-python3 kit/render.py stills $W                                       # mirar stills/sheet.jpg (sección 5)
-python3 kit/render.py video  $W                                       # 2–3 minutos
-python3 kit/render.py finish $W $W/voz.wav pregunta-clave_AAAA-MM-DD_tema.mp4    # tiene que terminar en "OK"
-python3 kit/render.py sheet  pregunta-clave_AAAA-MM-DD_tema.mp4 $W/final.jpg     # mirar el archivo final
+# escribir $W/spec.json (secciones 2 a 4) y su bloque "miniatura" (sección 8)
+python3 -I kit/make_audio.py $W/spec.json $W              # voz + control: "OIDO: N de N", sin "AVISO VOZ"
+# escribir $W/escenas.html y $W/escenas.js: los gráficos de cada escena en HyperFrames (sección 1b), con los tiempos de $W/tiempos.txt
+python3 kit/hf/armar.py $W                                # arma $W/hf/ y escribe $W/tiempos.txt: "ARMADO"
+bash kit/hf/hf.sh $W/hf check --json                      # 0 errores; leer los avisos (sección 1b)
+bash kit/hf/hf.sh $W/hf snapshot --at <tiempos> --no-end -o revision    # mirar $W/hf/revision/contact-sheet.jpg y cuadros a tamaño completo
+bash kit/hf/hf.sh $W/hf render --output $PWD/pregunta-clave_AAAA-MM-DD_tema.mp4    # 3–5 minutos
+python3 kit/hf/final.py $W pregunta-clave_AAAA-MM-DD_tema.mp4      # tiene que terminar en "OK"
+python3 kit/render.py sheet pregunta-clave_AAAA-MM-DD_tema.mp4 $W/final.jpg     # mirar el archivo final
 python3 kit/miniatura.py $W/spec.json $W pregunta-clave_AAAA-MM-DD_tema_miniatura.jpg   # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg (sección 8)
 ```
+
+Desde el 08/12/2026 los gráficos se hacen con **HyperFrames** (skill instalada en `.claude/skills/hyperframes`, fijada; ver
+`.claude/skills/HYPERFRAMES-VERSION.md`). El motor anterior (`engine.html` + `render.py build/stills/video/finish`) queda
+solo como respaldo: si HyperFrames no arranca o no renderiza después de un reintento, se hace el video con el motor anterior
+(los pasos de siempre) y se avisa en las notas.
 
 - Si `make_audio.py` deja un `AVISO VOZ`, esa frase no se entendió: reescribirla en `tts` (otra palabra,
   otro orden, o unirla con la frase vecina) y volver a correr. No se filma con avisos pendientes,
   salvo que lo único distinto sea un nombre propio que quedó bien dicho.
 - Si cambia una frase (`tts` o `caps`): volver a correr desde `make_audio.py`.
-- Si cambia solo un gráfico: volver a correr desde `build`. Para refilmar una sola escena: `render.py video $W s4` y después `finish`.
+- Si cambia solo un gráfico: corregir `escenas.html` / `escenas.js` y volver a correr desde `armar.py`.
 - Un solo render completo por video: los errores se cazan antes, en los cuadros de revisión.
 - La miniatura es obligatoria: ningún video se entrega sin ella. Su bloque `miniatura` se escribe en el mismo `spec.json`;
   cambiarlo no obliga a rehacer ni el audio ni el video.
 
+
+---
+
+## 1b. Gráficos con HyperFrames
+
+Antes de escribir la primera escena, leer `kit/.claude/skills/hyperframes/SKILL.md` (el contrato) y, para Shorts,
+`references/types/vertical.md`, `references/types/data.md` y `references/motion.md` de esa misma carpeta. No mandar la
+«nota de uso» a HeyGen que propone la skill: estas corridas son automáticas.
+
+**Qué pone solo `armar.py` (no se escribe a mano):** la marca y la serie arriba a la izquierda, los subtítulos (franja fija de
+1090 a 1240 px de alto), los llamados a la acción del `spec.json` (`cta`, `ctaCue`, `ctaDur`, `ctaY`, `ctaText`, si el canal los
+usa), el cierre de la escena `outro` (`brandLines`, `tagline`, `footnote`), la voz, las fuentes Anton e Inter y GSAP local
+(sin internet). El video dura lo que la voz más medio segundo.
+
+**Qué se escribe a mano, en dos archivos de la carpeta de trabajo:**
+- `escenas.html`: un bloque `<style>` con las clases propias y, por cada escena de contenido (todas menos `outro`), un
+  `<div id="sN" class="clip abs" data-start="…" data-duration="…" data-track-index="N" style="inset:0">` con el gráfico
+  adentro. `data-start` y `data-duration` salen de `tiempos.txt` (inicio y fin de la escena). Ids únicos con prefijo
+  (`s2-barra1`).
+- `escenas.js`: solo líneas `tl.fromTo(...)` en **tiempo absoluto del video**: cada cosa aparece en el segundo en que la voz
+  la nombra (el inicio del subtítulo correspondiente en `tiempos.txt`). Siempre `fromTo`, nunca `from`. Nada de
+  `Math.random()`, `Date.now()`, temporizadores ni `repeat: -1`. Animar transformaciones y opacidad, no `left/top/width/height`,
+  y no poner `transform` en el CSS de un elemento que GSAP mueve (envolverlo en otro `div` si hace falta girarlo).
+- Variables de color disponibles: `--amber`, `--mint`, `--coral`, `--sky`, `--soft`, `--muted`, `--text`, `--ink` y `--accent`
+  (el color de la marca). Clases listas: `abs`, `anton`, `foot` (línea chica de fuente debajo del gráfico, a 1000 px).
+
+**Diseño (las mismas reglas de siempre, ahora a mano):**
+- Todo el contenido entre 470 y 1040 px de alto y entre 120 y 880 px de ancho (debajo de 840 px de alto, hasta 780 px):
+  arriba está la marca, abajo los subtítulos y la interfaz de las apps.
+- El cuadro 0 ya muestra el gancho (la cifra o la pregunta), nunca negro. Un cambio visual cada 2 a 4 segundos.
+- Texto de pantalla de 28 px o más; cifras en Anton grande. Los tipos de escena de la sección 4 (cifra gigante, línea,
+  columnas, barras, dona, personas, pasos…) siguen siendo el menú de ideas: se dibujan con HTML, SVG y CSS.
+- Antes de inventar un efecto, gráfico o transición, buscar en el registro de HyperFrames (`/hyperframes-registry`).
+- Mientras dura el llamado de like, dejar libre la franja derecha (de 780 a 1080 px de ancho) a la altura de `ctaY`:
+  el motor nuevo no achica la escena.
+
+**Control (`hf.sh … check --json`):** 0 errores. Los avisos `outside_safe_zone` de «LIKE» y «SÍGUENOS» son esperables (apuntan
+a los botones de las apps), igual que `nested_structure_needs_subcomposition` y `timeline_track_too_dense`. Los demás
+(`content_overlap`, `line_unread`, texto chico, fuera de zona segura) se corrigen o se justifican en las notas.
+Después, `snapshot` con un tiempo en el medio de cada escena, uno en cada llamado a la acción y uno en el cierre; mirar la
+hoja y al menos tres cuadros a tamaño completo, igual que antes. Un solo render completo por video.
 ---
 
 ## 2. Guía editorial

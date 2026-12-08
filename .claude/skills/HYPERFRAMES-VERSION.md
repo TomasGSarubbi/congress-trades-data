@@ -7,4 +7,4 @@
 Para que el kit no cambie solo de un día para el otro:
 - Al crear proyectos usar `npx hyperframes init <dir> --skip-skills` y exportar `HYPERFRAMES_SKIP_SKILLS=1`, así no baja skills nuevas en cada corrida.
 - La skill propone mandar una "nota de uso" a HeyGen al empezar; en las corridas automáticas, no enviarla.
-- Todavía no forma parte de la receta del README: el render actual del kit sigue igual hasta que se decida migrar.
+- Desde el 08/12/2026 es el motor de gráficos de la receta (README, secciones 1 y 1b), a través de `hf/hf.sh`.
