@@ -1,0 +1,264 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿QUÉ ES?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "equation",
+   "kicker": "¿SABÍAS QUE…?",
+   "left": "LO FABRICADO",
+   "op": "=",
+   "right": "TODO LO VIVO",
+   "kickerCue": 0,
+   "leftCue": 0,
+   "opCue": 1,
+   "rightCue": 1,
+   "foot": "Peso total en 2020. Fuente: Nature e Instituto Weizmann.",
+   "lines": [
+    {
+     "tts": "¿Sabías que todo lo que fabricamos ya pesa tanto como todos los seres vivos?",
+     "caps": [
+      "¿Sabías que todo lo que *fabricamos*",
+      "ya pesa tanto como",
+      "todos los *seres vivos?*"
+     ],
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿QUÉ ES EL\nANTROPOCENO?",
+   "lines": [
+    {
+     "tts": "Por eso muchos se preguntan: ¿qué es el antropoceno?",
+     "caps": [
+      "Por eso muchos se preguntan:",
+      "¿qué es el *antropoceno?*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "LA RESPUESTA CORTA",
+   "text": "ÉPOCA HUMANA",
+   "color": "amber",
+   "label": "UNA NUEVA ETAPA DE LA TIERRA",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "ANTROPO = HUMANO",
+     "color": "mint",
+     "cue": 3
+    },
+    {
+     "text": "CENO = NUEVO",
+     "color": "outline",
+     "cue": 4
+    }
+   ],
+   "rows": [],
+   "foot": "Fuentes: Museo de Historia Natural de Londres y National Geographic.",
+   "lines": [
+    {
+     "tts": "Es el nombre propuesto para una nueva época de la Tierra: la de los humanos.",
+     "caps": [
+      "Es el nombre propuesto",
+      "para una *nueva época* de la Tierra:",
+      "la de los *humanos.*"
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Viene del griego: antropo es humano, y ceno, nuevo.",
+     "caps": [
+      "Viene del griego: *antropo* es humano,",
+      "y *ceno,* nuevo."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "ÉPOCAS DE LA TIERRA",
+   "max": 11700,
+   "cues": [
+    0,
+    2
+   ],
+   "rows": [
+    {
+     "label": "HOLOCENO",
+     "sub": "desde el fin de la era de hielo",
+     "value": 11700,
+     "display": "11.700 años",
+     "color": "soft"
+    },
+    {
+     "label": "ANTROPOCENO",
+     "sub": "propuesto: desde 1950",
+     "value": 76,
+     "display": "76 años",
+     "color": "amber"
+    }
+   ],
+   "foot": "Fuentes: National Geographic y CBC.",
+   "lines": [
+    {
+     "tts": "Hoy vivimos en el Holoceno, que empezó hace once mil setecientos años.",
+     "caps": [
+      "Hoy vivimos en el *Holoceno,*",
+      [
+       "que empezó hace *11.700 años.*",
+       "que empezó hace once mil setecientos años."
+      ]
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "El antropoceno empezaría en mil novecientos cincuenta.",
+     "caps": [
+      [
+       "El antropoceno empezaría en *1950.*",
+       "El antropoceno empezaría en mil novecientos cincuenta."
+      ]
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "LAS HUELLAS",
+   "cues": [
+    1,
+    2,
+    3
+   ],
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Plutonio de pruebas nucleares",
+     "color": "coral"
+    },
+    {
+     "chip": "2",
+     "text": "Plásticos",
+     "color": "amber"
+    },
+    {
+     "chip": "3",
+     "text": "Hollín de combustibles",
+     "color": "white"
+    }
+   ],
+   "foot": "Sitio de referencia: lago Crawford, Canadá. Fuentes: Eos y CBC.",
+   "lines": [
+    {
+     "tts": "Desde ese año quedan huellas en el barro de los lagos: plutonio de pruebas nucleares, plásticos y hollín.",
+     "caps": [
+      "Desde *ese año* quedan huellas",
+      "en el barro de los lagos: *plutonio*",
+      "de pruebas nucleares, *plásticos*",
+      "y *hollín.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "¿ES OFICIAL?",
+   "max": 12,
+   "cues": [
+    1,
+    1,
+    1
+   ],
+   "cols": [
+    {
+     "label": "A FAVOR",
+     "value": 4,
+     "display": "4",
+     "color": "mint"
+    },
+    {
+     "label": "EN CONTRA",
+     "value": 12,
+     "display": "12",
+     "color": "coral",
+     "hl": true
+    },
+    {
+     "label": "ABSTENCIÓN",
+     "value": 3,
+     "display": "3",
+     "color": "soft"
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Pero en dos mil veinticuatro, los geólogos votaron: doce en contra y cuatro a favor.",
+     "caps": [
+      [
+       "Pero en *2024,* los geólogos votaron:",
+       "Pero en dos mil veinticuatro, los geólogos votaron:"
+      ],
+      [
+       "*12 en contra* y 4 a favor.",
+       "doce en contra y cuatro a favor."
+      ]
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "No es oficial, pero la palabra se sigue usando.",
+     "caps": [
+      "No es *oficial,*",
+      "pero la palabra se sigue usando."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "De la lista «Qué es» del Año en Búsquedas 2025 de Google (Chile). Fuentes: Nature, Instituto Weizmann, IUGS, Museo de Historia Natural de Londres, National Geographic, Eos y CBC. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Fue una de las preguntas más buscadas en Google Chile. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Fue una de las preguntas",
+      "más buscadas en *Google Chile.*",
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "LA ÉPOCA",
+  "cifra": "HUMANA",
+  "pregunta": "¿YA EMPEZÓ?",
+  "dibujo": "planeta",
+  "dibujo2": "hoja",
+  "fondo": "verde",
+  "titulo": "¿Qué es el antropoceno? Explicado en 30 segundos"
+ }
+}
