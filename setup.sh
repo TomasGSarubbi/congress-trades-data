@@ -74,5 +74,12 @@ with sync_playwright() as p:
     b.close()
 PY
 
+# HyperFrames (gráficos desde el 08/12/2026): Node y la CLI fijada en la skill del kit (la primera vez se descarga).
+if command -v node >/dev/null && HYPERFRAMES_SKIP_SKILLS=1 timeout 240 node "$KIT/.claude/skills/hyperframes/scripts/plugin-cli.mjs" --version >/dev/null 2>&1; then
+  ok "HyperFrames (CLI fijada)"
+else
+  bad "HyperFrames: falta Node o no arranca la CLI (si sigue fallando, usar el motor anterior y avisar)"
+fi
+
 echo "MODELOS=$CACHE"
 if [ "$FAIL" = 0 ]; then echo "LISTO: entorno preparado"; else echo "HAY FALTANTES: revisar las lineas FALTA"; exit 1; fi
