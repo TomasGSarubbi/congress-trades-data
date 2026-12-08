@@ -1,0 +1,243 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "EMPRESA EN CIFRAS",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "STARBUCKS · 2026",
+  "prefijo": "USD",
+  "cifra": "222",
+  "abajo": "MILLONES SIN USAR",
+  "pregunta": "¿A DÓNDE VAN?",
+  "dibujo": {
+   "svg": "<ellipse cx=\"100\" cy=\"191\" rx=\"58\" ry=\"7\" fill=\"rgba(8,10,32,.35)\"/><path d=\"M84 34 C74 26 94 18 84 8\" fill=\"none\" stroke=\"#F5F2EA\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M84 34 C74 26 94 18 84 8\" fill=\"none\" stroke=\"#141C48\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M116 34 C106 26 126 18 116 8\" fill=\"none\" stroke=\"#F5F2EA\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M116 34 C106 26 126 18 116 8\" fill=\"none\" stroke=\"#141C48\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M46 78 H154 L141 180 a8 8 0 0 1 -8 7 H67 a8 8 0 0 1 -8 -7 Z\" fill=\"#F5F2EA\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M49 106 H151 L145 152 H55 Z\" fill=\"#FF6A3D\"/><rect x=\"54\" y=\"42\" width=\"92\" height=\"20\" rx=\"8\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><rect x=\"38\" y=\"58\" width=\"124\" height=\"22\" rx=\"9\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"8\"/>"
+  },
+  "dibujo2": "tarjeta",
+  "fondo": "azul",
+  "titulo": "Starbucks: USD 222 millones por café que nadie pidió"
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "STARBUCKS · AÑO FISCAL 2026",
+   "prefix": "USD",
+   "value": 222,
+   "countDur": 0.7,
+   "color": "amber",
+   "label": "MILLONES POR SALDO SIN USAR",
+   "valueCue": 0,
+   "chips": [
+    {
+     "text": "ANOTADOS COMO INGRESO",
+     "color": "outline",
+     "cue": 2
+    }
+   ],
+   "max": 222.4,
+   "rows": [
+    {
+     "label": "2024",
+     "sub": "año fiscal",
+     "value": 207.6,
+     "display": "USD 207,6 millones",
+     "color": "soft",
+     "cue": 2
+    },
+    {
+     "label": "2025",
+     "sub": "año fiscal",
+     "value": 222.4,
+     "display": "USD 222,4 millones",
+     "color": "soft",
+     "cue": 3
+    },
+    {
+     "label": "2026",
+     "sub": "año fiscal",
+     "value": 222.2,
+     "display": "USD 222,2 millones",
+     "color": "amber",
+     "cue": 4
+    }
+   ],
+   "foot": "Fuente: informe anual de Starbucks (año fiscal al 27/9/2026). USD 198,2 M en locales propios + USD 24,0 M con licencia.",
+   "lines": [
+    {
+     "tts": "Starbucks sumó doscientos veintidós millones de dólares de ingresos por café que nadie pidió.",
+     "caps": [
+      "*Starbucks* sumó",
+      [
+       "*USD 222 millones*",
+       "doscientos veintidós millones de dólares"
+      ],
+      "de ingresos",
+      "por *café*",
+      "que nadie pidió."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "SALDO PREPAGO",
+   "left": "CARGA HOY",
+   "leftIcon": "bill",
+   "op": "→",
+   "right": "GASTA DESPUÉS",
+   "kickerCue": 0,
+   "leftCue": 1,
+   "opCue": 3,
+   "rightCue": 4,
+   "foot": "Lo cargado se anota primero como ingreso diferido: pasa a ser ingreso cuando el cliente lo usa.",
+   "lines": [
+    {
+     "tts": "El cliente carga dinero en una tarjeta, física o en la aplicación, y lo gasta después.",
+     "caps": [
+      "El cliente",
+      "*carga dinero*",
+      "en una tarjeta,",
+      "física o en la aplicación,",
+      "y lo *gasta*",
+      "*después.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "AÑO FISCAL 2026 · MILLONES DE USD",
+   "max": 15130.7,
+   "cues": [
+    1,
+    5
+   ],
+   "rows": [
+    {
+     "label": "CARGADO EN EL AÑO",
+     "sub": "cargas de tarjetas y puntos ganados",
+     "value": 15130.7,
+     "display": "15.130,7",
+     "color": "amber"
+    },
+    {
+     "label": "SIN USAR AL CIERRE",
+     "sub": "saldo y puntos al 27 de septiembre de 2026",
+     "value": 1678.7,
+     "display": "1.678,7",
+     "color": "soft"
+    }
+   ],
+   "foot": "Ambas cifras incluyen puntos del programa, que pueden vencer. La mayoría de las tarjetas se usa dentro de un año, según el informe.",
+   "cta": "like",
+   "ctaCue": 3,
+   "lines": [
+    {
+     "tts": "En un año se cargaron más de quince mil millones, puntos incluidos.",
+     "caps": [
+      "En *un año*",
+      "se cargaron más de",
+      [
+       "*USD 15.000 millones,*",
+       "quince mil millones,"
+      ],
+      "puntos incluidos."
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Al cierre quedaban sin usar casi mil setecientos millones.",
+     "caps": [
+      "Al cierre quedaban",
+      "*sin usar*",
+      [
+       "casi *1.700 millones.*",
+       "casi mil setecientos millones."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿VENCE EL SALDO\nDE LA TARJETA?",
+   "answer": "NO",
+   "answerCue": 2,
+   "lines": [
+    {
+     "tts": "¿Vence el saldo de la tarjeta? En Estados Unidos, no.",
+     "caps": [
+      "¿Vence el saldo",
+      "de la *tarjeta?*",
+      "En Estados Unidos, *no.*"
+     ],
+     "gap": 0.6
+    }
+   ]
+  },
+  {
+   "type": "merge",
+   "chip": "INFORME ANUAL 2026",
+   "kicker": "ESTIMACIÓN",
+   "a": "SALDO SIN USAR",
+   "verb": "SE ANOTA COMO",
+   "b": "INGRESO",
+   "result": "USD 222,2 M · 0,6% DE SUS INGRESOS",
+   "aCue": 2,
+   "bCue": 3,
+   "mergeDelay": 1.5,
+   "foot": "Lo reconoce gradualmente, a medida que se usa el resto del saldo. 0,6%: USD 222,2 M sobre ingresos totales por USD 37.910,6 M.",
+   "cta": "seguir",
+   "ctaCue": 5,
+   "lines": [
+    {
+     "tts": "Pero la empresa estima qué parte nunca se va a usar, y la anota como ingreso.",
+     "caps": [
+      "Pero la empresa",
+      "*estima* qué parte",
+      "nunca se va a usar,",
+      "y la anota",
+      "como *ingreso.*"
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "Es menos del uno por ciento de sus ingresos.",
+     "caps": [
+      [
+       "Es menos del *1%*",
+       "Es menos del uno por ciento"
+      ],
+      "de sus ingresos."
+     ],
+     "gap": 0.75
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuente: Starbucks, informe anual (formulario 10-K) del año fiscal cerrado el 27/9/2026, firmado el 12/11/2026. Sumas y porcentajes: cálculo propio. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ]
+}
