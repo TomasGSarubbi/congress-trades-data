@@ -6,13 +6,20 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>2 congressional trades disclosed on 4 Dec 2026</title>
+      <title>3 congressional trades disclosed on 7 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>3 trades disclosed by 1 member (0 buys, 3 sells). Largest: Thomas H Tuberville — AAPL - Apple Inc. - Common Stock, SELL · partial, $50,001 – $100,000.</description>
+    </item>
+    <item>
+      <title>6 congressional trades disclosed on 4 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
       <guid isPermaLink="false">capitol-radar-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>2 trades disclosed by 1 member (1 buys, 1 sells). Largest: Timothy P Sheehy — ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLCCompany:Primary Care Parent II, LLC (Louisville, KY)Description:Joint Venture Healthcare Provider, SELL, $1,001 – $15,000.</description>
+      <description>6 trades disclosed by 4 members (3 buys, 3 sells). Largest: Mike Kelly — Massachusetts St Ser Go 5% due 12/1/33, BUY, $50,001 – $100,000.</description>
     </item>
     <item>
       <title>18 congressional trades disclosed on 3 Dec 2026</title>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-10-28</guid>
       <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
       <description>5 trades disclosed by 2 members (1 buys, 4 sells). Largest: Suzan K. Delbene — Black Belt Energy Gas Dist Ala Gas 05.00% 12/01/2035 Proj Rev BDS Ser. 2025, BUY, $250,001 – $500,000.</description>
-    </item>
-    <item>
-      <title>34 congressional trades disclosed on 27 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <description>34 trades disclosed by 4 members (1 buys, 33 sells). Largest: Pete Sessions — Costco Wholesale Corporation - Common Stock (COST), SELL, $250,001 – $500,000.</description>
     </item>
   </channel>
 </rss>
