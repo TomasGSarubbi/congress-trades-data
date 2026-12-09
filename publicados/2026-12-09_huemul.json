@@ -1,0 +1,160 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "¿SABÍAS QUE…?",
+   "text": "1.500",
+   "label": "HUEMULES EN TODO EL MUNDO",
+   "lines": [
+    {
+     "tts": "¿Sabías que de este ciervo quedan menos de mil quinientos en todo el mundo?",
+     "caps": [
+      "¿Sabías que de este *ciervo*",
+      [
+       "quedan *menos de 1.500*",
+       "quedan menos de mil quinientos"
+      ],
+      "en todo el mundo?"
+     ],
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR QUÉ EL HUEMUL\nESTÁ EN PELIGRO?",
+   "lines": [
+    {
+     "tts": "Es el huemul, y en Chile muchos buscaron: ¿por qué está en peligro de extinción?",
+     "caps": [
+      "Es el *huemul,*",
+      "y en Chile muchos buscaron:",
+      "¿por qué está en *peligro de extinción?*"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA RESPUESTA CORTA",
+   "left": "SIN HOGAR",
+   "op": "+",
+   "right": "CAZA",
+   "lines": [
+    {
+     "tts": "La respuesta corta: perdió su hogar y lo cazaron durante siglos.",
+     "caps": [
+      "La respuesta corta:",
+      "perdió su *hogar*",
+      "y lo *cazaron* durante siglos."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "SU TERRITORIO",
+   "lines": [
+    {
+     "tts": "Desde la llegada de los europeos, su territorio se redujo a la mitad.",
+     "caps": [
+      "Desde la llegada de los europeos,",
+      "su territorio se redujo",
+      [
+       "a la *mitad.*",
+       "a la mitad."
+      ]
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Y de cada cien huemules que había, hoy queda apenas uno.",
+     "caps": [
+      "Y de cada *cien* huemules que había,",
+      "hoy queda *apenas uno.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "LO QUE LO AMENAZA HOY",
+   "lines": [
+    {
+     "tts": "Hoy lo acechan los perros sueltos, las enfermedades que trae el ganado, los incendios y los caminos.",
+     "caps": [
+      "Hoy lo acechan los *perros* sueltos,",
+      "las *enfermedades* que trae el ganado,",
+      "los *incendios*",
+      "y los *caminos.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "101",
+   "label": "GRUPOS AISLADOS",
+   "lines": [
+    {
+     "tts": "Por eso vive repartido en unos cien grupos aislados, casi siempre de cinco o menos.",
+     "caps": [
+      "Por eso vive repartido",
+      [
+       "en unos *cien grupos* aislados,",
+       "en unos cien grupos aislados,"
+      ],
+      [
+       "casi siempre de *5 o menos.*",
+       "casi siempre de cinco o menos."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Año en Búsquedas 2025 de Google (Chile), lista «¿Por qué?». Fuentes: Ministerio del Medio Ambiente de Chile, Gobierno de Argentina y Mongabay. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Fue una de las preguntas más buscadas en Google Chile. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Fue una de las preguntas",
+      "más buscadas en *Google Chile.*",
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "QUEDAN MENOS DE",
+  "cifra": "1.500",
+  "pregunta": "¿QUÉ ANIMAL?",
+  "dibujo": "hoja",
+  "dibujo2": "huella",
+  "fondo": "rojo",
+  "titulo": "¿Por qué el huemul está en peligro de extinción?"
+ }
+}
