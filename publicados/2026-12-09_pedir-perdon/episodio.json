@@ -1,0 +1,555 @@
+{
+ "titulo": "¿Cómo pedir perdón a tu pareja?",
+ "musica": "fluffing",
+ "tomas": [
+  {
+   "hasta": "c3",
+   "escenario": "living",
+   "titulo": "LA PREGUNTA",
+   "zoom": 1.1,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 420,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "nervioso"
+      ],
+      [
+       "c1+0.4",
+       "pensar",
+       "culpable"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0,
+      "hasta": "c1+0.4"
+     }
+    },
+    {
+     "quien": "nico",
+     "x": 860,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "brazos_cruzados",
+       "enojado"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c1+0.4",
+     "dur": 1.6
+    },
+    {
+     "que": "enojo",
+     "sobre": "nico",
+     "t": "c2",
+     "dur": 1.4
+    }
+   ],
+   "sonidos": [
+    [
+     "c1+0.4",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c6",
+   "escenario": "comedor",
+   "titulo": "LA CENA",
+   "zoom": 1.0,
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "silla_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_mesa",
+       "dormido"
+      ],
+      [
+       "c5",
+       "sentado_mesa",
+       "enojado"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 960,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "nervioso"
+      ],
+      [
+       "c5+0.2",
+       "saludar",
+       "culpable"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       1020
+      ],
+      [
+       "c5",
+       960
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "zzz",
+     "sobre": "nico",
+     "t": 0.3,
+     "dur": 1.8,
+     "dx": -130
+    },
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c5+0.5",
+     "dur": 1.0,
+     "dx": 50
+    }
+   ],
+   "sonidos": [
+    [
+     "c5",
+     "golpe",
+     0.6
+    ]
+   ],
+   "sin": [
+    "silla_der"
+   ],
+   "foco": 720
+  },
+  {
+   "hasta": "c9",
+   "escenario": "living",
+   "titulo": "INTENTO 1",
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_der",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_brazos_cruzados",
+       "enojado"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 260,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "ofrecer",
+       "esperanza"
+      ],
+      [
+       "c8+0.3",
+       "triste",
+       "triste"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       220
+      ],
+      [
+       1.0,
+       260
+      ]
+     ],
+     "mano": {
+      "objeto": "flores",
+      "desde": 0,
+      "hasta": "c8+0.3"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "brillo",
+     "sobre": "sofi",
+     "t": "c7",
+     "dur": 1.0,
+     "tam": 0.7
+    },
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c8+0.4",
+     "dur": 1.0,
+     "dx": 50
+    }
+   ],
+   "sonidos": [
+    [
+     "c7",
+     "bing"
+    ],
+    [
+     "c8+0.4",
+     "boing"
+    ]
+   ],
+   "foco": 540
+  },
+  {
+   "hasta": "c12",
+   "escenario": "living",
+   "titulo": "INTENTO 2",
+   "sin": [
+    "planta"
+   ],
+   "zoom": 1.15,
+   "foco": 430,
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_der",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_brazos_cruzados",
+       "enojado"
+      ],
+      [
+       "c11",
+       "sentado_brazos_cruzados",
+       "aburrido"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 225,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "ofrecer",
+       "esperanza"
+      ],
+      [
+       "c11+0.2",
+       "encoger",
+       "duda"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       190
+      ],
+      [
+       1.2,
+       225
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "pizza"
+      },
+      "desde": 0,
+      "hasta": "c11+0.2"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c11+0.4",
+     "dur": 1.0
+    }
+   ],
+   "sonidos": [
+    [
+     "c10",
+     "pop"
+    ],
+    [
+     "c11+0.2",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c16",
+   "escenario": "living",
+   "titulo": "INTENTO 3",
+   "sin": [
+    "planta"
+   ],
+   "zoom": 1.15,
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_der",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_brazos_cruzados",
+       "enojado"
+      ],
+      [
+       "c13+0.4",
+       "sentado",
+       "sorpresa"
+      ],
+      [
+       "c15",
+       "sentado",
+       "feliz"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 340,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "culpable"
+      ],
+      [
+       "c13",
+       "inclinado",
+       "culpable"
+      ],
+      [
+       "c15",
+       "parado",
+       "esperanza"
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "que": "flores",
+     "x": 250,
+     "y": 1560,
+     "aparece": 0,
+     "porque": "deja las flores"
+    }
+   ],
+   "efectos": [
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c13+0.4",
+     "dur": 1.0
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c15+0.2",
+     "dur": 1.3,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c13+0.4",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "escenario": "living",
+   "noche": true,
+   "titulo": "AL FINAL",
+   "sin": [
+    "planta"
+   ],
+   "zoom": 1.1,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 540,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "abrazar",
+       "feliz"
+      ],
+      [
+       "c17",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c19",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c21",
+       "saludar_frente",
+       "risa"
+      ],
+      [
+       "c21+2.6",
+       "celebrar",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       420
+      ],
+      [
+       0.8,
+       540
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 740,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "abrazar",
+       "feliz"
+      ],
+      [
+       "c17",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c19+0.3",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c21",
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c21+1.4",
+       "celebrar",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       860
+      ],
+      [
+       0.8,
+       740
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 640,
+     "y": 900,
+     "t": "c16+0.3",
+     "dur": 1.8
+    },
+    {
+     "que": "brillo",
+     "x": 640,
+     "y": 820,
+     "t": "c20",
+     "dur": 1.6,
+     "tam": 0.8
+    },
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c18",
+     "dur": 1.2,
+     "tam": 0.6
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c19",
+     "dur": 1.2,
+     "tam": 0.6
+    },
+    {
+     "que": "corazon",
+     "x": 640,
+     "y": 880,
+     "t": "c21+1.5",
+     "dur": 1.5,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c16+0.3",
+     "pop"
+    ],
+    [
+     "c20",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "LLEGUÉ TARDE",
+  "grande": "¿Y AHORA?",
+  "pregunta": "¿TÚ QUÉ HACES?",
+  "fondo": "lila",
+  "sofi": [
+   "ofrecer",
+   "culpable",
+   "flores"
+  ],
+  "nico": [
+   "brazos_cruzados",
+   "enojado"
+  ],
+  "efecto": "gota"
+ }
+}

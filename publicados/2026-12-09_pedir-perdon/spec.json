@@ -1,0 +1,10 @@
+{"brand": "DOS PALITOS", "series": "PEDIR PERDÓN", "voice": {"name": "M1", "speed": 1.05},
+ "scenes": [{"type": "episodio", "lines": [
+  {"tts": "Mucha gente le pregunta a Google cómo pedirle perdón a su pareja.", "caps": ["Mucha gente le pregunta", "a Google cómo pedirle", "perdón a su pareja."]},
+  {"tts": "Sofi llegó dos horas tarde a la cena, y no avisó.", "caps": ["Sofi llegó dos horas", "tarde a la cena,", "y no avisó."]},
+  {"tts": "Primer intento: un ramo de flores. Nico ni la mira.", "caps": ["Primer intento:", "un ramo de flores.", "Nico ni la mira."]},
+  {"tts": "Segundo intento: su pizza favorita. Nada.", "caps": ["Segundo intento:", "su pizza favorita.", "Nada."]},
+  {"tts": "Entonces Sofi deja todo y le dice: perdón, tienes razón, la próxima te aviso.", "caps": ["Entonces Sofi deja todo", "y le dice: perdón,", "tienes razón,", "la próxima te aviso."]},
+  {"tts": "Y ahí sí, abrazo. A veces el mejor regalo es un perdón de verdad.", "caps": ["Y ahí sí, abrazo.", "A veces el mejor regalo", "es un perdón de verdad."]},
+  {"tts": "Etiqueta a quien te debe un perdón, y sigue a Dos Palitos.", "caps": ["Etiqueta a quien", "te debe un perdón,", "y sigue a Dos Palitos."]}
+ ]}]}

@@ -1,6 +1,24 @@
-{"episodios": [
- {"fecha": "2026-12-08", "tema": "luna-de-miel", "pregunta": "¿Cuándo termina la luna de miel?",
-  "origen": "Lista de las 5 preguntas de relaciones más buscadas de 2025 (crosswalk.com, dic 2025)", "serie": "ANTES Y DESPUÉS",
-  "titulo": "¿Cuándo termina la luna de miel? 🍕", "musica": "carefree",
-  "miniatura": "LUNA DE MIEL / ¿SE TERMINA? / ¿Y USTEDES?, fondo coral, Nico esperanza con plato, Sofi aburrida con celular"}
-]}
+{
+ "episodios": [
+  {
+   "fecha": "2026-12-08",
+   "tema": "luna-de-miel",
+   "pregunta": "¿Cuándo termina la luna de miel?",
+   "origen": "Lista de las 5 preguntas de relaciones más buscadas de 2025 (crosswalk.com, dic 2025)",
+   "serie": "ANTES Y DESPUÉS",
+   "titulo": "¿Cuándo termina la luna de miel? 🍕",
+   "musica": "carefree",
+   "miniatura": "LUNA DE MIEL / ¿SE TERMINA? / ¿Y USTEDES?, fondo coral, Nico esperanza con plato, Sofi aburrida con celular"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tema": "pedir-perdon",
+   "pregunta": "¿Cómo pedir perdón a tu pareja?",
+   "origen": "Informe del Romance de Google (Google Trends), ranking «¿Cómo pedir perdón a tu pareja?», publicado por RPP Noticias (rpp.pe, feb 2019). Trends RSS no accesible desde la sesión.",
+   "serie": "PEDIR PERDÓN",
+   "titulo": "¿Cómo pedir perdón a tu pareja? 💐",
+   "musica": "fluffing",
+   "miniatura": "LLEGUÉ TARDE / ¿Y AHORA? / ¿TÚ QUÉ HACES?, fondo lila, Nico enojado de brazos cruzados, Sofi culpable ofreciendo flores"
+  }
+ ]
+}
