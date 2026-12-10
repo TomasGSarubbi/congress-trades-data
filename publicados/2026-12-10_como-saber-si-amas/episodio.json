@@ -1,0 +1,581 @@
+{
+ "titulo": "¿Cómo sabes si amas a alguien?",
+ "musica": "morning",
+ "tomas": [
+  {
+   "hasta": "c6",
+   "escenario": "living",
+   "titulo": "LA PREGUNTA",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "feliz"
+      ],
+      [
+       "c3",
+       "sentado",
+       "risa"
+      ],
+      [
+       "c5",
+       "sentado",
+       "feliz"
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "pizza"
+      },
+      "desde": 0
+     }
+    },
+    {
+     "quien": "nico",
+     "x": 900,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "duda"
+      ],
+      [
+       "c2",
+       "pensar",
+       "duda"
+      ],
+      [
+       "c4",
+       "celular",
+       "neutro"
+      ],
+      [
+       "c5+0.5",
+       "celular",
+       "nervioso"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     },
+     "mueve": [
+      [
+       "c3+0.3",
+       900
+      ],
+      [
+       "c4+0.6",
+       820
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "nico",
+     "t": "c1",
+     "dur": 1.6
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c5+0.5",
+     "dur": 1.0
+    }
+   ],
+   "sonidos": [
+    [
+     "c1",
+     "pop"
+    ],
+    [
+     "c5+0.5",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c8",
+   "escenario": "vacio",
+   "titulo": "LA SEÑAL",
+   "zoom": 1.3,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 640,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "frente",
+       "esperanza"
+      ],
+      [
+       "c7",
+       "celebrar",
+       "esperanza"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "nota",
+     "x": 460,
+     "y": 900,
+     "t": "c7",
+     "dur": 1.6
+    },
+    {
+     "que": "brillo",
+     "x": 820,
+     "y": 880,
+     "t": "c7+0.4",
+     "dur": 1.4
+    },
+    {
+     "que": "nota",
+     "x": 820,
+     "y": 1100,
+     "t": "c7+0.8",
+     "dur": 1.0,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c7",
+     "bing"
+    ],
+    [
+     "c7+0.8",
+     "swish"
+    ]
+   ]
+  },
+  {
+   "hasta": "c11",
+   "escenario": "living",
+   "titulo": "PERO NADA",
+   "zoom": 1.15,
+   "foco": 640,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 800,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "encoger",
+       "aburrido"
+      ],
+      [
+       "c9",
+       "parado",
+       "neutro"
+      ],
+      [
+       "c10",
+       "parado",
+       "duda"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "neutro"
+      ],
+      [
+       "c9",
+       "sentado",
+       "risa"
+      ],
+      [
+       "c10+0.3",
+       "sentado",
+       "feliz"
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "pizza"
+      },
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "gota",
+     "sobre": "nico",
+     "t": 0.3,
+     "dur": 1.0,
+     "dx": 50
+    },
+    {
+     "que": "nota",
+     "sobre": "sofi",
+     "t": "c10",
+     "dur": 1.2,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c8+0.2",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c14",
+   "escenario": "cocina",
+   "titulo": "LA ÚLTIMA PORCIÓN",
+   "zoom": 1.15,
+   "foco": 640,
+   "sin": [
+    "reloj"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 420,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "duda"
+      ],
+      [
+       "c12",
+       "sostener",
+       "feliz"
+      ],
+      [
+       "c12+1.1",
+       "ofrecer",
+       "enamorado"
+      ],
+      [
+       "c13+0.5",
+       "parado",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       "c12+0.1",
+       420
+      ],
+      [
+       "c12+0.9",
+       580
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "pizza"
+      },
+      "desde": 0,
+      "hasta": "c13+0.5"
+     }
+    },
+    {
+     "quien": "sofi",
+     "x": 800,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "esperanza"
+      ],
+      [
+       "c13",
+       "parado",
+       "sorpresa"
+      ],
+      [
+       "c13+0.5",
+       "sostener",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "pizza"
+      },
+      "desde": "c13+0.5"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "brillo",
+     "sobre": "nico",
+     "t": "c11+0.3",
+     "dur": 1.0,
+     "tam": 0.6,
+     "dx": 80,
+     "dy": 200
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "sofi",
+     "t": "c12+0.9",
+     "dur": 0.9
+    },
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c13+0.8",
+     "dur": 1.2
+    }
+   ],
+   "sonidos": [
+    [
+     "c11+0.3",
+     "bing"
+    ],
+    [
+     "c13+0.5",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "escenario": "living",
+   "noche": true,
+   "titulo": "LA RESPUESTA",
+   "zoom": 1.1,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 560,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "abrazar",
+       "feliz"
+      ],
+      [
+       "c15",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c15+0.3",
+       "abrazar",
+       "risa"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       460
+      ],
+      [
+       0.8,
+       560
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 740,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "abrazar",
+       "feliz"
+      ],
+      [
+       "c15",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c16+0.5",
+       "abrazar",
+       "risa"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       840
+      ],
+      [
+       0.8,
+       740
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 650,
+     "y": 900,
+     "t": "c14+0.4",
+     "dur": 1.8
+    },
+    {
+     "que": "corazon",
+     "x": 650,
+     "y": 880,
+     "t": "c16+0.3",
+     "dur": 1.4,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c14+0.4",
+     "pop"
+    ]
+   ],
+   "hasta": "c17"
+  },
+  {
+   "escenario": "living",
+   "noche": true,
+   "titulo": "¿Y TÚ?",
+   "zoom": 1.1,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 480,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c18+0.3",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c19+1.2",
+       "saludar_frente",
+       "feliz"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 820,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c18",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c19+0.8",
+       "saludar_frente",
+       "feliz"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 650,
+     "y": 880,
+     "t": "c18",
+     "dur": 1.4,
+     "tam": 0.8
+    },
+    {
+     "que": "brillo",
+     "x": 650,
+     "y": 820,
+     "t": "c19+0.3",
+     "dur": 1.6,
+     "tam": 0.8
+    },
+    {
+     "que": "corazon",
+     "x": 650,
+     "y": 880,
+     "t": "c19+1.9",
+     "dur": 1.4,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c19+0.3",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "¿AMOR O",
+  "grande": "PIZZA?",
+  "pregunta": "¿TÚ LA DARÍAS?",
+  "fondo": "mostaza",
+  "nico": [
+   "ofrecer",
+   "enamorado",
+   "plato",
+   {
+    "comida": "pizza"
+   }
+  ],
+  "sofi": [
+   "parado",
+   "sorpresa"
+  ],
+  "efecto": "corazon"
+ }
+}

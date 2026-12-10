@@ -1,0 +1,10 @@
+{"brand": "DOS PALITOS", "series": "¿CÓMO SABER…?", "voice": {"name": "M1", "speed": 1.05},
+ "scenes": [{"type": "episodio", "lines": [
+  {"tts": "Mucha gente le pregunta a Google: ¿cómo sabes si amas a alguien?", "caps": ["Mucha gente le pregunta", "a Google: ¿cómo sabes", "si amas a alguien?"]},
+  {"tts": "Nico también. Lo busca en el celular, muy serio.", "caps": ["Nico también.", "Lo busca en el celular,", "muy serio."]},
+  {"tts": "Espera una señal enorme: música, chispas, algo.", "caps": ["Espera una señal enorme:", "música, chispas, algo."]},
+  {"tts": "Pero nada. Solo está Sofi, comiendo pizza.", "caps": ["Pero nada.", "Solo está Sofi,", "comiendo pizza."]},
+  {"tts": "Queda la última porción. Y Nico, sin pensarlo, se la da a ella.", "caps": ["Queda la última porción.", "Y Nico, sin pensarlo,", "se la da a ella."]},
+  {"tts": "Ahí está la respuesta: no son chispas, es la última porción.", "caps": ["Ahí está la respuesta:", "no son chispas,", "es la última porción."]},
+  {"tts": "Etiqueta a quien te deja la última porción, y sigue a Dos Palitos.", "caps": ["Etiqueta a quien te deja", "la última porción,", "y sigue a Dos Palitos."]}
+ ]}]}
