@@ -6,7 +6,21 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>7 congressional trades disclosed on 9 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>7 trades disclosed by 1 member (5 buys, 2 sells). Largest: Rick Scott — Metropolitan Atlanta Rapid Transit Auth Revenue Bond, BUY, $500,001 – $1,000,000.</description>
+    </item>
+    <item>
+      <title>26 congressional trades disclosed on 8 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>26 trades disclosed by 3 members (24 buys, 2 sells). Largest: Steve Cohen — US Treas Bills Int 0.000% Mat 2/25/2027 dtd 8/27/2026, BUY, $250,001 – $500,000.</description>
+    </item>
     <item>
       <title>7 congressional trades disclosed on 7 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -202,20 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-10-30</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
       <description>6 trades disclosed by 1 member (2 buys, 4 sells). Largest: Thomas H. Kean — Abbott Laboratories Common Stock (ABT), SELL · partial, $1,001 – $15,000.</description>
-    </item>
-    <item>
-      <title>8 congressional trades disclosed on 29 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
-      <description>8 trades disclosed by 1 member (5 buys, 3 sells). Largest: David J. Taylor — Prologis, Inc. Common Stock (PLD), BUY, $1,001 – $15,000.</description>
-    </item>
-    <item>
-      <title>5 congressional trades disclosed on 28 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <description>5 trades disclosed by 2 members (1 buys, 4 sells). Largest: Suzan K. Delbene — Black Belt Energy Gas Dist Ala Gas 05.00% 12/01/2035 Proj Rev BDS Ser. 2025, BUY, $250,001 – $500,000.</description>
     </item>
   </channel>
 </rss>
