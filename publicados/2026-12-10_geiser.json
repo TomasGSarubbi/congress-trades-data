@@ -1,0 +1,160 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "EN TENDENCIA",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "¿SABÍAS QUE…?",
+   "text": "55 m",
+   "lines": [
+    {
+     "tts": "¿Sabías que hay una fuente que lanza agua hirviendo hasta cincuenta y cinco metros?",
+     "caps": [
+      "¿Sabías que hay una fuente",
+      "que lanza *agua hirviendo*",
+      [
+       "hasta *55 metros?*",
+       "hasta cincuenta y cinco metros?"
+      ]
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿QUÉ ES UN\nGÉISER?",
+   "lines": [
+    {
+     "tts": "Es un géiser. ¿Pero qué es un géiser, exactamente?",
+     "caps": [
+      "Es un *géiser.*",
+      "¿Pero qué es un géiser,",
+      "exactamente?"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA RESPUESTA CORTA",
+   "left": "AGUA CALIENTE",
+   "op": "+",
+   "right": "ERUPCIÓN",
+   "lines": [
+    {
+     "tts": "La respuesta corta: agua caliente que, cada tanto, sale disparada hacia arriba.",
+     "caps": [
+      "La respuesta corta:",
+      "*agua caliente* que, cada tanto,",
+      "sale *disparada* hacia arriba."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "CÓMO FUNCIONA",
+   "lines": [
+    {
+     "tts": "Bajo tierra, el magma calienta el agua.",
+     "caps": [
+      "Bajo tierra, el *magma*",
+      "calienta el agua."
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "El peso de arriba no la deja hervir, hasta que una parte se hace vapor y sale con fuerza.",
+     "caps": [
+      "El *peso* de arriba",
+      "no la deja hervir,",
+      "hasta que una parte se hace *vapor*",
+      "y sale con fuerza."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "text": "100 MIN",
+   "lines": [
+    {
+     "tts": "El más famoso, Old Faithful, lo hace cada cien minutos, en promedio.",
+     "caps": [
+      "El más famoso,",
+      [
+       "*Old Faithful,*",
+       "Old Faithful,"
+      ],
+      [
+       "lo hace cada *100 minutos,*",
+       "lo hace cada cien minutos,"
+      ],
+      "en promedio."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "GÉISERES DEL MUNDO",
+   "lines": [
+    {
+     "tts": "Y de unos mil géiseres activos en el mundo, la mitad está en Yellowstone.",
+     "caps": [
+      [
+       "Y de unos *1.000* géiseres activos",
+       "Y de unos mil géiseres activos"
+      ],
+      "en el mundo,",
+      "la *mitad* está en *Yellowstone.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "El año en búsquedas 2026 de Google (México), lista «Qué». Fuentes: Servicio de Parques Nacionales y Servicio Geológico de EE. UU., Britannica. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Fue de lo más buscado en Google México. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Fue de lo más buscado",
+      "en *Google México.*",
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "AGUA HIRVIENDO A",
+  "cifra": "55",
+  "sufijo": "M",
+  "pregunta": "¿CÓMO PASA?",
+  "dibujo": "gota",
+  "dibujo2": "sol",
+  "fondo": "azul",
+  "titulo": "¿Qué es un géiser? Explicado en 30 segundos"
+ }
+}

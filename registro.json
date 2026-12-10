@@ -175,5 +175,25 @@
    "https://news.mongabay.com/2020/02/unsung-species-one-of-earths-rarest-land-mammals-clings-to-a-hopeful-future-commentary/",
    "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
   ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "serie": "EN TENDENCIA",
+  "tema": "geiser",
+  "pregunta": "¿Qué es un géiser?",
+  "origen": "El año en búsquedas 2026 de Google (México), lista «Qué» (puesto 7), página oficial trends.withgoogle.com/es-419/year-in-search/2026/mx/ (RSS de tendencias diarias bloqueado desde la sesión, 403)",
+  "titulo": "¿Qué es un géiser? Explicado en 30 segundos",
+  "cifra": "55",
+  "miniatura": "AGUA HIRVIENDO A · 55 M · ¿CÓMO PASA? · gota + sol · azul",
+  "spec": "publicados/2026-12-10_geiser.json",
+  "fuentes": [
+   "https://trends.withgoogle.com/es-419/year-in-search/2026/mx/",
+   "https://home.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+   "https://www.nps.gov/places/old-faithful-geyser.htm",
+   "https://www.usgs.gov/observatories/yvo/news/yellowstones-thermal-areas-numbers",
+   "https://www.usgs.gov/observatories/yvo/news/how-do-geysers-work-knowledge-gained-two-centuries-scientific-research-and",
+   "https://home.nps.gov/yell/learn/kidsyouth/hydrothermal.htm",
+   "https://www.britannica.com/science/geyser"
+  ]
  }
 ]
