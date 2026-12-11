@@ -476,5 +476,32 @@
   ],
   "spec": "publicados/2026-12-09_comision-2-por-ciento-anual.json",
   "escenas": "publicados/2026-12-09_comision-2-por-ciento-anual/"
+ },
+ {
+  "fecha": "2026-12-11",
+  "serie": "MACRO",
+  "tema": "fed-sube-tasa-a-4-25",
+  "titulo": "La Fed subió su tasa a 4,25%: hace un año la bajaba",
+  "cifra": "4,25% (límite superior del rango 4%–4,25%)",
+  "miniatura": "EE. UU. · DIC. 2026 · TASA DE LA FED · 4,25% · ¿POR QUÉ SUBE? · banco («banco») + flecha hacia arriba en un recuadro oscuro (dibujo propio) · rojo",
+  "fuentes": [
+   "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+   "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "https://www.federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+   "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "https://www.bls.gov/news.release/cpi.t07.htm",
+   "https://www.bls.gov/charts/consumer-price-index/consumer-price-index-by-category-line-chart.htm",
+   "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm",
+   "https://www.federalreserve.gov/faqs/money_12856.htm",
+   "https://www.federalreserve.gov/monetarypolicy/monetary-policy-what-are-its-goals-how-does-it-work.htm",
+   "Reserva Federal, comunicado del FOMC («For release at 2:00 p.m. EST December 9, 2026»), leído como texto el 11/12/2026 en tres lecturas independientes: «The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent»; «Inflation remains elevated.»; «Today’s policy action will help support a timely return of inflation to the Committee’s 2 percent goal.»; aprobado «by a 12-0 vote». No cita ninguna cifra de inflación ni una causa. Comunicado del 16/9/2026: «…to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent»",
+   "Reserva Federal, «Open Market Operations» (Last Update: December 09, 2026), tabla de cambios del rango objetivo, leída el 11/12/2026: 2026: «September 17 | 25 | 0 | 3.75-4.00» y «December 10 | 25 | 0 | 4.00-4.25» (los dos únicos cambios del año); 2025: 18/9, 30/10 y 11/12, −25 cada uno, hasta 3.50-3.75; 2024: 19/9 (−50), 8/11 y 19/12 (−25), desde 5.25-5.50 (último aumento anterior: 27/7/2023). Son fechas de vigencia: el día siguiente a cada decisión (lo dice la página «Policy Rate»). De ahí salen «6 recortes 2024–2025», «2 aumentos en 2026», 5,50%, 3,75% (dic. 2025) y el gráfico escalonado; la decisión de diciembre de 2025 (10/12/2025, vigente el 11) fue un recorte: «hace un año la estaba bajando» (364 días antes)",
+   "BLS, «Consumer Price Index – November 2026» (USDL-26-1764, embargado hasta el jueves 10/12/2026, 8:30 ET), leído el 11/12/2026: «Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment»; en el mes, −0,1% desestacionalizado; subyacente 2,9% y energía 13,9% en 12 meses; índice 336,040. Tabla 7: «All items … 3.7». Tabla del gráfico de 12 meses del BLS: nov. 2025 2,7%; sept. 2026 3,7%; oct. 2026 en blanco (no se publicó el índice de octubre de 2025); nov. 2026 3,7%",
+   "Reserva Federal, páginas explicativas leídas el 11/12/2026: «The federal funds rate is the interest rate charged by banks to borrow from each other overnight»; sus cambios «influence other interest rates that in turn influence borrowing costs for households and businesses» y «affect the spending decisions of households and businesses and thus have implications for economic activity, employment, and inflation»; «the linkages from monetary policy to both inflation and employment are not direct or immediate»; «changes in the relative attractiveness of U.S. assets will move exchange rates»; la meta: inflación de 2% «as measured by the annual change in the price index for personal consumption expenditures» (PCE)",
+   "decisiones: viernes, serie MACRO. Dato de la semana: la decisión de la Reserva Federal del miércoles 9/12/2026 (segundo aumento del año), con el IPC de EE. UU. publicado el jueves 10/12 como contexto. «4,25%» es el límite superior del rango objetivo (4% a 4,25%); el rango completo va en pantalla. El 3,7% es el IPC de noviembre, que se publicó un día después de la decisión: la Fed no citó cifras, solo dijo que la inflación «sigue elevada»; por eso la escena dice «IPC · NOV. 2026» y «IPC publicado el 10/12/2026 (BLS)» (el dato anterior disponible, septiembre, también era 3,7%). La meta de 2% se mide con el PCE, no con el IPC: va aclarado en la misma escena. La balanza del dólar se mueve para los dos lados y lleva la nota «Puede subir o bajar»: no se indica dirección ni se predice nada. No se mencionan las proyecciones de la Fed ni la discusión política. El eje vertical del gráfico no empieza en cero (va de 3,2% a 5,6% aprox., con guías rotuladas en 4% y 5% y los tres valores clave escritos). La voz redondea y en pantalla van las cifras exactas. En el registro no había entrada del jueves 10/12/2026: tema y miniatura se compararon con el 09/12 (alcancía, verde)",
+   "control: voz, 7 de 7 frases confirmadas con transcripción automática; 94 palabras; 32,9 s. Check de HyperFrames con 0 errores. Avisos que quedan, justificados: «line_unread» en 12 subtítulos (van al ritmo de la voz) y en la nota legal del cierre (la arma el kit y dura lo que el cierre); «LIKE» y «SÍGUENOS» fuera de la zona segura son esperables. Se buscó antes en el registro de HyperFrames (hay bloques de gráficos, pero ninguno escalonado en vertical con el estilo del canal): el gráfico se dibujó a mano con SVG, como el del 09/12. Una revisión independiente (otro agente, con el guion, los cuadros, la miniatura y las fuentes, que volvió a abrir por su cuenta) recalculó el gráfico paso por paso y no encontró errores; por sus observaciones se agregó la fecha de publicación del IPC en pantalla, el rótulo «INFLUYE EN EL COSTO DE» entre la tasa y los créditos, y se cambió el segundo dibujo de la miniatura (un gráfico verde que podía leerse como «suben los mercados») por una flecha. No se pudo escuchar el audio. Las fuentes se leyeron como texto con la herramienta de lectura web (copias guardadas el 10 y el 11/12/2026), no como PDF original"
+  ],
+  "spec": "publicados/2026-12-11_fed-sube-tasa-a-4-25.json",
+  "escenas": "publicados/2026-12-11_fed-sube-tasa-a-4-25/"
  }
 ]

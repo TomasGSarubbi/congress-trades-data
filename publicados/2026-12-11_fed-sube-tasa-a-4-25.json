@@ -1,0 +1,694 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "MACRO",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "EE. UU. · DIC. 2026",
+  "arriba": "TASA DE LA FED",
+  "cifra": "4,25%",
+  "pregunta": "¿POR QUÉ SUBE?",
+  "dibujo": "banco",
+  "dibujo2": {
+   "svg": "<rect x=\"8\" y=\"8\" width=\"184\" height=\"184\" rx=\"24\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"9\"/><path d=\"M100 158 V62\" stroke=\"#FFC83D\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M54 100 L100 48 L146 100\" fill=\"none\" stroke=\"#FFC83D\" stroke-width=\"26\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "fondo": "rojo",
+  "titulo": "La Fed subió su tasa a 4,25%: hace un año la bajaba"
+ },
+ "datos": {
+  "fed_cambios": [
+   [
+    "2022-12-15",
+    50,
+    4.25,
+    4.5
+   ],
+   [
+    "2023-02-02",
+    25,
+    4.5,
+    4.75
+   ],
+   [
+    "2023-03-23",
+    25,
+    4.75,
+    5.0
+   ],
+   [
+    "2023-05-04",
+    25,
+    5.0,
+    5.25
+   ],
+   [
+    "2023-07-27",
+    25,
+    5.25,
+    5.5
+   ],
+   [
+    "2024-09-19",
+    -50,
+    4.75,
+    5.0
+   ],
+   [
+    "2024-11-08",
+    -25,
+    4.5,
+    4.75
+   ],
+   [
+    "2024-12-19",
+    -25,
+    4.25,
+    4.5
+   ],
+   [
+    "2025-09-18",
+    -25,
+    4.0,
+    4.25
+   ],
+   [
+    "2025-10-30",
+    -25,
+    3.75,
+    4.0
+   ],
+   [
+    "2025-12-11",
+    -25,
+    3.5,
+    3.75
+   ],
+   [
+    "2026-09-17",
+    25,
+    3.75,
+    4.0
+   ],
+   [
+    "2026-12-10",
+    25,
+    4.0,
+    4.25
+   ]
+  ],
+  "fed_nota": "Fechas de vigencia (el día siguiente a la decisión). Rango objetivo de la tasa de fondos federales; en pantalla se grafica el límite superior.",
+  "decision": {
+   "fecha": "2026-12-09",
+   "vigencia": "2026-12-10",
+   "cambio_pp": 0.25,
+   "rango": [
+    4.0,
+    4.25
+   ],
+   "voto": "12-0"
+  },
+  "aumentos_2026": 2,
+  "recortes_2024_2025": 6,
+  "recortes_total_pp": 1.75,
+  "maximo": 5.5,
+  "minimo": 3.75,
+  "ipc": {
+   "mes": "2026-11",
+   "publicado": "2026-12-10",
+   "var_12m": 3.7,
+   "var_mes_desest": -0.1,
+   "subyacente_12m": 2.9,
+   "energia_12m": 13.9,
+   "indice": 336.04,
+   "serie_12m": {
+    "2025-11": 2.7,
+    "2025-12": 2.7,
+    "2026-01": 2.4,
+    "2026-02": 2.4,
+    "2026-03": 3.3,
+    "2026-04": 3.8,
+    "2026-05": 4.2,
+    "2026-06": 3.5,
+    "2026-07": 3.4,
+    "2026-08": 3.4,
+    "2026-09": 3.7,
+    "2026-10": null,
+    "2026-11": 3.7
+   }
+  },
+  "meta_inflacion": {
+   "valor": 2.0,
+   "indice": "PCE (gasto de consumo personal)"
+  },
+  "mensual_limite_superior_2024_2026": [
+   5.5,
+   5.5,
+   5.5,
+   5.5,
+   5.5,
+   5.5,
+   5.5,
+   5.5,
+   5.0,
+   5.0,
+   4.75,
+   4.5,
+   4.5,
+   4.5,
+   4.5,
+   4.5,
+   4.5,
+   4.5,
+   4.5,
+   4.5,
+   4.25,
+   4.0,
+   4.0,
+   3.75,
+   3.75,
+   3.75,
+   3.75,
+   3.75,
+   3.75,
+   3.75,
+   3.75,
+   3.75,
+   4.0,
+   4.0,
+   4.0,
+   4.25
+  ]
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "TASA DE LA FED",
+   "text": "4,25%",
+   "color": "amber",
+   "label": "RANGO OBJETIVO: 4% A 4,25%",
+   "chips": [
+    {
+     "text": "+0,25 PUNTOS",
+     "color": "coral",
+     "cue": 2
+    }
+   ],
+   "pantalla": {
+    "rotulo": "TASA DE LA FED",
+    "sub": "BANCO CENTRAL DE EE. UU.",
+    "cifra": "4,25%",
+    "chip": "+0,25 PUNTOS",
+    "rango": "RANGO OBJETIVO: 4% A 4,25%",
+    "pie": "Decisión del 9 de diciembre de 2026."
+   },
+   "lines": [
+    {
+     "tts": "La Reserva Federal de Estados Unidos subió su tasa a cuatro coma veinticinco por ciento.",
+     "caps": [
+      "La *Reserva Federal*",
+      "de Estados Unidos",
+      "subió su tasa",
+      [
+       "a *4,25%.*",
+       "a cuatro coma veinticinco por ciento."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "title": "TASA DE LA FED",
+   "hero": {
+    "text": "2 AUMENTOS",
+    "sub": "EN 2026",
+    "color": "amber"
+   },
+   "series": [
+    {
+     "name": "LÍMITE SUPERIOR",
+     "color": "amber",
+     "values": [
+      5.5,
+      5.5,
+      5.5,
+      5.5,
+      5.5,
+      5.5,
+      5.5,
+      5.5,
+      5.0,
+      5.0,
+      4.75,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.25,
+      4.0,
+      4.0,
+      3.75,
+      3.75,
+      3.75,
+      3.75,
+      3.75,
+      3.75,
+      3.75,
+      3.75,
+      3.75,
+      4.0,
+      4.0,
+      4.0,
+      4.25
+     ],
+     "end": "4,25%"
+    }
+   ],
+   "xTicks": [
+    {
+     "i": 0,
+     "label": "2024"
+    },
+    {
+     "i": 12,
+     "label": "2025"
+    },
+    {
+     "i": 24,
+     "label": "2026"
+    }
+   ],
+   "yMin": 3.25,
+   "yMax": 5.75,
+   "pantalla": {
+    "titulo": "TASA DE LA FED · LÍMITE SUPERIOR",
+    "heroe": [
+     "6 RECORTES · 2024–2025",
+     "2 AUMENTOS · EN 2026"
+    ],
+    "marcas": [
+     "5,50%",
+     "3,75% · DIC. 2025",
+     "4,25%",
+     "+0,25",
+     "+0,25"
+    ],
+    "ejes": [
+     "2024",
+     "2025",
+     "2026",
+     "4%",
+     "5%"
+    ],
+    "pie": "Rango objetivo de la tasa de fondos federales. Fuente: Reserva Federal."
+   },
+   "lines": [
+    {
+     "tts": "Hace un año la estaba bajando: ya es el segundo aumento de este año.",
+     "caps": [
+      "Hace un año",
+      "la estaba *bajando:*",
+      "ya es el *segundo aumento*",
+      "de este año."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "INFLACIÓN EN EE. UU.",
+   "cols": [
+    {
+     "label": "INFLACIÓN",
+     "sub": "IPC, 12 MESES",
+     "value": 3.7,
+     "display": "3,7%",
+     "color": "coral",
+     "hl": true
+    },
+    {
+     "label": "META",
+     "sub": "DE LA FED",
+     "value": 2,
+     "display": "2%",
+     "color": "mint"
+    }
+   ],
+   "max": 4.4,
+   "cues": [
+    2,
+    3
+   ],
+   "pantalla": {
+    "chip": "¿EL MOTIVO?",
+    "titulo": "LA INFLACIÓN",
+    "filas": [
+     "EE. UU. · ÚLTIMOS 12 MESES · 3,7% · IPC · NOV. 2026",
+     "META DE LA FED · 2%"
+    ],
+    "pie": "IPC publicado el 10/12/2026 (BLS). La meta de la Fed usa otro índice: el PCE."
+   },
+   "lines": [
+    {
+     "tts": "¿El motivo? La inflación: tres coma siete por ciento anual, y la meta es dos.",
+     "caps": [
+      "¿El motivo?",
+      "*La inflación:*",
+      [
+       "*3,7%* anual,",
+       "tres coma siete por ciento anual,"
+      ],
+      [
+       "y la meta es *2%.*",
+       "y la meta es dos."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "TASA DE FONDOS FEDERALES",
+   "left": "BANCO",
+   "op": "→",
+   "right": "BANCO",
+   "leftIcon": "bill",
+   "rightIcon": "bill",
+   "pantalla": {
+    "titulo": "TASA DE FONDOS FEDERALES",
+    "arriba": [
+     "BANCO",
+     "PRÉSTAMO",
+     "POR UN DÍA",
+     "BANCO"
+    ],
+    "tasa": "TASA: 4% A 4,25%",
+    "abajo": [
+     "INFLUYE EN EL COSTO DE",
+     "CRÉDITOS A FAMILIAS",
+     "CRÉDITOS A EMPRESAS"
+    ]
+   },
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Es la tasa que se cobran los bancos entre sí, e influye en los demás créditos.",
+     "caps": [
+      "Es la tasa que se cobran",
+      "los bancos *entre sí,*",
+      "e influye en",
+      "los *demás créditos.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "LO QUE SE BUSCA",
+   "nodes": [
+    {
+     "chip": "1",
+     "text": "Crédito más caro",
+     "color": "coral"
+    },
+    {
+     "chip": "2",
+     "text": "Menos gasto",
+     "color": "amber"
+    },
+    {
+     "chip": "3",
+     "text": "Precios que suben más despacio",
+     "color": "mint"
+    }
+   ],
+   "cues": [
+    0,
+    2,
+    4
+   ],
+   "pantalla": {
+    "titulo": "LO QUE SE BUSCA",
+    "pasos": [
+     "CRÉDITO MÁS CARO",
+     "MENOS GASTO",
+     "PRECIOS QUE SUBEN MÁS DESPACIO"
+    ],
+    "pie": "Según la Reserva Federal, el efecto no es directo ni inmediato."
+   },
+   "lines": [
+    {
+     "tts": "Si pedir prestado cuesta más, se gasta menos: así se busca frenar los precios.",
+     "caps": [
+      "Si pedir prestado",
+      "*cuesta más,*",
+      "se gasta menos:",
+      "así se busca",
+      "*frenar los precios.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "TIPO DE CAMBIO",
+   "text": "USD",
+   "color": "amber",
+   "label": "FRENTE A OTRAS MONEDAS",
+   "pantalla": {
+    "titulo": "TIPO DE CAMBIO",
+    "balanza": [
+     "DÓLAR",
+     "OTRAS MONEDAS"
+    ],
+    "pie": "Puede subir o bajar: influyen muchos otros factores."
+   },
+   "cta": "seguir",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "También puede mover el valor del dólar frente a otras monedas.",
+     "caps": [
+      "También puede mover",
+      "el *valor del dólar*",
+      "frente a otras monedas."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: Reserva Federal (9/12/2026) y BLS (IPC de noviembre, 10/12/2026). No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "hyperframes": {
+  "escenas": "publicados/2026-12-11_fed-sube-tasa-a-4-25/",
+  "nota": "Gráficos hechos con HyperFrames: escenas.html y escenas.js de esa carpeta, armados con hf/armar.py. Los tiempos de escenas.js son los de la toma de voz de este video; si se vuelve a generar la voz (cada toma dura distinto) hay que reajustarlos a los nuevos tiempos.txt. Todas las cifras de pantalla salen del bloque «datos». Los campos de cada escena fuera de «pantalla» y «lines» (type, kicker, series, cols, nodes…) describen la misma escena para el motor anterior, por si hiciera falta rehacerlo con él.",
+  "toma": {
+   "total": 32.399,
+   "escenas": [
+    [
+     0.0,
+     5.466666666666667
+    ],
+    [
+     5.466666666666667,
+     9.633333333333333
+    ],
+    [
+     9.633333333333333,
+     14.666666666666666
+    ],
+    [
+     14.666666666666666,
+     19.3
+    ],
+    [
+     19.3,
+     24.5
+    ],
+    [
+     24.5,
+     28.2
+    ],
+    [
+     28.2,
+     32.4
+    ]
+   ],
+   "subtitulos": [
+    [
+     0.2,
+     1.179,
+     "La *Reserva Federal*"
+    ],
+    [
+     1.179,
+     2.104,
+     "de Estados Unidos"
+    ],
+    [
+     2.104,
+     2.812,
+     "subió su tasa"
+    ],
+    [
+     2.812,
+     5.151,
+     "a *4,25%.*"
+    ],
+    [
+     5.551,
+     6.093,
+     "Hace un año"
+    ],
+    [
+     6.093,
+     7.276,
+     "la estaba *bajando:*"
+    ],
+    [
+     7.276,
+     8.459,
+     "ya es el *segundo aumento*"
+    ],
+    [
+     8.459,
+     9.346,
+     "de este año."
+    ],
+    [
+     9.746,
+     10.513,
+     "¿El motivo?"
+    ],
+    [
+     10.513,
+     11.424,
+     "*La inflación:*"
+    ],
+    [
+     11.424,
+     13.198,
+     "*3,7%* anual,"
+    ],
+    [
+     13.198,
+     14.301,
+     "y la meta es *2%.*"
+    ],
+    [
+     14.751,
+     15.947,
+     "Es la tasa que se cobran"
+    ],
+    [
+     15.947,
+     17.144,
+     "los bancos *entre sí,*"
+    ],
+    [
+     17.144,
+     17.742,
+     "e influye en"
+    ],
+    [
+     17.742,
+     18.988,
+     "los *demás créditos.*"
+    ],
+    [
+     19.388,
+     20.296,
+     "Si pedir prestado"
+    ],
+    [
+     20.296,
+     21.097,
+     "*cuesta más,*"
+    ],
+    [
+     21.097,
+     22.218,
+     "se gasta menos:"
+    ],
+    [
+     22.218,
+     22.859,
+     "así se busca"
+    ],
+    [
+     22.859,
+     24.194,
+     "*frenar los precios.*"
+    ],
+    [
+     24.594,
+     25.517,
+     "También puede mover"
+    ],
+    [
+     25.517,
+     26.392,
+     "el *valor del dólar*"
+    ],
+    [
+     26.392,
+     27.802,
+     "frente a otras monedas."
+    ],
+    [
+     28.302,
+     28.951,
+     "El dinero,"
+    ],
+    [
+     28.951,
+     30.155,
+     "explicado con datos."
+    ],
+    [
+     30.155,
+     30.665,
+     "Síguenos en"
+    ],
+    [
+     30.665,
+     31.499,
+     "*Cifra Clave.*"
+    ]
+   ]
+  }
+ }
+}
