@@ -1,0 +1,53 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿CUÁNTO?",
+ "voice": {"name": "M1", "speed": 1.1},
+ "scenes": [
+  {"type": "stat", "kicker": "¿SABÍAS QUE…?", "text": "8 MIN",
+   "lines": [
+    {"tts": "¿Sabías que la luz del Sol que te toca ahora salió de él hace más de ocho minutos?",
+     "caps": ["¿Sabías que la luz del Sol", "que te toca ahora", ["salió hace más de *8 minutos?*", "salió de él hace más de ocho minutos?"]],
+     "gap": 0.25}
+   ]},
+  {"type": "question", "question": "¿CUÁNTO TARDA\nLA LUZ DEL SOL\nEN LLEGAR?",
+   "lines": [
+    {"tts": "Entonces, ¿cuánto tarda la luz del Sol en llegar a la Tierra?",
+     "caps": ["Entonces, ¿cuánto tarda", "la luz del Sol", "en llegar a la *Tierra?*"],
+     "gap": 0.25}
+   ]},
+  {"type": "stat", "text": "8 MIN 20 S",
+   "lines": [
+    {"tts": "Unos ocho minutos y veinte segundos, en promedio.",
+     "caps": [["Unos *8 minutos y 20 segundos,*", "Unos ocho minutos y veinte segundos,"], "en promedio."],
+     "gap": 0.35}
+   ]},
+  {"type": "steps", "title": "LA CUENTA",
+   "lines": [
+    {"tts": "El Sol está a unos ciento cincuenta millones de kilómetros.",
+     "caps": ["El Sol está a unos", ["*150 millones* de kilómetros.", "ciento cincuenta millones de kilómetros."]],
+     "gap": 0.2},
+    {"tts": "La luz recorre casi trescientos mil kilómetros por segundo.",
+     "caps": ["La luz recorre casi", ["*300.000 km* por segundo.", "trescientos mil kilómetros por segundo."]],
+     "gap": 0.2},
+    {"tts": "Divides, y da unos quinientos segundos.",
+     "caps": ["Divides, y da unos", ["*500 segundos.*", "quinientos segundos."]],
+     "gap": 0.35}
+   ]},
+  {"type": "bars", "title": "LO QUE TARDA LA LUZ",
+   "lines": [
+    {"tts": "La luz que rebota en la Luna, en cambio, llega en poco más de un segundo.",
+     "caps": ["La luz que rebota en la *Luna,*", "en cambio, llega en", ["poco más de *1 segundo.*", "poco más de un segundo."]],
+     "gap": 0.4}
+   ]},
+  {"type": "outro", "brandLines": ["PREGUNTA", "CLAVE"], "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Cálculo propio con datos de NASA/JPL (unidad astronómica y velocidad de la luz) y la ficha lunar de NASA. Voz generada con IA.",
+   "lines": [
+    {"tts": "Una pregunta que todos nos hicimos alguna vez. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": ["Una pregunta que todos", "nos hicimos alguna vez.", "Lo que todos buscan,", "explicado simple.", "Síguenos en", "*Pregunta Clave.*"],
+     "gap": 0.3}
+   ]}
+ ],
+ "miniatura": {"etiqueta": "LA LUZ DEL SOL", "arriba": "LLEGA EN", "cifra": "8", "sufijo": "MIN",
+   "pregunta": "¿TAN LEJOS?", "dibujo": "reloj", "dibujo2": "planeta", "fondo": "violeta",
+   "titulo": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?"}
+}

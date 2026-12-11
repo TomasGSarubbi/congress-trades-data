@@ -195,5 +195,22 @@
    "https://home.nps.gov/yell/learn/kidsyouth/hydrothermal.htm",
    "https://www.britannica.com/science/geyser"
   ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "serie": "¿CUÁNTO?",
+  "tema": "luz-del-sol",
+  "pregunta": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+  "origen": "reserva (¿CUÁNTO?, viernes). RSS de tendencias bloqueado desde la sesión (403); las listas de Año en Búsquedas 2026 (MX, AR) y las notas de ES no tenían una pregunta apta (política, salud, famosos o fútbol)",
+  "titulo": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+  "cifra": "8",
+  "miniatura": "LLEGA EN · 8 MIN · ¿TAN LEJOS? · reloj + planeta · violeta",
+  "spec": "publicados/2026-12-11_luz-del-sol.json",
+  "fuentes": [
+   "https://ssd.jpl.nasa.gov/astro_par.html",
+   "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+   "https://phys.org/news/2013-04-sunlight-earth.pdf"
+  ]
  }
 ]
