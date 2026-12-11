@@ -1,0 +1,549 @@
+{
+ "titulo": "¿Cómo decir te quiero a tu pareja?",
+ "musica": "monkeys",
+ "tomas": [
+  {
+   "hasta": "c3",
+   "escenario": "living",
+   "titulo": "LA PREGUNTA",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_celular",
+       "neutro"
+      ],
+      [
+       "c2",
+       "sentado_celular",
+       "feliz"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     }
+    },
+    {
+     "quien": "sofi",
+     "x": 860,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "enamorado"
+      ],
+      [
+       "c1",
+       "pensar",
+       "duda"
+      ],
+      [
+       "c2+0.3",
+       "manos_cara",
+       "nervioso"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": 0.1,
+     "dur": 1.3,
+     "tam": 0.8
+    },
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c1+0.2",
+     "dur": 1.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c1+0.2",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c9",
+   "escenario": "cocina",
+   "titulo": "ESCRIBE Y BORRA",
+   "zoom": 1.3,
+   "foco": 640,
+   "sin": [
+    "reloj"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 560,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "esperanza"
+      ],
+      [
+       "c5",
+       "celular",
+       "nervioso"
+      ],
+      [
+       "c6",
+       "celular",
+       "duda"
+      ],
+      [
+       "c7",
+       "celular",
+       "aburrido"
+      ],
+      [
+       "c8",
+       "celular",
+       "culpable"
+      ],
+      [
+       "c8+0.9",
+       "manos_cara",
+       "culpable"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0,
+      "hasta": "c8+0.9"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "escribiendo",
+     "sobre": "sofi",
+     "t": "c4",
+     "dur": 0.8,
+     "dx": 90,
+     "tam": 1.3
+    },
+    {
+     "que": "escribiendo",
+     "sobre": "sofi",
+     "t": "c5+0.1",
+     "dur": 0.6,
+     "dx": 90,
+     "tam": 1.3
+    },
+    {
+     "que": "escribiendo",
+     "sobre": "sofi",
+     "t": "c6",
+     "dur": 0.6,
+     "dx": 90,
+     "tam": 1.3
+    },
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c6+0.9",
+     "dur": 1.0,
+     "dx": -70
+    },
+    {
+     "que": "mensaje_ok",
+     "sobre": "sofi",
+     "t": "c8",
+     "dur": 1.3,
+     "dx": 90,
+     "tam": 1.3
+    }
+   ],
+   "sonidos": [
+    [
+     "c4",
+     "pop"
+    ],
+    [
+     "c6",
+     "pop"
+    ],
+    [
+     "c8",
+     "swish"
+    ]
+   ]
+  },
+  {
+   "hasta": "c11",
+   "escenario": "living",
+   "titulo": "MIENTRAS TANTO",
+   "zoom": 1.25,
+   "foco": 800,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_der",
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sentado_celular",
+       "neutro"
+      ],
+      [
+       "c9+0.5",
+       "sentado_celular",
+       "sorpresa"
+      ],
+      [
+       "c10",
+       "sentado_celular",
+       "nervioso"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "mensaje_ok",
+     "sobre": "nico",
+     "t": 0.1,
+     "dur": 1.4,
+     "dx": -60,
+     "tam": 1.3
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c9+0.5",
+     "dur": 0.9,
+     "dx": 60
+    },
+    {
+     "que": "gota",
+     "sobre": "nico",
+     "t": "c10",
+     "dur": 1.2,
+     "dx": 70
+    }
+   ],
+   "sonidos": [
+    [
+     "c9+0.1",
+     "bing"
+    ],
+    [
+     "c9+0.5",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c15",
+   "escenario": "living",
+   "titulo": "EN PERSONA",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "planta",
+    "sillon"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 440,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "nervioso"
+      ],
+      [
+       "c13",
+       "parado",
+       "duda"
+      ],
+      [
+       "c14+0.3",
+       "parado",
+       "sorpresa"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 780,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "esperanza"
+      ],
+      [
+       "c12+0.6",
+       "manos_cintura",
+       "orgullo"
+      ],
+      [
+       "c13",
+       "parado",
+       "nervioso"
+      ],
+      [
+       "c14",
+       "ofrecer",
+       "culpable"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       930
+      ],
+      [
+       1.0,
+       780
+      ]
+     ],
+     "mano": {
+      "objeto": "taza",
+      "desde": "c14"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c13",
+     "dur": 1.0,
+     "dx": -60
+    },
+    {
+     "que": "pregunta",
+     "sobre": "nico",
+     "t": "c14+0.3",
+     "dur": 1.2
+    }
+   ],
+   "sonidos": [
+    [
+     "c14",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c18",
+   "escenario": "living",
+   "titulo": "YO TAMBIÉN",
+   "zoom": 1.25,
+   "foco": 620,
+   "sin": [
+    "planta",
+    "sillon"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 500,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "feliz"
+      ],
+      [
+       "c15+0.6",
+       "sostener",
+       "feliz"
+      ],
+      [
+       "c17",
+       "sostener",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "taza",
+      "desde": "c15+0.6"
+     }
+    },
+    {
+     "quien": "sofi",
+     "x": 740,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "ofrecer",
+       "culpable"
+      ],
+      [
+       "c15+0.6",
+       "parado",
+       "nervioso"
+      ],
+      [
+       "c17",
+       "manos_cara",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "taza",
+      "desde": 0,
+      "hasta": "c15+0.6"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 620,
+     "y": 900,
+     "t": "c17",
+     "dur": 1.1
+    },
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c17+0.4",
+     "dur": 0.7,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c15+0.6",
+     "pop"
+    ],
+    [
+     "c17",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "escenario": "living",
+   "noche": false,
+   "titulo": "¿Y TÚ CÓMO LO DICES?",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "planta",
+    "sillon"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 480,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c19+0.3",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c21",
+       "saludar_frente",
+       "feliz"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 820,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c19",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c21+0.4",
+       "saludar_frente",
+       "feliz"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 650,
+     "y": 880,
+     "t": "c19",
+     "dur": 1.4,
+     "tam": 0.8
+    },
+    {
+     "que": "brillo",
+     "x": 650,
+     "y": 820,
+     "t": "c21",
+     "dur": 1.6,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c21",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "¿CÓMO DECIR",
+  "grande": "TE QUIERO?",
+  "pregunta": "¿CÓMO LO DICES?",
+  "fondo": "celeste",
+  "nico": [
+   "parado",
+   "sorpresa"
+  ],
+  "sofi": [
+   "ofrecer",
+   "culpable",
+   "taza"
+  ],
+  "efecto": "corazon"
+ }
+}

@@ -456,6 +456,21 @@ def ef_brillo(seed=309):
     return '<path d="M50,0 L60,40 L100,50 L60,60 L50,100 L40,60 L0,50 L40,40 Z" fill="#f3d27a" stroke="#2b2a28" stroke-width="3.5"/>', 100, 100
 
 
+def _globo_chat(seed, fill=COL["crema"]):
+    """Globo de chat (mensaje de celular) de 170×120, con la colita abajo a la izquierda."""
+    return forma([(10, 6), (160, 6), (166, 14), (166, 82), (158, 90), (54, 90), (22, 116), (30, 90), (12, 90), (4, 82), (4, 14)], seed, fill, 4.5)
+
+
+def ef_escribiendo(seed=310):
+    """Globo de chat con los tres puntitos de «escribiendo…»."""
+    return _globo_chat(seed, "#ffffff") + "".join(f'<circle cx="{x}" cy="48" r="11" fill="{COL["azul"]}"/>' for x in (52, 85, 118)), 170, 120
+
+
+def ef_mensaje_ok(seed=311):
+    """Globo de chat con el mensaje seco «ok.»."""
+    return _globo_chat(seed, "#ffffff") + texto(85, 72, "ok.", 78, INK, font="Caveat", weight=700), 170, 120
+
+
 EFECTOS = {k[3:]: v for k, v in globals().items() if k.startswith("ef_")}
 
 
