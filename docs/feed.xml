@@ -6,7 +6,14 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>5 congressional trades disclosed on 10 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>5 trades disclosed by 2 members (2 buys, 3 sells). Largest: Jake Auchincloss — State Street Corporation Common Stock (STT), SELL · partial, $50,001 – $100,000.</description>
+    </item>
     <item>
       <title>7 congressional trades disclosed on 9 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-01</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
       <description>5 trades disclosed by 2 members (4 buys, 1 sells). Largest: Donald Sternoff Beyer — California CMNTY VAR 11/01/54, BUY, $15,001 – $50,000.</description>
-    </item>
-    <item>
-      <title>6 congressional trades disclosed on 30 Oct 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>6 trades disclosed by 1 member (2 buys, 4 sells). Largest: Thomas H. Kean — Abbott Laboratories Common Stock (ABT), SELL · partial, $1,001 – $15,000.</description>
     </item>
   </channel>
 </rss>
