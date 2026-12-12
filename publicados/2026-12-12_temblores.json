@@ -1,0 +1,153 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿MITO O VERDAD?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "¿SABÍAS QUE…?",
+   "text": "55 POR DÍA",
+   "lines": [
+    {
+     "tts": "¿Sabías que se ubican unos cincuenta y cinco sismos por día en el planeta?",
+     "caps": [
+      "¿Sabías que se ubican unos",
+      [
+       "*55 sismos por día*",
+       "cincuenta y cinco sismos por día"
+      ],
+      "en el planeta?"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR QUÉ ESTÁ\nTEMBLANDO TANTO\nEN EL MUNDO?",
+   "lines": [
+    {
+     "tts": "Por eso es una de las preguntas más buscadas en Google: ¿por qué está temblando tanto en el mundo?",
+     "caps": [
+      "Por eso es una de las",
+      "preguntas más buscadas en Google:",
+      "¿por qué está temblando",
+      "tanto en el *mundo?*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "¿MITO O VERDAD?",
+   "lines": [
+    {
+     "tts": "Es un mito: no tiembla más que antes. Los grandes terremotos se mantienen bastante estables.",
+     "caps": [
+      "Es un *mito:*",
+      "no tiembla más que antes.",
+      "Los grandes terremotos",
+      "se mantienen bastante *estables.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "GRANDES POR AÑO",
+   "lines": [
+    {
+     "tts": "Cada año hay unos dieciséis: quince de magnitud siete y uno de ocho o más.",
+     "caps": [
+      [
+       "Cada año hay unos *16:*",
+       "Cada año hay unos dieciséis:"
+      ],
+      [
+       "15 de magnitud 7",
+       "quince de magnitud siete"
+      ],
+      [
+       "y uno de *8 o más.*",
+       "y uno de ocho o más."
+      ]
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "ESTACIONES SÍSMICAS",
+   "lines": [
+    {
+     "tts": "Lo que cambió es cuántos detectamos: las estaciones sísmicas pasaron de trescientas cincuenta a más de cuatro mil.",
+     "caps": [
+      "Lo que cambió es",
+      "cuántos *detectamos:*",
+      "las estaciones sísmicas pasaron",
+      [
+       "de *350* a más de *4.000.*",
+       "de trescientas cincuenta a más de cuatro mil."
+      ]
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "POR QUÉ PARECEN MÁS",
+   "lines": [
+    {
+     "tts": "Además, las noticias llegan al instante, y un sismo en una ciudad se nota mucho más que uno en el medio del océano.",
+     "caps": [
+      "Además, las noticias",
+      "llegan al *instante,*",
+      "y un sismo en una ciudad",
+      "se nota mucho más",
+      "que uno en el medio",
+      "del *océano.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: USGS, IRIS y BGS. Pregunta: Año en Búsquedas 2026 (Colombia), Google. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "TIEMBLA MÁS:",
+  "cifra": "MITO",
+  "pregunta": "¿QUÉ CAMBIÓ?",
+  "dibujo": "grafico",
+  "dibujo2": "lupa",
+  "fondo": "rojo",
+  "titulo": "¿Por qué está temblando tanto en el mundo?"
+ }
+}

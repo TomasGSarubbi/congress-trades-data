@@ -212,5 +212,23 @@
    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
    "https://phys.org/news/2013-04-sunlight-earth.pdf"
   ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "serie": "¿MITO O VERDAD?",
+  "tema": "temblores",
+  "pregunta": "¿Por qué está temblando tanto en el mundo?",
+  "origen": "Año en Búsquedas 2026 (Colombia), lista «¿Por qué?» (puesto 1), según Enter.co (la página oficial de Google y el RSS de tendencias no se pudieron abrir en la sesión)",
+  "titulo": "¿Por qué está temblando tanto en el mundo?",
+  "cifra": "MITO",
+  "miniatura": "TIEMBLA MÁS: · MITO · ¿QUÉ CAMBIÓ? · gráfico + lupa · rojo",
+  "spec": "publicados/2026-12-12_temblores.json",
+  "fuentes": [
+   "https://www.usgs.gov/faqs/why-are-we-having-so-many-earthquakes-has-naturally-occurring-earthquake-activity-been",
+   "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise",
+   "https://ds.iris.edu/ds/support/faq/7/is-the-number-of-earthquakes-increasing/",
+   "https://earthquakes.bgs.ac.uk/news/EQ_increase.html",
+   "https://www.enter.co/colombia/google-revela-que-buscaron-los-colombianos-en-2026-estas-fueron-las-tendencias-del-ano/"
+  ]
  }
 ]
