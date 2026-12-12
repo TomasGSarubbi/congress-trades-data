@@ -145,9 +145,9 @@ en todo el video); `"c4+0.3"`, `"c4-0.2"`; `"c4e"` = cuando termina. `hasta` cor
 `manos_cara`, `saludar_frente`. **Caras**: `neutro`, `feliz`, `risa`, `enojado`, `triste`, `sorpresa`, `enamorado`,
 `culpable`, `duda`, `aburrido`, `dormido`, `esperanza`, `orgullo`, `llorar`, `nervioso`.
 **Objetos**: `ventana`, `puerta`, `sillon`, `cama`, `mesa`, `silla`, `heladera`, `mesada`, `lampara`, `planta`, `tv`,
-`cuadro`, `reloj`, `celular`, `taza`, `plato` (`comida`: `panqueque`, `pizza`), `control`, `flores`, `regalo`, `anillo`,
+`cuadro`, `reloj`, `celular`, `taza`, `plato` (`comida`: `panqueque`, `quemado`, `pizza`), `control`, `flores`, `regalo`, `anillo`,
 `valija`, `bolsa`, `arbol`, `mesita`. **Efectos**: `corazon`, `corazon_roto`, `gota`, `exclamacion`, `pregunta`, `zzz`,
-`enojo`, `idea`, `nota`, `brillo`, `escribiendo` (globo de chat con «…»), `mensaje_ok` (globo de chat con «ok.»).
+`enojo`, `idea`, `nota`, `brillo`, `escribiendo` (globo de chat con «…»), `mensaje_ok` (globo de chat con «ok.»), `humo` (tres volutas grises: algo se quemó).
 
 **Si falta algo** (un perro, una bici), se dibuja **una vez** en `biblioteca/dibujo.py` con las mismas funciones
 (`linea`, `forma`, `circulo`, paleta `COL`) y queda para siempre: se agrega como `obj_<nombre>` (devuelve svg, ancho,

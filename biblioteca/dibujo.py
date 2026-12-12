@@ -367,6 +367,7 @@ def obj_taza(seed=180):
 def obj_plato(comida=None, seed=190):
     s = f'<ellipse cx="110" cy="40" rx="104" ry="26" fill="{COL["crema"]}" stroke="{INK}" stroke-width="4.5"/>'
     if comida == "panqueque": s += forma([(40, 32), (80, 16), (140, 16), (180, 32), (140, 48), (70, 48)], seed, "#d99a3f")
+    if comida == "quemado": s += forma([(40, 32), (80, 16), (140, 16), (180, 32), (140, 48), (70, 48)], seed, "#4a3226") + linea([(80, 30), (120, 26)], seed + 1, 3, "#2b2a28") + linea([(100, 38), (150, 34)], seed + 2, 3, "#2b2a28")
     if comida == "pizza": s += forma([(50, 40), (110, 10), (170, 40)], seed, COL["mostaza"]) + "".join(f'<circle cx="{x}" cy="{y}" r="7" fill="{COL["coral"]}"/>' for x, y in ((100, 26), (125, 34), (140, 30)))
     return s, 220, 70
 
@@ -454,6 +455,14 @@ def ef_nota(seed=308):
 
 def ef_brillo(seed=309):
     return '<path d="M50,0 L60,40 L100,50 L60,60 L50,100 L40,60 L0,50 L40,40 Z" fill="#f3d27a" stroke="#2b2a28" stroke-width="3.5"/>', 100, 100
+
+
+def ef_humo(seed=312):
+    """Tres volutas de humo gris (algo se quemó)."""
+    s = ""
+    for i, (x, c) in enumerate(((22, "#a9a49b"), (58, "#8f8a82"), (94, "#a9a49b"))):
+        s += f'<path d="M{x},120 C{x-18},100 {x+18},84 {x},64 C{x-18},44 {x+18},28 {x},8" fill="none" stroke="{c}" stroke-width="11" stroke-linecap="round"/>'
+    return s, 116, 128
 
 
 def _globo_chat(seed, fill=COL["crema"]):

@@ -1,0 +1,591 @@
+{
+ "titulo": "¿Cuánto tiempo toma enamorarse?",
+ "musica": "scheming",
+ "tomas": [
+  {
+   "hasta": "c3",
+   "escenario": "living",
+   "titulo": "LA PREGUNTA",
+   "zoom": 1.1,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 760,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "duda"
+      ],
+      [
+       "c1+0.4",
+       "pensar",
+       "duda"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0,
+      "hasta": "c1+0.4"
+     }
+    },
+    {
+     "quien": "sofi",
+     "x": 420,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c2",
+       "encoger",
+       "duda"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "nico",
+     "t": "c1+0.5",
+     "dur": 1.6
+    },
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c2+0.3",
+     "dur": 1.2
+    }
+   ],
+   "sonidos": [
+    [
+     "c1+0.5",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c5",
+   "escenario": "calle",
+   "titulo": "PRIMERA CITA",
+   "zoom": 1.1,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 460,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "ofrecer",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       360
+      ],
+      [
+       0.8,
+       460
+      ]
+     ],
+     "mano": {
+      "objeto": "taza",
+      "desde": 0
+     }
+    },
+    {
+     "quien": "nico",
+     "x": 800,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c3+0.9",
+       "parado",
+       "sorpresa"
+      ],
+      [
+       "c4+0.2",
+       "manos_cara",
+       "enamorado"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c3+0.9",
+     "dur": 0.8
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c4+0.3",
+     "dur": 1.4
+    },
+    {
+     "que": "brillo",
+     "x": 640,
+     "y": 900,
+     "t": "c4+0.6",
+     "dur": 1.0,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c3+0.9",
+     "bing"
+    ],
+    [
+     "c4+0.3",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c7",
+   "escenario": "calle",
+   "titulo": "¿Y SOFI?",
+   "zoom": 1.3,
+   "foco": 560,
+   "sin": [
+    "arbol"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 440,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "neutro"
+      ],
+      [
+       "c5+0.6",
+       "pensar",
+       "duda"
+      ],
+      [
+       "c6+0.4",
+       "pensar",
+       "neutro"
+      ]
+     ],
+     "mano": {
+      "objeto": "taza",
+      "desde": 0,
+      "hasta": "c5+0.6"
+     }
+    },
+    {
+     "quien": "nico",
+     "x": 720,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "enamorado"
+      ],
+      [
+       "c6+0.5",
+       "parado",
+       "esperanza"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c5+0.7",
+     "dur": 1.4
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c6+0.6",
+     "dur": 1.0,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c5+0.7",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c10",
+   "escenario": "comedor",
+   "titulo": "6 MESES DESPUÉS",
+   "zoom": 1.0,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "silla_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_mesa",
+       "neutro"
+      ],
+      [
+       "c8",
+       "sentado_mesa",
+       "feliz"
+      ],
+      [
+       "c9+0.3",
+       "sentado_mesa",
+       "duda"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "en": "silla_der",
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sentado_mesa",
+       "esperanza"
+      ],
+      [
+       "c8+0.4",
+       "sentado_mesa",
+       "enamorado"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "nota",
+     "sobre": "sofi",
+     "t": 0.3,
+     "dur": 1.2,
+     "tam": 0.7
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c8+0.5",
+     "dur": 1.3
+    },
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c9+0.4",
+     "dur": 1.0,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c8+0.5",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c13",
+   "escenario": "cocina",
+   "titulo": "UN DÍA",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "reloj",
+    "heladera"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 400,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c11",
+       "parado",
+       "sorpresa"
+      ],
+      [
+       "c12+0.4",
+       "manos_cara",
+       "sorpresa"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 760,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "orgullo"
+      ],
+      [
+       "c11+0.5",
+       "ofrecer",
+       "orgullo"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       880
+      ],
+      [
+       1.0,
+       760
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "quemado"
+      },
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "humo",
+     "x": 560,
+     "y": 1100,
+     "t": "c10+0.8",
+     "dur": 2.6,
+     "tam": 0.9
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "sofi",
+     "t": "c11+0.1",
+     "dur": 0.9
+    },
+    {
+     "que": "brillo",
+     "sobre": "nico",
+     "t": "c12",
+     "dur": 1.0,
+     "tam": 0.6,
+     "dx": 60
+    }
+   ],
+   "sonidos": [
+    [
+     "c10+0.8",
+     "swish"
+    ],
+    [
+     "c11+0.1",
+     "boing"
+    ],
+    [
+     "c12",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "escenario": "cocina",
+   "titulo": "LA VERDAD",
+   "zoom": 1.25,
+   "foco": 600,
+   "sin": [
+    "reloj",
+    "heladera"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 460,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "manos_cara",
+       "risa"
+      ],
+      [
+       "c14+0.2",
+       "parado",
+       "culpable"
+      ],
+      [
+       "c15",
+       "manos_cara",
+       "enamorado"
+      ],
+      [
+       "c16+0.3",
+       "saludar_frente",
+       "risa"
+      ],
+      [
+       "c18+0.6",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c18+2.3",
+       "saludar_frente",
+       "feliz"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 740,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "duda"
+      ],
+      [
+       "c14+0.6",
+       "sostener",
+       "sorpresa"
+      ],
+      [
+       "c15+0.6",
+       "parado",
+       "enamorado"
+      ],
+      [
+       "c16",
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c18+1.3",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c18+2.8",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mano": {
+      "objeto": "plato",
+      "args": {
+       "comida": "quemado"
+      },
+      "desde": 0,
+      "hasta": "c15+0.6"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "nota",
+     "sobre": "sofi",
+     "t": 0.2,
+     "dur": 1.2,
+     "tam": 0.6
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c14+0.6",
+     "dur": 0.9
+    },
+    {
+     "que": "corazon",
+     "x": 600,
+     "y": 880,
+     "t": "c15+0.2",
+     "dur": 1.5
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c15+0.7",
+     "dur": 1.0,
+     "tam": 0.6
+    },
+    {
+     "que": "brillo",
+     "x": 600,
+     "y": 820,
+     "t": "c17+0.2",
+     "dur": 1.6,
+     "tam": 0.8
+    },
+    {
+     "que": "corazon",
+     "x": 600,
+     "y": 880,
+     "t": "c18+1.8",
+     "dur": 1.4,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c14+0.6",
+     "pop"
+    ],
+    [
+     "c15+0.2",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "¿CUÁNTO TARDA",
+  "grande": "EL AMOR?",
+  "pregunta": "¿Y TÚ?",
+  "fondo": "rosa",
+  "nico": [
+   "ofrecer",
+   "orgullo",
+   "plato",
+   {
+    "comida": "quemado"
+   }
+  ],
+  "sofi": [
+   "manos_cara",
+   "enamorado"
+  ],
+  "efecto": "corazon"
+ }
+}
