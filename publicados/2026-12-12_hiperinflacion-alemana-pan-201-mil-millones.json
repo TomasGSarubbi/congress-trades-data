@@ -1,0 +1,613 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "HISTORIA",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "ALEMANIA · 1923",
+  "arriba": "UN PAN:",
+  "cifra": "201.000",
+  "abajo": "MILLONES",
+  "pregunta": "¿Y LOS SUELDOS?",
+  "dibujo": {
+   "svg": "<ellipse cx=\"102\" cy=\"180\" rx=\"86\" ry=\"7\" fill=\"rgba(8,10,32,.35)\"/><path d=\"M8 122 C8 74 46 50 100 50 C154 50 192 74 192 122 C192 144 178 158 158 158 H42 C22 158 8 144 8 122 Z\" fill=\"#C4701F\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M15 128 C40 142 160 142 185 128 C183 144 172 152 158 152 H42 C28 152 17 144 15 128 Z\" fill=\"#8F4A12\"/><path d=\"M32 100 C44 78 66 67 90 64\" fill=\"none\" stroke=\"#E39440\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M62 80 L80 116 M100 72 L118 110 M138 78 L154 112\" stroke=\"#FFE2A6\" stroke-width=\"14\" stroke-linecap=\"round\"/>"
+  },
+  "fondo": "violeta",
+  "titulo": "Hiperinflación alemana: un pan a 201.000 millones de marcos"
+ },
+ "datos": {
+  "nota": "Alemania, 1923. «Billón» en español = un millón de millones (10^12), igual que «Billion» en alemán. «Milliarde» = mil millones.",
+  "pan_marcos": {
+   "1919-12": 0.8,
+   "1923-01": 250,
+   "1923-08": 69000,
+   "1923-09": 1500000,
+   "1923-11": 201000000000
+  },
+  "pan_fuente": "Bundestag alemán, Servicio Científico (WD 1, 12/10/2023): «der nominelle Brotpreis». En pantalla se usan enero, septiembre y noviembre de 1923. Octubre no se usa ni se anota: el Bundestag dice 174 millones y la estadística original de 1925 (Statistisches Reichsamt) parece decir 1.743 millones.",
+  "pan_otras_fuentes": {
+   "Bundesbank (Geld und Geldpolitik, cap. 5)": "mediados de noviembre de 1923: un pan, más de 230.000 millones de marcos",
+   "Historisches Lexikon Bayerns": "1 kg de pan de centeno en Berlín: 163 marcos el 3/1/1923 y 233.000 millones el 19/11/1923",
+   "LeMO Chronik 1923": "Berlín, 26/9/1923: una hogaza, 10,37 millones de marcos",
+   "lectura": "Los precios cambiaban a diario: las fuentes dan valores distintos según el día. Todas confirman «más de 200.000 millones» en noviembre, que es lo que dice la voz."
+  },
+  "pan_multiplicadores": {
+   "ene_sep": 6000.0,
+   "sep_nov": 134000.0,
+   "ene_nov": 804000000.0,
+   "cuenta": "1.500.000 / 250 = 6.000 (8 meses); 201.000.000.000 / 1.500.000 = 134.000 (2 meses); 201.000.000.000 / 250 = 804.000.000. Cálculo propio con las cifras del Bundestag."
+  },
+  "dolar_marcos": [
+   [
+    "1923-01-03",
+    7525,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-01-18",
+    23000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-05-11",
+    40500,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-06-13",
+    100000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-07-30",
+    1000000,
+    "LeMO Chronik 1923 (supera el millón); Bundestag: julio, 1 millón"
+   ],
+   [
+    "1923-09-17",
+    200000000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-10-02",
+    242000000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-10-10",
+    2900000000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-10-19",
+    12000000000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-11-11",
+    631000000000,
+    "LeMO Chronik 1923"
+   ],
+   [
+    "1923-11-20",
+    4200000000000,
+    "Historisches Lexikon Bayerns (20/11); Bundestag (noviembre); LeMO"
+   ]
+  ],
+  "dolar_pico": {
+   "valor": 4200000000000,
+   "texto": "4,2 billones de marcos por dólar (noviembre de 1923; 20/11 según el Historisches Lexikon Bayerns)"
+  },
+  "moneda_nueva": {
+   "nombre": "Rentenmark",
+   "desde": "15 a 16 de noviembre de 1923 (según la fuente)",
+   "cambio": "1 Rentenmark = 1 billón (1.000.000.000.000) de marcos de papel",
+   "ceros": 12,
+   "dolar": "1 dólar = 4,20 Rentenmark"
+  },
+  "imprentas": {
+   "empresas": 133,
+   "maquinas": 1783,
+   "papeleras": 30,
+   "cuando": "otoño boreal de 1923 (septiembre a noviembre); en pantalla, «a fines de 1923»",
+   "fuente": "LeMO (Deutsches Historisches Museum), «Die Inflation»"
+  },
+  "sueldos": "Bundestag: las empresas pasaron del pago semanal al diario y después al pago en la pausa del mediodía; LeMO: «a menudo los sueldos se pagaban a diario».",
+  "causa": "Bundestag y Bundesbank: la guerra se financió con deuda y no con impuestos; después, el Estado cubrió reparaciones y la resistencia pasiva del Ruhr (desde enero de 1923) con la emisión de billetes."
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "ALEMANIA · NOV. 1923",
+   "text": "201.000",
+   "color": "amber",
+   "label": "MILLONES DE MARCOS POR UN PAN",
+   "pantalla": {
+    "rotulo": "ALEMANIA · NOVIEMBRE DE 1923",
+    "etiqueta": "UN PAN",
+    "cifra": "201.000",
+    "unidad": "MILLONES DE MARCOS",
+    "despues": [
+     "201.000.000.000",
+     "MARCOS POR UN PAN"
+    ],
+    "pie": "Precio de noviembre de 1923. Fuente: Bundestag alemán."
+   },
+   "lines": [
+    {
+     "tts": "Más de doscientos mil millones de marcos por un pan: Alemania, noviembre de mil novecientos veintitrés.",
+     "caps": [
+      [
+       "Más de *200.000 millones*",
+       "Más de doscientos mil millones"
+      ],
+      "de marcos *por un pan:*",
+      "Alemania,",
+      [
+       "noviembre de *1923.*",
+       "noviembre de mil novecientos veintitrés."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "EL PRECIO DE UN PAN",
+   "nodes": [
+    {
+     "chip": "ENE",
+     "text": "250 marcos",
+     "color": "soft"
+    },
+    {
+     "chip": "SEP",
+     "text": "1.500.000",
+     "color": "amber"
+    },
+    {
+     "chip": "NOV",
+     "text": "201.000.000.000",
+     "color": "coral"
+    }
+   ],
+   "cues": [
+    1,
+    3,
+    5
+   ],
+   "pantalla": {
+    "titulo": "EL PRECIO DE UN PAN · 1923",
+    "filas": [
+     "ENE · 250",
+     "SEP · 1.500.000",
+     "NOV · 201.000.000.000"
+    ],
+    "entre_filas": [
+     "8 MESES · ×6.000",
+     "2 MESES · ×134.000"
+    ],
+    "pie": "Precio de cada mes, en marcos. Fuente: Bundestag alemán."
+   },
+   "lines": [
+    {
+     "tts": "En enero costaba doscientos cincuenta; en septiembre, un millón y medio; dos meses después, doscientos un mil millones.",
+     "caps": [
+      "En enero",
+      [
+       "costaba *250;*",
+       "costaba doscientos cincuenta;"
+      ],
+      "en septiembre,",
+      [
+       "*1,5 millones;*",
+       "un millón y medio;"
+      ],
+      "dos meses después,",
+      [
+       "*201.000 millones.*",
+       "doscientos un mil millones."
+      ]
+     ],
+     "gap": 0.55
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "¿POR QUÉ?",
+   "left": "ESTADO",
+   "op": "→",
+   "right": "BILLETES",
+   "leftIcon": "doc",
+   "rightIcon": "bill",
+   "pantalla": {
+    "pregunta": "¿POR QUÉ?",
+    "esquema": [
+     "EL ESTADO",
+     "DEUDAS DE GUERRA",
+     "→",
+     "máquina que imprime billetes"
+    ],
+    "cifras": [
+     "HASTA 133 IMPRENTAS",
+     "1.783 MÁQUINAS"
+    ],
+    "pie": "Día y noche, a fines de 1923. Fuente: LeMO (DHM)."
+   },
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "¿Por qué? El Estado, endeudado por la guerra, cubría sus gastos imprimiendo billetes.",
+     "caps": [
+      "¿Por qué?",
+      "El Estado, endeudado",
+      "por la guerra,",
+      "cubría sus gastos",
+      "*imprimiendo billetes.*"
+     ],
+     "gap": 0.6
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "EL SUELDO EN 1923",
+   "text": "CADA DÍA",
+   "color": "amber",
+   "label": "ANTES: PAGO SEMANAL",
+   "pantalla": {
+    "titulo": "EL SUELDO EN 1923",
+    "dias": [
+     "LUN",
+     "MAR",
+     "MIÉ",
+     "JUE",
+     "VIE",
+     "SÁB"
+    ],
+    "antes": "ANTES: PAGO SEMANAL",
+    "despues": "1923: PAGO CADA DÍA",
+    "reloj": [
+     "MAÑANA",
+     "TARDE"
+    ],
+    "texto": "PERDÍA VALOR EN HORAS",
+    "pie": "Fuentes: Bundestag alemán y LeMO (DHM)."
+   },
+   "lines": [
+    {
+     "tts": "Muchos sueldos se pagaban cada día, porque en horas perdían valor.",
+     "caps": [
+      "Muchos sueldos",
+      "se pagaban *cada día,*",
+      "porque en horas",
+      "*perdían valor.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "title": "MARCOS POR 1 DÓLAR",
+   "hero": {
+    "text": "4,2 BILLONES",
+    "sub": "20 NOV 1923",
+    "color": "amber"
+   },
+   "series": [
+    {
+     "name": "ESCALA LOGARÍTMICA (EXPONENTE)",
+     "color": "amber",
+     "values": [
+      3.88,
+      4.36,
+      4.61,
+      5.0,
+      6.0,
+      8.3,
+      8.38,
+      9.46,
+      10.08,
+      11.8,
+      12.62
+     ],
+     "end": "4,2 BILLONES"
+    }
+   ],
+   "yMin": 3,
+   "yMax": 13,
+   "pantalla": {
+    "titulo": "MARCOS POR 1 DÓLAR · 1923",
+    "ejes": [
+     "1 BILLÓN",
+     "1.000 MILLONES",
+     "1 MILLÓN",
+     "ENE",
+     "ABR",
+     "JUL",
+     "OCT"
+    ],
+    "marcas": [
+     "7.525",
+     "4.200.000.000.000",
+     "20 NOV"
+    ],
+    "pie": "Escala logarítmica: cada línea es ×1.000. Fuentes: LeMO (DHM) y Bundestag."
+   },
+   "lines": [
+    {
+     "tts": "Y un dólar valía cuatro coma dos billones de marcos.",
+     "caps": [
+      "Y un dólar valía",
+      [
+       "*4,2 billones*",
+       "cuatro coma dos billones"
+      ],
+      "de marcos."
+     ],
+     "gap": 0.7
+    }
+   ]
+  },
+  {
+   "type": "merge",
+   "chip": "NOV. 1923",
+   "kicker": "MONEDA NUEVA",
+   "a": "1 BILLÓN DE MARCOS",
+   "verb": "=",
+   "b": "1 RENTENMARK",
+   "result": "12 CEROS MENOS",
+   "pantalla": {
+    "fecha": "NOVIEMBRE DE 1923",
+    "numero": "1.000.000.000.000",
+    "viejo": "MARCOS VIEJOS",
+    "igual": "=",
+    "nuevo": "1 RENTENMARK",
+    "chip": "−12 CEROS",
+    "pie": "1 Rentenmark = 1 billón de marcos de papel. Fuentes: Bundestag alemán y Bundesbank."
+   },
+   "cta": "seguir",
+   "ctaCue": 3,
+   "lines": [
+    {
+     "tts": "Ese noviembre llegó una moneda nueva: un billón de marcos viejos por cada uno nuevo, doce ceros menos.",
+     "caps": [
+      "Ese noviembre llegó",
+      "una *moneda nueva:*",
+      [
+       "*1 billón* de marcos viejos",
+       "un billón de marcos viejos"
+      ],
+      "por cada uno nuevo,",
+      [
+       "*12 ceros* menos.",
+       "doce ceros menos."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: Bundestag alemán, Bundesbank y Museo Histórico Alemán. Datos de 1923. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "hyperframes": {
+  "escenas": "publicados/2026-12-12_hiperinflacion-alemana-pan-201-mil-millones/",
+  "nota": "Gráficos hechos con HyperFrames: escenas.html y escenas.js de esa carpeta, armados con hf/armar.py. Los tiempos de escenas.js son los de la toma de voz de este video; si se vuelve a generar la voz (cada toma dura distinto) hay que reajustarlos a los nuevos tiempos.txt. Todas las cifras de pantalla salen del bloque «datos». Los campos de cada escena fuera de «pantalla» y «lines» (type, kicker, nodes, series…) describen la misma escena para el motor anterior, por si hiciera falta rehacerlo con él.",
+  "toma": {
+   "total": 37.433,
+   "escenas": [
+    [
+     0.0,
+     6.766666666666667
+    ],
+    [
+     6.766666666666667,
+     14.166666666666666
+    ],
+    [
+     14.166666666666666,
+     19.5
+    ],
+    [
+     19.5,
+     23.5
+    ],
+    [
+     23.5,
+     26.933333333333334
+    ],
+    [
+     26.933333333333334,
+     33.266666666666666
+    ],
+    [
+     33.266666666666666,
+     37.43333333333333
+    ]
+   ],
+   "subtitulos": [
+    [
+     0.2,
+     1.82,
+     "Más de *200.000 millones*"
+    ],
+    [
+     1.82,
+     3.279,
+     "de marcos *por un pan:*"
+    ],
+    [
+     3.279,
+     3.981,
+     "Alemania,"
+    ],
+    [
+     3.981,
+     6.465,
+     "noviembre de *1923.*"
+    ],
+    [
+     6.865,
+     7.294,
+     "En enero"
+    ],
+    [
+     7.294,
+     8.846,
+     "costaba *250;*"
+    ],
+    [
+     8.846,
+     9.81,
+     "en septiembre,"
+    ],
+    [
+     9.81,
+     10.774,
+     "*1,5 millones;*"
+    ],
+    [
+     10.774,
+     11.952,
+     "dos meses después,"
+    ],
+    [
+     11.952,
+     13.718,
+     "*201.000 millones.*"
+    ],
+    [
+     14.268,
+     14.959,
+     "¿Por qué?"
+    ],
+    [
+     14.959,
+     15.945,
+     "El Estado, endeudado"
+    ],
+    [
+     15.945,
+     16.833,
+     "por la guerra,"
+    ],
+    [
+     16.833,
+     17.672,
+     "cubría sus gastos"
+    ],
+    [
+     17.672,
+     19.004,
+     "*imprimiendo billetes.*"
+    ],
+    [
+     19.604,
+     20.291,
+     "Muchos sueldos"
+    ],
+    [
+     20.291,
+     21.469,
+     "se pagaban *cada día,*"
+    ],
+    [
+     21.469,
+     22.205,
+     "porque en horas"
+    ],
+    [
+     22.205,
+     23.187,
+     "*perdían valor.*"
+    ],
+    [
+     23.587,
+     24.375,
+     "Y un dólar valía"
+    ],
+    [
+     24.375,
+     25.556,
+     "*4,2 billones*"
+    ],
+    [
+     25.556,
+     26.344,
+     "de marcos."
+    ],
+    [
+     27.044,
+     28.013,
+     "Ese noviembre llegó"
+    ],
+    [
+     28.013,
+     29.185,
+     "una *moneda nueva:*"
+    ],
+    [
+     29.185,
+     30.511,
+     "*1 billón* de marcos viejos"
+    ],
+    [
+     30.511,
+     31.684,
+     "por cada uno nuevo,"
+    ],
+    [
+     31.684,
+     32.856,
+     "*12 ceros* menos."
+    ],
+    [
+     33.356,
+     34.001,
+     "El dinero,"
+    ],
+    [
+     34.001,
+     35.198,
+     "explicado con datos."
+    ],
+    [
+     35.198,
+     35.704,
+     "Síguenos en"
+    ],
+    [
+     35.704,
+     36.533,
+     "*Cifra Clave.*"
+    ]
+   ]
+  }
+ }
+}
