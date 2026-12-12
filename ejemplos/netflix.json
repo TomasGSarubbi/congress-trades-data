@@ -1,0 +1,1712 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "HISTORIAS DE EMPRESAS",
+ "title": "NETFLIX · LA OFERTA DE 50 MILLONES",
+ "fps": 30,
+ "lead": 0.5,
+ "gap": 0.65,
+ "tail": 2.2,
+ "scenes": [
+  {
+   "type": "contrato",
+   "chip": "2000",
+   "narr": [
+    "En el año {2000|dos mil}, los fundadores de Netflix viajaron a {Dallas|Dalas} para ofrecerle su empresa a Blockbuster, el gigante de los videoclubes.",
+    "Pedían *{50 millones|cincuenta millones}* de dólares.",
+    "Blockbuster no la compró.",
+    "¿El peor {«no»|no} de la historia? Veamos."
+   ],
+   "cues": {
+    "firma": {
+     "s": 0,
+     "at": "ofrecerle"
+    },
+    "precio": {
+     "s": 1,
+     "at": "50 millones"
+    },
+    "sub": {
+     "s": 1,
+     "at": "50 millones",
+     "off": 0.9
+    },
+    "sello": {
+     "s": 2,
+     "at": "no"
+    },
+    "duda": {
+     "s": 3,
+     "at": "¿El"
+    }
+   },
+   "year": "2000",
+   "kicker": "UNA OFERTA DEL AÑO",
+   "price": "USD 50 M",
+   "priceSize": 250,
+   "sub": "pedían sus fundadores<br>por toda la empresa",
+   "docTitle": "PROPUESTA DE VENTA",
+   "docPlace": "Dallas, año 2000",
+   "seal": "NO",
+   "doubt": "¿EL PEOR «NO»?",
+   "kicker2": "NETFLIX SE OFRECÍA POR",
+   "art": [
+    {
+     "ic": "coin",
+     "x": 1650,
+     "y": 690,
+     "w": 170,
+     "at": "precio",
+     "d": 0.35,
+     "rot": 10
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "",
+   "kicker": "EN ESTA HISTORIA",
+   "hold": 0.6,
+   "narr": [
+    "En esta historia hay un disco por correo, una oferta rechazada, un error famoso, una apuesta de cien millones y una sola tienda en pie.",
+    "Vamos por partes."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "disco"
+    },
+    "c1": {
+     "s": 0,
+     "at": "oferta"
+    },
+    "c2": {
+     "s": 0,
+     "at": "error"
+    },
+    "c3": {
+     "s": 0,
+     "at": "apuesta"
+    },
+    "c4": {
+     "s": 0,
+     "at": "sola"
+    }
+   },
+   "cards": [
+    {
+     "ic": "mail",
+     "big": "DISCO",
+     "label": "1997"
+    },
+    {
+     "ic": "doc",
+     "big": "OFERTA",
+     "label": "2000"
+    },
+    {
+     "ic": "down",
+     "big": "ERROR",
+     "label": "2011"
+    },
+    {
+     "ic": "clapper",
+     "big": "APUESTA",
+     "label": "2011"
+    },
+    {
+     "ic": "shop",
+     "big": "TIENDA",
+     "label": "HOY"
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "1997",
+   "kicker": "1997 · CALIFORNIA",
+   "hold": 0.6,
+   "narr": [
+    "Todo empezó en {1997|mil novecientos noventa y siete}, en California, con dos socios: Reed Hastings y {Marc|Mark} Randolph.",
+    "Su idea era alquilar películas por correo.",
+    "Pero en esa época las películas venían en casetes de video, caros y frágiles: malos candidatos para el correo."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "dos"
+    },
+    "c1": {
+     "s": 1,
+     "at": "alquilar"
+    },
+    "c2": {
+     "s": 2,
+     "at": "casetes"
+    }
+   },
+   "cards": [
+    {
+     "ic": "person",
+     "big": "DOS SOCIOS",
+     "label": "Reed Hastings y Marc Randolph"
+    },
+    {
+     "ic": "mailbox",
+     "big": "POR CORREO",
+     "label": "la idea: alquilar películas a distancia"
+    },
+    {
+     "ic": "vhs",
+     "big": "EL PROBLEMA",
+     "label": "casetes de video, caros y frágiles"
+    }
+   ],
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "1997",
+     "x": 810,
+     "y": 330,
+     "w": 300,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "1997",
+   "kicker": "1997 · LA PRUEBA",
+   "hold": 0.8,
+   "big": "32¢",
+   "unit": "UNA ESTAMPILLA",
+   "sub": "y el disco llegó intacto, según Marc Randolph",
+   "ic": "mail",
+   "artW": 440,
+   "artX": 1290,
+   "artY": 260,
+   "narr": [
+    "Hasta que apareció un formato nuevo: el {DVD|devedé}. Un disco liviano, que cabía en un sobre.",
+    "Como todavía casi no se conseguían, hicieron la prueba con un {CD|cedé} de música: lo mandaron por correo a la casa de Hastings.",
+    "El experimento costó una estampilla de *{32 centavos|treinta y dos centavos}*.",
+    "Y el disco llegó intacto."
+   ],
+   "cues": {
+    "disco": {
+     "s": 0,
+     "at": "apareció"
+    },
+    "art": {
+     "s": 1,
+     "at": "correo"
+    },
+    "big": {
+     "s": 2,
+     "at": "32 centavos"
+    },
+    "sub": {
+     "s": 3,
+     "at": "llegó"
+    }
+   },
+   "art": [
+    {
+     "ic": "disc",
+     "x": 300,
+     "y": 300,
+     "w": 330,
+     "at": "disco",
+     "out": "big",
+     "rot": -4
+    },
+    {
+     "ic": "stamp",
+     "x": 770,
+     "y": 320,
+     "w": 240,
+     "at": "big",
+     "d": 0.4,
+     "rot": 8
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "1998–1999",
+   "kicker": "LA FÓRMULA",
+   "hold": 0.8,
+   "big": "0",
+   "unit": "MULTAS POR ATRASO",
+   "sub": "cuota fija por mes, sin fecha de devolución",
+   "chips": [
+    "plan de 2002: USD 19,95 al mes, tres discos a la vez"
+   ],
+   "ic": "hourglass",
+   "artW": 400,
+   "artX": 1310,
+   "artY": 260,
+   "narr": [
+    "En abril de {1998|mil novecientos noventa y ocho}, Netflix abrió su sitio web.",
+    "Al año siguiente lanzó la suscripción. Y pronto llegó la fórmula que la hizo distinta: cuota fija por mes, sin fecha de devolución y *sin multas por atraso*.",
+    "Para {2002|dos mil dos}, el plan costaba casi veinte dólares al mes, con tres discos a la vez."
+   ],
+   "cues": {
+    "dia": {
+     "s": 0,
+     "at": "abril"
+    },
+    "art": {
+     "s": 1,
+     "at": "suscripción."
+    },
+    "big": {
+     "s": 1,
+     "at": "multas"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "plan"
+    }
+   },
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "1998",
+     "x": 250,
+     "y": 300,
+     "w": 300,
+     "at": "dia",
+     "out": "big",
+     "rot": -4
+    },
+    {
+     "ic": "mail",
+     "x": 640,
+     "y": 320,
+     "w": 270,
+     "at": "dia",
+     "d": 0.6,
+     "rot": 5
+    }
+   ]
+  },
+  {
+   "type": "barras",
+   "chip": "2000",
+   "kicker": "NETFLIX EN EL AÑO 2000 · MILLONES DE DÓLARES",
+   "hold": 0.9,
+   "narr": [
+    "El plan gustaba, pero las cuentas no cerraban.",
+    "En el año {2000|dos mil}, Netflix vendió casi {36 millones|treinta y seis millones} de dólares.",
+    "Y perdió más de *{57 millones|cincuenta y siete millones}*.",
+    "Terminó el año con menos de {300.000|trescientos mil} suscriptores."
+   ],
+   "cues": {
+    "cae": {
+     "s": 0,
+     "at": "cuentas"
+    },
+    "b0": {
+     "s": 1,
+     "at": "36 millones"
+    },
+    "b1": {
+     "s": 2,
+     "at": "57 millones"
+    },
+    "gente": {
+     "s": 3,
+     "at": "300.000"
+    }
+   },
+   "bars": [
+    {
+     "label": "VENTAS",
+     "v": 35.9,
+     "text": "+35,9",
+     "color": "mint"
+    },
+    {
+     "label": "PÉRDIDA",
+     "v": -57.4,
+     "text": "−57,4"
+    }
+   ],
+   "note": "Fuente: prospecto de Netflix ante la SEC (2002). Suscriptores al cierre de 2000: 292.000.",
+   "art": [
+    {
+     "ic": "down",
+     "x": 860,
+     "y": 250,
+     "w": 200,
+     "at": "cae",
+     "rot": 4
+    },
+    {
+     "ic": "person",
+     "x": 875,
+     "y": 560,
+     "w": 170,
+     "at": "gente",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "2000",
+   "kicker": "DEL OTRO LADO: BLOCKBUSTER",
+   "hold": 0.7,
+   "narr": [
+    "Del otro lado estaba Blockbuster.",
+    "Ese mismo año tenía cerca de *{7.700 tiendas|siete mil setecientas tiendas}*, en Estados Unidos y otros {25|veinticinco} países.",
+    "Y casi {96.000|noventa y seis mil} empleados."
+   ],
+   "cues": {
+    "c0": {
+     "s": 1,
+     "at": "7.700 tiendas"
+    },
+    "c1": {
+     "s": 2,
+     "at": "96.000"
+    }
+   },
+   "cards": [
+    {
+     "ic": "shop",
+     "big": "7.700 TIENDAS",
+     "label": "en Estados Unidos y otros 25 países, al cierre del año 2000"
+    },
+    {
+     "ic": "person",
+     "col": "#2B6FD6",
+     "big": "95.800",
+     "label": "empleados, según su informe anual"
+    }
+   ],
+   "art": [
+    {
+     "ic": "vhs",
+     "x": 810,
+     "y": 330,
+     "w": 300,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "venta",
+   "chip": "2000",
+   "kicker": "VENTAS DEL AÑO 2000",
+   "hold": 0.9,
+   "narr": [
+    "Comparemos las ventas de ese año. Netflix: casi {36 millones|treinta y seis millones} de dólares.",
+    "Blockbuster: casi *{5.000 millones|cinco mil millones}*.",
+    "Hagamos la cuenta: {138|ciento treinta y ocho} veces más."
+   ],
+   "cues": {
+    "costo": {
+     "s": 0,
+     "at": "Netflix:"
+    },
+    "venta": {
+     "s": 1,
+     "at": "5.000 millones"
+    }
+   },
+   "a": {
+    "label": "VENTAS DE NETFLIX",
+    "value": 35894000
+   },
+   "b": {
+    "label": "VENTAS DE BLOCKBUSTER",
+    "value": 4960100000
+   },
+   "mult": "×138",
+   "note": "Cálculo propio sobre lo que cada empresa informó a la SEC.",
+   "art": [
+    {
+     "ic": "mail",
+     "x": 1420,
+     "y": 160,
+     "w": 150,
+     "at": "costo",
+     "rot": -5
+    },
+    {
+     "ic": "shop",
+     "x": 1610,
+     "y": 160,
+     "w": 150,
+     "at": "venta",
+     "d": -0.4,
+     "rot": 6
+    }
+   ],
+   "noteY": 848
+  },
+  {
+   "type": "cartas",
+   "chip": "2000",
+   "kicker": "AÑO 2000 · LA REUNIÓN EN DALLAS",
+   "hold": 0.8,
+   "narr": [
+    "Con esas pérdidas, los fundadores de Netflix buscaban un comprador. Tras meses de insistir, consiguieron una reunión en la sede de Blockbuster, en {Dallas|Dalas}.",
+    "Según cuentan ellos mismos, propusieron que Blockbuster comprara Netflix, y que Netflix manejara su negocio por internet.",
+    "Y cuando les preguntaron el precio, la respuesta fue: *{50 millones|cincuenta millones}*."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "reunión"
+    },
+    "c1": {
+     "s": 1,
+     "at": "propusieron"
+    },
+    "c2": {
+     "s": 2,
+     "at": "50 millones"
+    }
+   },
+   "cards": [
+    {
+     "ic": "tower",
+     "big": "DALLAS",
+     "label": "la sede de Blockbuster, en el año 2000"
+    },
+    {
+     "ic": "computer",
+     "big": "LA PROPUESTA",
+     "label": "comprar Netflix y dejarle el negocio por internet"
+    },
+    {
+     "ic": "bag",
+     "big": "USD 50 M",
+     "label": "el precio que pidieron, según los dos fundadores"
+    }
+   ],
+   "art": [
+    {
+     "ic": "down",
+     "x": 810,
+     "y": 330,
+     "w": 300,
+     "at": 0.15,
+     "outS": 1,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "type": "cita",
+   "chip": "2000",
+   "kicker": "DOS VERSIONES DE LA MISMA REUNIÓN",
+   "hold": 1.0,
+   "text": "No fui parte de esa reunión, aunque <b>pasé a saludar</b>.",
+   "by": "John Antioco, entonces jefe de Blockbuster, en 2022 (traducción)",
+   "ic": "person",
+   "col": "#2B6FD6",
+   "artW": 380,
+   "artX": 1350,
+   "artY": 330,
+   "narr": [
+    "Blockbuster no compró. Pero aquí las versiones se separan.",
+    "Hastings escribió que el jefe de Blockbuster, John Antioco, se negó de plano.",
+    "Antioco lo cuenta distinto: dice que él no fue parte de esa reunión, que solo pasó a saludar, y que nunca hubo una negociación seria."
+   ],
+   "cues": {
+    "no": {
+     "s": 0,
+     "at": "no"
+    },
+    "art": {
+     "s": 1,
+     "at": "jefe"
+    },
+    "text": {
+     "s": 2,
+     "at": "Antioco"
+    }
+   },
+   "art": [
+    {
+     "ic": "sign",
+     "col": "NO",
+     "x": 520,
+     "y": 320,
+     "w": 380,
+     "at": "no",
+     "outS": 2,
+     "rot": -4
+    }
+   ],
+   "size": 70
+  },
+  {
+   "type": "dato",
+   "chip": "2002",
+   "kicker": "MAYO DE 2002 · SALIDA A LA BOLSA",
+   "hold": 0.9,
+   "big": "USD 15",
+   "unit": "POR ACCIÓN",
+   "sub": "5,5 millones de acciones · USD 82,5 millones",
+   "chips": [
+    "ya tenía más de 600.000 suscriptores"
+   ],
+   "ic": "chart",
+   "artW": 400,
+   "artX": 1320,
+   "artY": 250,
+   "narr": [
+    "Netflix siguió sola. Y en mayo de {2002|dos mil dos} salió a la bolsa.",
+    "Vendió {5,5 millones|cinco millones y medio} de acciones, a *{15 dólares|quince dólares}* cada una.",
+    "Recaudó {82,5 millones|ochenta y dos millones y medio} de dólares: más de lo que había pedido por la empresa entera."
+   ],
+   "cues": {
+    "sola": {
+     "s": 0,
+     "at": "sola."
+    },
+    "art": {
+     "s": 0,
+     "at": "salió"
+    },
+    "big": {
+     "s": 1,
+     "at": "15 dólares"
+    },
+    "sub": {
+     "s": 2,
+     "at": "82,5 millones"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "más"
+    }
+   },
+   "art": [
+    {
+     "ic": "person",
+     "x": 300,
+     "y": 310,
+     "w": 290,
+     "at": "sola",
+     "out": "big",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "linea",
+   "chip": "2004–2005",
+   "kicker": "BLOCKBUSTER TAMBIÉN SE MOVIÓ",
+   "hold": 0.9,
+   "narr": [
+    "Blockbuster, mientras tanto, también se movió.",
+    "A mediados de {2004|dos mil cuatro} lanzó su propio alquiler por internet.",
+    "En enero de {2005|dos mil cinco} dejó de cobrar multas por atraso en la mayoría de sus tiendas de Estados Unidos: eran cerca del {14%|catorce por ciento} de sus ingresos por alquiler.",
+    "Y terminó ese año con más de {9.000|nueve mil} tiendas."
+   ],
+   "cues": {
+    "p0": {
+     "s": 1,
+     "at": "mediados"
+    },
+    "p1": {
+     "s": 2,
+     "at": "enero"
+    },
+    "p2": {
+     "s": 3,
+     "at": "terminó"
+    }
+   },
+   "pts": [
+    {
+     "y": "2004",
+     "label": "lanza su alquiler por internet",
+     "ic": "computer"
+    },
+    {
+     "y": "ENE 2005",
+     "label": "deja de cobrar multas por atraso: eran el 14% del alquiler",
+     "ic": "hourglass"
+    },
+    {
+     "y": "FIN DE 2005",
+     "label": "más de 9.000 tiendas en el mundo",
+     "ic": "shop"
+    }
+   ],
+   "art": [
+    {
+     "ic": "vhs",
+     "x": 1190,
+     "y": 190,
+     "w": 170,
+     "at": 0.15,
+     "outS": 1,
+     "rot": 6
+    }
+   ]
+  },
+  {
+   "type": "barras",
+   "chip": "2006",
+   "kicker": "SUSCRIPTORES POR INTERNET · FINES DE 2006 · MILLONES",
+   "hold": 0.9,
+   "narr": [
+    "¿Le alcanzó? A fines de {2006|dos mil seis}, el servicio por internet de Blockbuster tenía unos {2 millones|dos millones} de suscriptores.",
+    "Netflix, más de *{6 millones|seis millones}*: más del triple."
+   ],
+   "cues": {
+    "duda": {
+     "s": 0,
+     "at": "¿Le"
+    },
+    "b0": {
+     "s": 0,
+     "at": "2 millones"
+    },
+    "b1": {
+     "s": 1,
+     "at": "6 millones"
+    }
+   },
+   "bars": [
+    {
+     "label": "BLOCKBUSTER",
+     "v": 2.0,
+     "text": "2",
+     "color": "soft"
+    },
+    {
+     "label": "NETFLIX",
+     "v": 6.3,
+     "text": "6,3",
+     "color": "amber"
+    }
+   ],
+   "note": "Fuente: informe anual de Netflix ante la SEC (2006). «Más del triple»: cálculo propio.",
+   "art": [
+    {
+     "ic": "mail",
+     "x": 865,
+     "y": 300,
+     "w": 190,
+     "at": "duda",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "2007",
+   "kicker": "16 DE ENERO DE 2007 · VER AL INSTANTE",
+   "hold": 0.8,
+   "big": "1.000",
+   "unit": "TÍTULOS PARA VER AL INSTANTE",
+   "unitSize": 72,
+   "sub": "en la computadora, sin costo adicional",
+   "chips": [
+    "por correo: más de 70.000 títulos",
+    "plan de USD 17,99: 18 horas al mes"
+   ],
+   "ic": "play",
+   "artW": 430,
+   "artX": 1300,
+   "artY": 250,
+   "narr": [
+    "Pero Netflix ya preparaba otro salto.",
+    "En enero de {2007|dos mil siete} estrenó una función nueva: ver películas al instante, en la computadora, sin esperar el disco.",
+    "Arrancó con unos *{1.000 títulos|mil títulos}*. Por correo ofrecía más de {70.000|setenta mil}.",
+    "Y venía con límite: en el plan de casi dieciocho dólares, eran {18 horas|dieciocho horas} al mes."
+   ],
+   "cues": {
+    "compu": {
+     "s": 0,
+     "at": "Netflix"
+    },
+    "art": {
+     "s": 1,
+     "at": "ver"
+    },
+    "big": {
+     "s": 2,
+     "at": "1.000 títulos"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "correo"
+    },
+    "chip1": {
+     "s": 3,
+     "at": "18 horas"
+    }
+   },
+   "art": [
+    {
+     "ic": "computer",
+     "x": 300,
+     "y": 300,
+     "w": 330,
+     "at": "compu",
+     "out": "big",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "2010",
+   "kicker": "23 DE SEPTIEMBRE DE 2010",
+   "hold": 0.9,
+   "big": "10 AÑOS",
+   "unit": "DESPUÉS DE AQUELLA REUNIÓN",
+   "unitSize": 72,
+   "sub": "Blockbuster se declara en bancarrota",
+   "chips": [
+    "le quedaban unas 3.000 tiendas en EE. UU."
+   ],
+   "ic": "sign",
+   "artW": 400,
+   "artX": 1320,
+   "artY": 270,
+   "narr": [
+    "El {23|veintitrés} de septiembre de {2010|dos mil diez}, Blockbuster se declaró en bancarrota.",
+    "Habían pasado *diez años* desde aquella reunión en {Dallas|Dalas}.",
+    "En Estados Unidos le quedaban unas {3.000|tres mil} tiendas."
+   ],
+   "cues": {
+    "dia": {
+     "s": 0,
+     "at": "23"
+    },
+    "art": {
+     "s": 0,
+     "at": "bancarrota."
+    },
+    "big": {
+     "s": 1,
+     "at": "diez"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "3.000"
+    }
+   },
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "23",
+     "x": 270,
+     "y": 300,
+     "w": 300,
+     "at": "dia",
+     "out": "big",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "2011",
+   "kicker": "JULIO DE 2011 · EL CAMBIO DE PRECIOS",
+   "hold": 0.8,
+   "big": "HASTA +60%",
+   "unit": "PARA TENER DISCOS Y STREAMING",
+   "unitSize": 72,
+   "sub": "de USD 9,99 a USD 15,98 por mes",
+   "ic": "bill",
+   "artW": 440,
+   "artX": 1290,
+   "artY": 330,
+   "narr": [
+    "Parecía el final de la historia. Pero al año siguiente, el que se equivocó fue Netflix.",
+    "En julio de {2011|dos mil once} separó los discos y el streaming en dos planes.",
+    "Para quien quería las dos cosas, el precio subió hasta un *{60%|sesenta por ciento}*: de casi diez dólares a casi dieciséis al mes."
+   ],
+   "cues": {
+    "uno": {
+     "s": 1,
+     "at": "discos"
+    },
+    "otro": {
+     "s": 1,
+     "at": "streaming"
+    },
+    "art": {
+     "s": 0,
+     "at": "Parecía"
+    },
+    "big": {
+     "s": 2,
+     "at": "60%"
+    },
+    "sub": {
+     "s": 2,
+     "at": "casi"
+    }
+   },
+   "art": [
+    {
+     "ic": "mail",
+     "x": 250,
+     "y": 320,
+     "w": 260,
+     "at": "uno",
+     "out": "big",
+     "rot": -4
+    },
+    {
+     "ic": "play",
+     "x": 570,
+     "y": 320,
+     "w": 260,
+     "at": "otro",
+     "out": "big",
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "type": "cita",
+   "chip": "2011",
+   "kicker": "18 DE SEPTIEMBRE DE 2011 · EL ANUNCIO",
+   "hold": 1.0,
+   "text": "<b>Metí la pata.</b> Les debo a todos una explicación.",
+   "by": "Reed Hastings, 18 de septiembre de 2011 (traducción)",
+   "ic": "mail",
+   "artW": 380,
+   "artX": 1350,
+   "artY": 330,
+   "narr": [
+    "En septiembre fue más lejos: anunció que el servicio de discos iba a tener otro nombre, {Qwikster|Quickster}, y otro sitio web.",
+    "El anuncio empezaba con una disculpa de Hastings: metí la pata, les debo a todos una explicación."
+   ],
+   "cues": {
+    "art": {
+     "s": 0,
+     "at": "discos"
+    },
+    "text": {
+     "s": 1,
+     "at": "El"
+    }
+   },
+   "art": [
+    {
+     "ic": "sign",
+     "col": "QWIKSTER",
+     "x": 560,
+     "y": 330,
+     "w": 360,
+     "at": 0.3,
+     "outS": 1,
+     "rot": -3
+    }
+   ],
+   "size": 70
+  },
+  {
+   "type": "dato",
+   "chip": "2011",
+   "kicker": "JULIO A SEPTIEMBRE DE 2011 · ESTADOS UNIDOS",
+   "hold": 0.9,
+   "big": "−800.000",
+   "unit": "SUSCRIPTORES EN TRES MESES",
+   "unitSize": 72,
+   "sub": "de 24,6 a 23,8 millones · el nuevo nombre duró 22 días",
+   "chips": [
+    "«Muchos nos vieron como codiciosos»: Netflix a sus accionistas (traducción)"
+   ],
+   "ic": "down",
+   "artW": 400,
+   "artX": 1320,
+   "artY": 250,
+   "narr": [
+    "A los clientes no les gustó nada de eso. Entre julio y septiembre, Netflix perdió unos *{800.000|ochocientos mil}* suscriptores en Estados Unidos.",
+    "La propia empresa lo admitió ante sus accionistas: muchos clientes la vieron como codiciosa.",
+    "El {10|diez} de octubre canceló el plan del nuevo nombre: había durado {22|veintidós} días."
+   ],
+   "cues": {
+    "gente": {
+     "s": 0,
+     "at": "clientes"
+    },
+    "art": {
+     "s": 0,
+     "at": "perdió"
+    },
+    "big": {
+     "s": 0,
+     "at": "800.000"
+    },
+    "chip0": {
+     "s": 1,
+     "at": "muchos"
+    },
+    "sub": {
+     "s": 0,
+     "at": "suscriptores"
+    }
+   },
+   "art": [
+    {
+     "ic": "person",
+     "x": 300,
+     "y": 310,
+     "w": 290,
+     "at": "gente",
+     "out": "big",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "barras",
+   "chip": "2010–2011",
+   "kicker": "VALOR DE NETFLIX EN LA BOLSA · MILES DE MILLONES DE DÓLARES",
+   "hold": 0.9,
+   "narr": [
+    "En la bolsa, el golpe fue fuerte.",
+    "A fines de {2010|dos mil diez}, Netflix valía más de {9.000 millones|nueve mil millones} de dólares.",
+    "A fines de {2011|dos mil once}, unos *{3.600 millones|tres mil seiscientos millones}*: alrededor de un {60%|sesenta por ciento} menos."
+   ],
+   "cues": {
+    "cae": {
+     "s": 0,
+     "at": "golpe"
+    },
+    "b0": {
+     "s": 1,
+     "at": "9.000 millones"
+    },
+    "b1": {
+     "s": 2,
+     "at": "3.600 millones"
+    }
+   },
+   "bars": [
+    {
+     "label": "FIN DE 2010",
+     "v": 9.2,
+     "text": "9+",
+     "color": "soft"
+    },
+    {
+     "label": "FIN DE 2011",
+     "v": 3.6,
+     "text": "3,6",
+     "color": "coral"
+    }
+   ],
+   "note": "Cifras redondeadas de CompaniesMarketCap y StockAnalysis. La caída es cálculo propio.",
+   "art": [
+    {
+     "ic": "down",
+     "x": 860,
+     "y": 300,
+     "w": 200,
+     "at": "cae",
+     "rot": 4
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "2011",
+   "kicker": "SEPTIEMBRE DE 2011 · LLEGA A AMÉRICA LATINA",
+   "hold": 0.9,
+   "narr": [
+    "Y justo en esas semanas pasó algo que nos toca de cerca: Netflix llegó a América Latina.",
+    "Empezó por Brasil, el {5|cinco} de septiembre de {2011|dos mil once}, y en una semana estaba en {43|cuarenta y tres} países.",
+    "En México costaba {99|noventa y nueve} pesos al mes; en Argentina, {39|treinta y nueve}; en Colombia, {14.000|catorce mil}."
+   ],
+   "cues": {
+    "c0": {
+     "s": 1,
+     "at": "Brasil,"
+    },
+    "c1": {
+     "s": 1,
+     "at": "43"
+    },
+    "c2": {
+     "s": 2,
+     "at": "México"
+    },
+    "c3": {
+     "s": 2,
+     "at": "Argentina,"
+    },
+    "c4": {
+     "s": 2,
+     "at": "Colombia,"
+    }
+   },
+   "cards": [
+    {
+     "ic": "calendar",
+     "col": "5",
+     "big": "5 SEP",
+     "label": "empieza por Brasil"
+    },
+    {
+     "ic": "globe",
+     "big": "43 PAÍSES",
+     "label": "en una semana"
+    },
+    {
+     "ic": "play",
+     "big": "$99",
+     "label": "pesos al mes en México"
+    },
+    {
+     "ic": "tv",
+     "big": "$39",
+     "label": "pesos al mes en Argentina"
+    },
+    {
+     "ic": "smartphone",
+     "big": "$14.000",
+     "label": "pesos al mes en Colombia"
+    }
+   ],
+   "art": [
+    {
+     "ic": "globe",
+     "x": 810,
+     "y": 330,
+     "w": 300,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "2011–2013",
+   "kicker": "HOUSE OF CARDS · EL ENCARGO DE 2011",
+   "hold": 0.9,
+   "big": "USD 100 M",
+   "unit": "POR 26 EPISODIOS",
+   "sub": "cifra de la prensa; Netflix no la confirmó",
+   "chips": [
+    "estreno: 1 de febrero de 2013"
+   ],
+   "ic": "clapper",
+   "artW": 420,
+   "artX": 1310,
+   "artY": 250,
+   "narr": [
+    "El siguiente cambio fue dejar de mostrar solo lo que hacían otros.",
+    "En {2011|dos mil once} encargó una serie propia, House of Cards: {26|veintiséis} episodios, sin ver antes un capítulo piloto.",
+    "Según la prensa, la apuesta rondaba los *{100 millones|cien millones}* de dólares.",
+    "Se estrenó en febrero de {2013|dos mil trece}, con toda la primera temporada el mismo día."
+   ],
+   "cues": {
+    "tele": {
+     "s": 0,
+     "at": "mostrar"
+    },
+    "art": {
+     "s": 1,
+     "at": "serie"
+    },
+    "big": {
+     "s": 2,
+     "at": "100 millones"
+    },
+    "chip0": {
+     "s": 3,
+     "at": "febrero"
+    }
+   },
+   "art": [
+    {
+     "ic": "tv",
+     "x": 300,
+     "y": 300,
+     "w": 320,
+     "at": "tele",
+     "out": "big",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "2016",
+   "kicker": "6 DE ENERO DE 2016",
+   "hold": 0.8,
+   "num": 130,
+   "unit": "PAÍSES EL MISMO DÍA",
+   "sub": "se encendió en todos a la vez",
+   "chips": [
+    "hoy: 190 países, según la empresa"
+   ],
+   "ic": "globe",
+   "artW": 440,
+   "artX": 1290,
+   "artY": 250,
+   "narr": [
+    "Y en enero de {2016|dos mil dieciséis} se encendió en *{130 países|ciento treinta países}* al mismo tiempo.",
+    "Hoy, según la empresa, está en {190|ciento noventa}."
+   ],
+   "cues": {
+    "art": {
+     "s": 0,
+     "at": "enero"
+    },
+    "big": {
+     "s": 0,
+     "at": "130 países"
+    },
+    "chip0": {
+     "s": 1,
+     "at": "190"
+    }
+   }
+  },
+  {
+   "type": "dato",
+   "chip": "2023",
+   "kicker": "29 DE SEPTIEMBRE DE 2023 · EL ÚLTIMO ENVÍO",
+   "hold": 0.9,
+   "big": "5.000",
+   "unit": "MILLONES DE DISCOS",
+   "sub": "más de esa cifra, enviados por correo en 25 años",
+   "chips": [
+    "en su mejor momento: 16 millones de suscriptores"
+   ],
+   "ic": "mail",
+   "artW": 420,
+   "artX": 1310,
+   "artY": 250,
+   "narr": [
+    "¿Y los discos por correo? Siguieron saliendo hasta el {29|veintinueve} de septiembre de {2023|dos mil veintitrés}.",
+    "En {25|veinticinco} años, Netflix envió más de *{5.000 millones|cinco mil millones}* de discos.",
+    "En su mejor momento, ese servicio llegó a tener {16 millones|dieciséis millones} de suscriptores."
+   ],
+   "cues": {
+    "buzon": {
+     "s": 0,
+     "at": "discos"
+    },
+    "art": {
+     "s": 0,
+     "at": "Siguieron"
+    },
+    "big": {
+     "s": 1,
+     "at": "5.000 millones"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "16 millones"
+    }
+   },
+   "art": [
+    {
+     "ic": "mailbox",
+     "x": 300,
+     "y": 300,
+     "w": 320,
+     "at": "buzon",
+     "out": "big",
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "HOY",
+   "kicker": "NETFLIX HOY",
+   "hold": 0.9,
+   "big": "325",
+   "unit": "MILLONES DE SUSCRIPCIONES",
+   "unitSize": 72,
+   "sub": "audiencia: cerca de 1.000 millones de personas, según la empresa",
+   "chips": [
+    "ventas 2025: USD 45.183 millones",
+    "ganancia: USD 10.981 millones"
+   ],
+   "ic": "play",
+   "artW": 430,
+   "artX": 1300,
+   "artY": 250,
+   "narr": [
+    "Hoy los números son otros: Netflix ya superó los *{325 millones|trescientos veinticinco millones}* de suscripciones pagas.",
+    "Según la empresa, su audiencia se acerca a los {1.000 millones|mil millones} de personas.",
+    "En {2025|dos mil veinticinco} vendió más de {45.000 millones|cuarenta y cinco mil millones} de dólares, y ganó casi {11.000 millones|once mil millones}."
+   ],
+   "cues": {
+    "art": {
+     "s": 0,
+     "at": "Hoy"
+    },
+    "big": {
+     "s": 0,
+     "at": "325 millones"
+    },
+    "sub": {
+     "s": 1,
+     "at": "audiencia"
+    },
+    "chip0": {
+     "s": 2,
+     "at": "45.000 millones"
+    },
+    "chip1": {
+     "s": 2,
+     "at": "11.000 millones"
+    }
+   }
+  },
+  {
+   "type": "torta",
+   "chip": "HOY",
+   "kicker": "DE DÓNDE VIENEN LAS VENTAS DE NETFLIX · 2025",
+   "hold": 1.0,
+   "narr": [
+    "¿De dónde viene ese dinero?",
+    "El {44%|cuarenta y cuatro por ciento}, de Estados Unidos y Canadá.",
+    "El {32%|treinta y dos por ciento}, de Europa, Medio Oriente y África.",
+    "Y de cada {100 dólares|cien dólares}, *{12|doce}* llegan de América Latina."
+   ],
+   "cues": {
+    "p0": {
+     "s": 1,
+     "at": "44%,"
+    },
+    "p1": {
+     "s": 2,
+     "at": "32%,"
+    },
+    "p2": {
+     "s": 3,
+     "at": "12"
+    }
+   },
+   "ic": "globe",
+   "parts": [
+    {
+     "v": 19957,
+     "big": "44%",
+     "label": "Estados Unidos y Canadá",
+     "color": "soft"
+    },
+    {
+     "v": 14515,
+     "big": "32%",
+     "label": "Europa, Medio Oriente y África",
+     "color": "mint"
+    },
+    {
+     "v": 5358,
+     "big": "12%",
+     "label": "América Latina",
+     "sub": "unos USD 5.400 millones en el año",
+     "color": "amber"
+    },
+    {
+     "v": 5354,
+     "big": "12%",
+     "label": "Asia y el Pacífico",
+     "color": "coral"
+    }
+   ],
+   "note": "Cálculo propio: suma de los cuatro trimestres de 2025 que informó la empresa."
+  },
+  {
+   "type": "venta",
+   "chip": "HOY",
+   "kicker": "¿Y CUÁNTO VALE HOY?",
+   "hold": 0.9,
+   "narr": [
+    "Volvamos entonces a la pregunta.",
+    "Aquella empresa que se ofrecía por {50 millones|cincuenta millones}, hoy vale en la bolsa unos *{250.000 millones|doscientos cincuenta mil millones}* de dólares.",
+    "Unas {5.000|cinco mil} veces más."
+   ],
+   "cues": {
+    "costo": {
+     "s": 1,
+     "at": "Aquella"
+    },
+    "venta": {
+     "s": 1,
+     "at": "250.000 millones"
+    }
+   },
+   "a": {
+    "label": "AÑO 2000 · LO QUE PEDÍAN POR NETFLIX",
+    "value": 50000000
+   },
+   "b": {
+    "label": "HOY · VALOR DE NETFLIX EN LA BOLSA",
+    "value": 250000000000
+   },
+   "mult": "×5.000",
+   "note": "Cálculo propio, redondeado: valor en bolsa de diciembre de 2026 (USD 249.700 millones), según CompaniesMarketCap.",
+   "art": [
+    {
+     "ic": "bag",
+     "x": 1460,
+     "y": 168,
+     "w": 150,
+     "at": "venta",
+     "d": 0.5,
+     "rot": -5
+    },
+    {
+     "ic": "coin",
+     "x": 1640,
+     "y": 196,
+     "w": 112,
+     "at": "venta",
+     "d": 0.7,
+     "rot": 8
+    }
+   ],
+   "noteY": 848
+  },
+  {
+   "type": "cartas",
+   "chip": "2026",
+   "kicker": "2026 · UN AÑO MOVIDO",
+   "hold": 0.9,
+   "narr": [
+    "Eso sí: {2026|dos mil veintiséis} fue un año difícil. En lo que va del año, su valor en la bolsa bajó más de un tercio.",
+    "En febrero, Netflix se retiró de la compra de {Warner Bros.,|Warner Bros,} cuando Paramount ofreció más.",
+    "Por ese acuerdo roto cobró {2.800 millones|dos mil ochocientos millones} de dólares: {56|cincuenta y seis} veces lo que pedía por toda la empresa en el año {2000|dos mil}."
+   ],
+   "cues": {
+    "c0": {
+     "s": 0,
+     "at": "valor"
+    },
+    "c1": {
+     "s": 1,
+     "at": "febrero,"
+    },
+    "c2": {
+     "s": 2,
+     "at": "2.800 millones"
+    }
+   },
+   "cards": [
+    {
+     "ic": "down",
+     "big": "MÁS DE 1/3",
+     "label": "bajó su valor en bolsa en 2026 (cálculo propio)"
+    },
+    {
+     "ic": "clapper",
+     "big": "WARNER BROS.",
+     "label": "Netflix se retiró de la compra en febrero"
+    },
+    {
+     "ic": "bag",
+     "big": "USD 2.800 M",
+     "label": "lo que cobró: 56 veces aquellos 50 millones (cálculo propio)"
+    }
+   ],
+   "art": [
+    {
+     "ic": "calendar",
+     "col": "2026",
+     "x": 810,
+     "y": 330,
+     "w": 300,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -3
+    }
+   ]
+  },
+  {
+   "type": "dato",
+   "chip": "HOY",
+   "kicker": "¿Y BLOCKBUSTER?",
+   "hold": 0.9,
+   "big": "1",
+   "unit": "TIENDA EN TODO EL MUNDO",
+   "unitSize": 72,
+   "sub": "Bend, Oregón · la última desde marzo de 2019",
+   "chips": [
+    "llegó a tener más de 9.000"
+   ],
+   "ic": "shop",
+   "artW": 440,
+   "artX": 1290,
+   "artY": 250,
+   "narr": [
+    "¿Y Blockbuster? De aquellas más de {9.000|nueve mil} tiendas, hoy queda *una*.",
+    "Está en Bend, una ciudad de Oregón, y es la última del mundo desde {2019|dos mil diecinueve}."
+   ],
+   "cues": {
+    "vhs": {
+     "s": 0,
+     "at": "Blockbuster?"
+    },
+    "art": {
+     "s": 0,
+     "at": "tiendas,"
+    },
+    "big": {
+     "s": 0,
+     "at": "una"
+    },
+    "sub": {
+     "s": 1,
+     "at": "Bend,"
+    }
+   },
+   "art": [
+    {
+     "ic": "vhs",
+     "x": 520,
+     "y": 320,
+     "w": 260,
+     "at": "vhs",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "BALANCE",
+   "kicker": "ENTONCES, ¿FUE EL PEOR «NO» DE LA HISTORIA?",
+   "hold": 0.9,
+   "narr": [
+    "Entonces, ¿fue el peor {«no»|no} de la historia?",
+    "Con los números de hoy, parece que sí.",
+    "Con los del año {2000|dos mil}, no era tan claro: Netflix perdía más de lo que vendía.",
+    "Y Blockbuster no cayó ese día: después tuvo diez años, y hasta lanzó su propio servicio por internet."
+   ],
+   "cues": {
+    "c0": {
+     "s": 1,
+     "at": "hoy,"
+    },
+    "c1": {
+     "s": 2,
+     "at": "2000,"
+    },
+    "c2": {
+     "s": 3,
+     "at": "diez"
+    }
+   },
+   "cards": [
+    {
+     "ic": "globe",
+     "big": "DESDE HOY",
+     "label": "50 millones frente a 250.000 millones"
+    },
+    {
+     "ic": "down",
+     "big": "DESDE 2000",
+     "label": "una empresa que perdía más de lo que vendía"
+    },
+    {
+     "ic": "hourglass",
+     "big": "10 AÑOS",
+     "label": "pasaron entre la reunión y la bancarrota"
+    }
+   ],
+   "art": [
+    {
+     "ic": "sign",
+     "col": "NO",
+     "x": 790,
+     "y": 320,
+     "w": 340,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "cartas",
+   "chip": "BALANCE",
+   "kicker": "¿QUÉ HIZO NETFLIX CON ESE TIEMPO?",
+   "hold": 0.9,
+   "narr": [
+    "¿Qué hizo Netflix con ese tiempo? Cambiar su negocio, una y otra vez.",
+    "Del alquiler a la suscripción. Del correo al streaming. De las series de otros a las propias.",
+    "Y cuando se equivocó, dio marcha atrás en {22|veintidós} días."
+   ],
+   "cues": {
+    "c0": {
+     "s": 1,
+     "at": "suscripción."
+    },
+    "c1": {
+     "s": 1,
+     "at": "streaming."
+    },
+    "c2": {
+     "s": 1,
+     "at": "propias."
+    },
+    "c3": {
+     "s": 2,
+     "at": "marcha"
+    }
+   },
+   "cards": [
+    {
+     "ic": "mail",
+     "big": "SUSCRIPCIÓN",
+     "label": "1999: cuota fija, sin multas"
+    },
+    {
+     "ic": "play",
+     "big": "STREAMING",
+     "label": "2007: ver al instante"
+    },
+    {
+     "ic": "clapper",
+     "big": "SERIES PROPIAS",
+     "label": "2013: estrena su gran apuesta"
+    },
+    {
+     "ic": "door",
+     "big": "MARCHA ATRÁS",
+     "label": "2011: corrigió su error en 22 días"
+    }
+   ],
+   "art": [
+    {
+     "ic": "hourglass",
+     "x": 850,
+     "y": 340,
+     "w": 240,
+     "at": 0.15,
+     "outS": 1,
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "type": "linea",
+   "chip": "RESUMEN",
+   "kicker": "EL RECORRIDO",
+   "hold": 1.0,
+   "narr": [
+    "Repasemos el recorrido.",
+    "{1997|Mil novecientos noventa y siete}: un disco por correo, con una estampilla de treinta y dos centavos.",
+    "{2000|Dos mil}: una oferta de cincuenta millones, y un no.",
+    "{2011|Dos mil once}: un error que costó ochocientos mil suscriptores.",
+    "Y hoy: más de trescientos veinticinco millones de suscripciones."
+   ],
+   "cues": {
+    "p0": {
+     "s": 1,
+     "at": "1997:"
+    },
+    "p1": {
+     "s": 2,
+     "at": "2000:"
+    },
+    "p2": {
+     "s": 3,
+     "at": "2011:"
+    },
+    "p3": {
+     "s": 4,
+     "at": "hoy:"
+    }
+   },
+   "pts": [
+    {
+     "y": "1997",
+     "label": "un disco por correo, con una estampilla de 32 centavos",
+     "ic": "stamp"
+    },
+    {
+     "y": "2000",
+     "label": "una oferta de USD 50 millones, y un «no»",
+     "ic": "sign",
+     "col": "NO"
+    },
+    {
+     "y": "2011",
+     "label": "un error que costó 800.000 suscriptores",
+     "ic": "down"
+    },
+    {
+     "y": "HOY",
+     "label": "más de 325 millones de suscripciones",
+     "ic": "play"
+    }
+   ]
+  },
+  {
+   "type": "cierre",
+   "chip": "",
+   "narr": [
+    "*{50 millones|Cincuenta millones}* de dólares por toda la empresa.",
+    "Y hoy, unos *{250.000 millones|doscientos cincuenta mil millones}*.",
+    "Esto fue Cifra Clave: historias de empresas, contadas con datos. Si te gustó, suscríbete para ver la próxima."
+   ],
+   "cues": {
+    "recapA": {
+     "s": 0,
+     "at": "50 millones"
+    },
+    "recapB": {
+     "s": 1,
+     "at": "250.000 millones"
+    },
+    "marca": {
+     "s": 2,
+     "at": "Esto"
+    }
+   },
+   "tag": "Historias de empresas, contadas con datos.",
+   "sources": "Fuentes: Netflix (cartas a accionistas de 2011, 2025 y 2026; prospecto de 2002 e informe anual de 2006 ante la SEC; comunicados de 2007 y 2011; Tudum), informes anuales de Blockbuster ante la SEC (2000 y 2005), libros de R. Hastings y M. Randolph (extractos en CBS News y Built In), Newsweek, AP, CNN, CNBC, Fortune, TIME, TechCrunch, Engadget, RNZ, PBS, CompaniesMarketCap y StockAnalysis. Consultadas el 12/12/2026.",
+   "legal": "Contenido informativo. No es recomendación de inversión. Voz generada con IA.",
+   "recapSize": 178,
+   "recap": [
+    {
+     "big": "USD 50 M",
+     "label": "LO QUE PEDÍAN EN EL AÑO 2000"
+    },
+    {
+     "big": "250.000 M",
+     "label": "DE DÓLARES: SU VALOR HOY"
+    }
+   ],
+   "art": [
+    {
+     "ic": "mail",
+     "x": 110,
+     "y": 640,
+     "w": 170,
+     "at": "recapA",
+     "d": 0.3,
+     "rot": -6
+    },
+    {
+     "ic": "popcorn",
+     "x": 1640,
+     "y": 630,
+     "w": 170,
+     "at": "recapB",
+     "d": 0.3,
+     "rot": 6
+    }
+   ]
+  }
+ ]
+}

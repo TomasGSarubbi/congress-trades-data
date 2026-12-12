@@ -1,3 +1,4 @@
 {"publicados": [{"fecha": "2026-11-28", "empresa": "Coca-Cola", "titulo": "Coca-Cola: el contrato de 1 dólar", "spec": "ejemplos/coca-cola.json"},
-  {"fecha": "2026-12-05", "empresa": "Apple", "titulo": "Apple: el fundador que vendió su 10% por 800 dólares", "spec": "ejemplos/apple.json"}],
- "proximas": ["Netflix", "Amazon", "McDonald's", "Nike", "Mercado Libre", "Disney", "Toyota", "Lego", "Nintendo"]}
+  {"fecha": "2026-12-05", "empresa": "Apple", "titulo": "Apple: el fundador que vendió su 10% por 800 dólares", "spec": "ejemplos/apple.json"},
+  {"fecha": "2026-12-12", "empresa": "Netflix", "titulo": "Netflix: se ofreció por 50 millones de dólares y le dijeron que no", "spec": "ejemplos/netflix.json"}],
+ "proximas": ["Amazon", "McDonald's", "Nike", "Mercado Libre", "Disney", "Toyota", "Lego", "Nintendo"]}

@@ -174,6 +174,29 @@ const ART = {
     <path d="M48 172 L40 192 M152 172 L160 192" ${SW}/>`),
   sign: (w, txt = 'CERRADO') => svg(w, `<path d="M100 22 L44 80 M100 22 L156 80" ${SW} stroke-width="6"/><circle cx="100" cy="20" r="9" fill="#FFC83D" ${SW} stroke-width="5"/><rect x="12" y="80" width="176" height="86" rx="10" fill="#FF6A3D" ${SW}/>
     <text x="100" y="141" text-anchor="middle" font-family="Anton" font-size="${Math.min(50, 330 / txt.length)}" fill="#F5F2EA">${txt}</text>`),
+  // --- agregados para Netflix (12/12/2026): genericos; el sobre va en ambar o papel, nunca rojo, y sin letras de marca ---
+  disc: w => svg(w, `<circle cx="100" cy="100" r="84" fill="#C9D2E8" ${SW}/><circle cx="100" cy="100" r="58" stroke="#8E9BBA" stroke-width="5"/><path d="M100 30 A70 70 0 0 1 170 100" stroke="#35E0A1" stroke-width="12" stroke-linecap="round"/>
+    <path d="M100 170 A70 70 0 0 1 30 100" stroke="#FFC83D" stroke-width="12" stroke-linecap="round"/><circle cx="100" cy="100" r="26" fill="#141C48" ${SW} stroke-width="6"/><circle cx="100" cy="100" r="8" fill="#F5F2EA"/>`),
+  mail: w => svg(w, `<circle cx="100" cy="74" r="58" fill="#C9D2E8" ${SW}/><circle cx="100" cy="74" r="16" fill="#141C48" ${SW} stroke-width="5"/><path d="M100 30 A44 44 0 0 1 144 74" stroke="#35E0A1" stroke-width="9" stroke-linecap="round"/>
+    <path d="M14 86 H186 V176 Q186 188 174 188 H26 Q14 188 14 176 Z" fill="#FFC83D" ${SW}/><path d="M18 92 L100 146 L182 92" stroke="#1c1400" stroke-opacity=".38" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="146" y="150" width="24" height="26" rx="3" fill="#F5F2EA" stroke="#1c1400" stroke-opacity=".5" stroke-width="3"/>`),
+  stamp: (w, txt = '32¢') => svg(w, `<rect x="28" y="18" width="144" height="164" fill="#F3EBD8"/><rect x="28" y="18" width="144" height="164" stroke="#F5F2EA" stroke-width="12" stroke-dasharray="1 15" stroke-linecap="round"/>
+    <rect x="46" y="36" width="108" height="128" rx="4" fill="#2B6FD6" stroke="#141C48" stroke-width="4"/><text x="100" y="${txt.length > 3 ? 116 : 121}" text-anchor="middle" font-family="Anton" font-size="${txt.length > 3 ? 44 : 58}" fill="#F5F2EA">${txt}</text>
+    <path d="M62 142 q10 -12 19 0 t19 0 t19 0 t19 0" stroke="#F5F2EA" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>`),
+  play: w => svg(w, `<rect x="14" y="24" width="172" height="122" rx="12" fill="#141C48" ${SW}/><path d="M84 54 V108 L128 81 Z" fill="#FFC83D" ${SW} stroke-width="6"/><rect x="32" y="124" width="136" height="7" rx="3" fill="#8E9BBA"/><rect x="32" y="124" width="58" height="7" rx="3" fill="#35E0A1"/>
+    <path d="M100 146 V170 M60 176 H140" ${SW} stroke-width="10"/>`),
+  popcorn: w => svg(w, `<circle cx="64" cy="64" r="24" fill="#F3EBD8" ${SW} stroke-width="6"/><circle cx="100" cy="46" r="26" fill="#F3EBD8" ${SW} stroke-width="6"/><circle cx="138" cy="64" r="24" fill="#F3EBD8" ${SW} stroke-width="6"/>
+    <circle cx="84" cy="76" r="20" fill="#FFE08A" ${SW} stroke-width="6"/><circle cx="118" cy="76" r="20" fill="#FFE08A" ${SW} stroke-width="6"/>
+    <path d="M40 86 H160 L144 188 H56 Z" fill="#F5F2EA" ${SW}/><path d="M64 92 L73 184 H94 L91 92 Z M109 92 L106 184 H127 L136 92 Z" fill="#FF6A3D"/>`),
+  clapper: w => svg(w, `<rect x="22" y="80" width="156" height="104" rx="8" fill="#141C48" ${SW}/><g transform="rotate(-12 22 74)"><rect x="22" y="40" width="156" height="34" rx="6" fill="#F5F2EA" ${SW}/>
+    <path d="M52 43 L40 71 M88 43 L76 71 M124 43 L112 71 M160 43 L148 71" stroke="#141C48" stroke-width="13"/></g><path d="M42 114 H158 M42 140 H126 M42 164 H100" stroke="#F5F2EA" stroke-opacity=".5" stroke-width="6" stroke-linecap="round"/>`),
+  vhs: w => svg(w, `<rect x="12" y="44" width="176" height="116" rx="10" fill="#141C48" ${SW}/><rect x="34" y="66" width="132" height="56" rx="8" fill="#F3EBD8" stroke="#F5F2EA" stroke-width="5"/>
+    <circle cx="68" cy="94" r="17" fill="#141C48" stroke="#8E9BBA" stroke-width="5"/><circle cx="132" cy="94" r="17" fill="#141C48" stroke="#8E9BBA" stroke-width="5"/><circle cx="68" cy="94" r="5" fill="#F5F2EA"/><circle cx="132" cy="94" r="5" fill="#F5F2EA"/>
+    <path d="M88 94 H112" stroke="#141C48" stroke-opacity=".4" stroke-width="5"/><rect x="60" y="134" width="80" height="13" rx="4" fill="#FFC83D"/>`),
+  tower: w => svg(w, `<path d="M100 26 V6" ${SW} stroke-width="6"/><rect x="52" y="26" width="96" height="160" rx="4" fill="#2B3A86" ${SW}/>
+    <path d="M70 50 H88 M112 50 H130 M70 78 H88 M112 78 H130 M70 106 H88 M112 106 H130 M70 134 H88 M112 134 H130" stroke="#FFC83D" stroke-width="13"/><rect x="87" y="156" width="26" height="30" fill="#141C48" ${SW} stroke-width="5"/><path d="M18 186 H182" ${SW}/>`),
+  mailbox: w => svg(w, `<path d="M100 122 V192" ${SW} stroke-width="14"/><path d="M26 72 Q26 30 68 30 H138 Q178 30 178 72 V126 H26 Z" fill="#2B6FD6" ${SW}/><path d="M26 72 Q26 30 66 30 Q104 30 104 72 V126 H26 Z" fill="#26327A" ${SW}/>
+    <path d="M150 78 V42 H178" stroke="#FF6A3D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 98 H84" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round"/>`),
 };
 const COL = { amber: '#FFC83D', coral: '#FF6A3D', mint: '#35E0A1', soft: '#C9D2E8', blue: '#2B6FD6', muted: '#8E9BBA', white: '#F5F2EA' };
 const colr = (c, alt = 'amber') => COL[c] || c || COL[alt];
@@ -190,7 +213,7 @@ REG.contrato = {
         <div style="font-weight:700;font-size:25px;color:#5b5f6e;margin-top:10px;letter-spacing:.06em">${s.docPlace}</div>
         <div class="lines" style="margin-top:36px"></div>
         <svg class="sig" width="300" height="110" viewBox="0 0 300 110"><path d="M8 78 C40 20 62 20 58 62 C54 100 92 96 104 54 C112 26 128 30 126 60 C124 92 160 92 172 56 C180 34 196 40 196 62 C196 84 232 84 292 44" fill="none" stroke="#1c2340" stroke-width="5" stroke-linecap="round"/></svg>
-        <div class="seal an">${s.year}</div></div></div>
+        <div class="seal an"${s.seal ? ' style="font-size:64px"' : ''}>${s.seal || s.year}</div></div></div>
       <div class="abs kick k1" style="left:832px;top:226px">${s.kicker}</div>
       <div class="abs kick k2" style="left:832px;top:226px;color:var(--amber)">${s.kicker2 || ''}</div>
       <div class="abs an yr" style="left:822px;top:286px;font-size:330px;transform-origin:0 50%">${s.year}</div>
@@ -205,7 +228,7 @@ REG.contrato = {
     doc.style.opacity = cl((t - s.T0 - .05) / .3); doc.style.transform = `translateX(${(1 - p) * -90}px) rotate(${-4 - (1 - p) * 6}deg)`;
     r.querySelectorAll('.ln').forEach((e, i) => { e.style.transform = `scaleX(${tw(t, a0 + .1 + i * .07, .5)})`; });
     Q(r, '.sig path').style.strokeDashoffset = s._len * (1 - tw(t, c.firma, .9, eio));
-    slam(Q(r, '.seal'), t, c.firma + .85, .4, -14);
+    slam(Q(r, '.seal'), t, c.sello ?? c.firma + .85, .4, -14);      // "seal" cambia el texto del sello (p. ej. «NO») y el pie "sello" lo atrasa
     const out = cl((t - c.precio + .12) / .22);
     const k1 = Q(r, '.k1'), yr = Q(r, '.yr');
     pop(k1, t, a0 + .1); pop(yr, t, a0 + .18, .55, 60);

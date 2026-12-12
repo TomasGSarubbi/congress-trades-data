@@ -106,6 +106,7 @@ def plano(t):
     t = "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
     w = re.sub(r"[^a-zñ ]+", " ", t).split()
     w = [x for k, x in enumerate(w) if not (x == "dolares" and k and w[k - 1] == "dolares")]   # el oido a veces escribe "$22 dolares"
+    w = [x[:-2] + "os" if x.endswith(("cientas", "quinientas")) else x for x in w]             # "7.700 tiendas" escrito en cifras se cuenta "setecientos": no es un error de la voz
     return ["un" if x in ("uno", "una") else ROMANOS.get(x, x) for x in w]
 ALIAS = {}   # nombres escritos como suenan, {Jobs|Yobs}: si el oido escribe "Jobs", vale igual que "Yobs"
 def alias(F):

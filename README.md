@@ -14,7 +14,8 @@ Nunca tocar `main` ni la rama `shorts-kit` desde acá.
 2. **Investigar** en fuentes primarias (sitio de la empresa, presentaciones ante reguladores) y medios serios.
    Ninguna cifra sin fuente consultada hoy o sin cálculo propio (y se rotula «cálculo propio»).
    Si dos fuentes se contradicen, no usar el dato.
-3. **Escribir el spec** (`trabajo/spec.json`) copiando la forma de `ejemplos/coca-cola.json` o `ejemplos/apple.json`:
+3. **Escribir el spec** (`trabajo/spec.json`) copiando la forma de `ejemplos/coca-cola.json`, `ejemplos/apple.json` o
+   `ejemplos/netflix.json` (el más variado: dato, cartas, barras, venta, torta, cita y línea):
    25 a 32 escenas, unas 1.250 a 1.500 palabras (9 a 11 minutos). Español neutro, sin voseo, tono conversacional.
    Un gancho en la primera escena, una pregunta que se responde al final, y un repaso antes del cierre.
    Mientras se escribe: `python3 -I borrador.py trabajo/spec.json trabajo/wf` cuenta palabras y arma tiempos de mentira
@@ -39,7 +40,8 @@ Nunca tocar `main` ni la rama `shorts-kit` desde acá.
 8. **Miniatura**: copiar `miniaturas/coca-cola.html` o `miniaturas/apple.html`, cambiar textos y dibujo, y
    `python3 -I mini.py miniaturas/x.html x.png`. Texto de 3 a 5 palabras, una cifra gigante, un dibujo genérico.
    Mirarla antes de entregar: la cifra y el título tienen que terminar antes de los rayos amarillos (si la cifra tiene
-   6 letras, como `US$800`, bajarla a unos 290 px y correr `#rays` hacia la derecha).
+   6 letras, como `US$800`, bajarla a unos 290 px y correr `#rays` hacia la derecha; si además termina en una letra ancha,
+   como `US$50M`, 270 px y el dibujo desde `left:952px`: ver `miniaturas/netflix.html`).
 9. **Entregar** al usuario: video, miniatura, título (menos de 70 caracteres), descripción con fuentes y capítulos
    (tiempos `T0` de las escenas clave), y la leyenda «Contenido informativo. No es recomendación de inversión. Voz generada con IA.»
 10. **Registrar**: mover la empresa a `publicados` en `registro.json`, guardar el spec en `ejemplos/` y la miniatura en `miniaturas/`,
@@ -73,6 +75,30 @@ derecha (año o tema). Escenas de hasta ~330 caracteres dichos (el máximo usado
   pantalla y no decirlo, o decir «…dólares, con sesenta y seis centavos».
 - El oído ya entiende `%`, decimales, romanos, «$22 dólares» y los nombres escritos como `{mostrado|dicho}`.
 
+### Aprendido con Netflix (12/12/2026)
+- **Con su ortografía normal salen bien:** Netflix, Blockbuster, Reed Hastings, Randolph, John Antioco, House of Cards,
+  streaming, Paramount, Bend. «Warner Bros.» se dice bien, pero conviene decirlo sin el punto para que no corte la frase:
+  `{Warner Bros.,|Warner Bros,}`.
+- **Hubo que tocar:** «Dallas» sale «Dayas» y el oído escribe «días»: usar `{Dallas|Dalas}`. «Marc» suena bien, pero el oído
+  escribe «Mark» y la escena gasta sus seis tomas: usar `{Marc|Mark}`. Lo mismo con «Qwikster»: `{Qwikster|Quickster}`.
+  Siglas: `{DVD|devedé}`, `{CD|cedé}`. Regla general: si el aviso de una escena es solo una grafía distinta del mismo
+  sonido (marc -> mark), no es un error de la voz; se arregla con `{mostrado|como lo escribe el oído}`.
+- **Falso aviso corregido:** «7.700 tiendas» dicho «setecientas» daba 0.97 porque el oído escribe la cifra y la cuenta
+  sale en masculino («setecientos»). `largo_audio.py` ya iguala -cientas/-cientos; no hace falta cambiar la frase.
+- **`--solo` vuelve a escuchar TODAS las escenas** (unos 10 minutos con 32), no solo las que rehace. Juntar todos los
+  arreglos en una sola pasada. Y al volver a escuchar una toma que ya estaba en 1.000 el oído puede dudar con un nombre
+  («Hastings» -> «High Stings»): antes de rehacerla, `python3 -I oir.py trabajo/w/lineas/l17.wav` la transcribe dos veces;
+  si una de las dos sale bien, la toma sirve.
+- **No correr `hojas.py` ni `nombres.py` mientras se genera la voz:** con 2 núcleos se frenan entre sí. Mirar lo visual con
+  `borrador.py` antes de lanzar la voz, o esperar a que termine. Tiempos reales de esta corrida (2 núcleos): voz, 20 minutos
+  las 32 escenas; filmar los 10 minutos de video, unos 27 minutos entre los dos procesos (11 cuadros por segundo).
+- **Investigación:** los informes ante la SEC y las cartas a accionistas se abren bien y traen casi todo (ventas, pérdidas,
+  suscriptores, tiendas). Varios medios (Variety, Deadline, CNBC, CNN) rechazaron la lectura automática: buscar la misma
+  noticia en AP/PBS, Engadget o Fortune. Cuando una página larga llega cortada, el resumen automático del final puede
+  estar mal: pedir siempre la cita textual y desconfiar de lo que no la trae.
+- **Cuando la historia tiene dos versiones** (la reunión con Blockbuster): contar solo lo que repiten todas las fuentes
+  (año, ciudad, cifra, que no hubo compra), atribuir el resto («según los fundadores») y mostrar la otra versión en una `cita`.
+
 ## Tipos de escena generales (usar sobre todo estos)
 - `cartas`: `kicker`, `head` (opcional), `cards: [{ic, big, label, col}]` (2 a 5). Pies `c0`, `c1`... Etiquetas de hasta 3 renglones.
 - `dato`: `kicker`, `big` (texto) o `num` (cuenta desde 0, con `pre`/`suf`), `unit`, `sub`, `chips` (lista), `ic`, `artW/artX/artY`. Pies `big`, `sub`, `art`, `chip0`...
@@ -93,18 +119,25 @@ derecha (año o tema). Escenas de hasta ~330 caracteres dichos (el máximo usado
 Tipos hechos para Coca-Cola que se pueden reutilizar si la historia lo pide (ver el ejemplo): `contrato` (con `priceSize`
 si el precio tiene más de 5 letras: 300 para «USD 800»), `origen`, `compra`, `propuesta`, `red`, `hoy` y `venta`.
 `venta` (una barra invisible contra otra que llena la pantalla) ahora funciona sin `flow`: admite `kicker`, `mult` (texto del
-multiplicador, p. ej. «×625 MILLONES»), `stamp` + pie `sello` (cartel que cae al final) y `noteY`.
+multiplicador, p. ej. «×625 MILLONES»), `stamp` + pie `sello` (cartel que cae al final) y `noteY` (poner 848 si la cifra de
+abajo es larga, como «USD 250.000.000.000»: con el valor por defecto la nota la pisa).
+`contrato` admite `seal` (texto del sello del documento, p. ej. «NO», en vez del año) y el pie `sello` para que caiga
+cuando la voz lo dice. Con un precio de 8 letras («USD 50 M»), `priceSize` 250.
 
 ## Dibujos disponibles (`ic`)
 shop, coin, bill, factory, truck, globe, bag, person, crate, pen, ticket, bottle, helmet, phone, vending, medal, hourglass,
 vault, glass, flask, spark, squig, plus, ring, garage, house, computer, board, smartphone, headphones, chart, down, doc,
-gavel, buoy, door, calendar, scale, mouse, tv, sign.
-`person` acepta color (`col`), `calendar` y `sign` aceptan un texto en `col` (por defecto «90» y «CERRADO»; sirve para
-mostrar un día «12» o un año «1985»).
+gavel, buoy, door, calendar, scale, mouse, tv, sign, disc, mail, stamp, play, popcorn, clapper, vhs, tower, mailbox.
+`person` acepta color (`col`), `calendar`, `sign` y `stamp` aceptan un texto en `col` (por defecto «90», «CERRADO» y «32¢»;
+sirve para mostrar un día «12», un año «1985» o un cartel «NO»).
+Los de Netflix (12/12/2026): `disc` (un disco), `mail` (un disco que asoma de un sobre ámbar: nunca rojo, que es el color
+del sobre de la marca), `stamp` (estampilla), `play` (pantalla con botón de reproducir), `popcorn`, `clapper` (claqueta),
+`vhs` (casete de video), `tower` (edificio de oficinas) y `mailbox` (buzón).
 Para uno nuevo, agregarlo en `engine.html` dentro de `ART` (SVG 200x200, trazo crema de 8 px, rellenos planos con los
 colores de la marca) y probarlo con `hojas.py`.
 
 ## Archivos
 `largo_audio.py` voz, control por transcripción y tiempos · `largo.py` armar, cuadros, filmar, cerrar · `engine.html` el motor ·
 `borrador.py` tiempos de mentira para revisar lo visual · `hojas.py` cuadros de control en hojas de 6 ·
-`nombres.py` cómo escribir un nombre extranjero · `mini.py` miniatura · `registro.json` lo publicado y lo que sigue.
+`nombres.py` cómo escribir un nombre extranjero · `oir.py` volver a escuchar una toma sin rehacerla · `mini.py` miniatura ·
+`registro.json` lo publicado y lo que sigue.
