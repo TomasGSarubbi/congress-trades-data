@@ -230,5 +230,21 @@
    "https://earthquakes.bgs.ac.uk/news/EQ_increase.html",
    "https://www.enter.co/colombia/google-revela-que-buscaron-los-colombianos-en-2026-estas-fueron-las-tendencias-del-ano/"
   ]
+ },
+ {
+  "fecha": "2026-12-13",
+  "serie": "¿DE DÓNDE VIENE?",
+  "tema": "febrero-28-dias",
+  "pregunta": "¿Por qué febrero tiene 28 días?",
+  "origen": "reserva (¿DE DÓNDE VIENE?, domingo). RSS de tendencias bloqueado desde la sesión (403). En Año en Búsquedas 2026 (España, blog oficial de Google) estaba «por qué Francisco es Paco», pero se descartó por falta de fuentes serias que coincidan; las listas de AR, MX y CL eran de salud, noticias o jerga",
+  "titulo": "¿Por qué febrero tiene 28 días?",
+  "cifra": "28",
+  "miniatura": "FEBRERO TIENE · 28 DÍAS · ¿MALA SUERTE? · calendario + pregunta · verde",
+  "spec": "publicados/2026-12-13_febrero-28-dias.json",
+  "fuentes": [
+   "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00548-Why-is-February-shorter-than-other-months.html",
+   "https://www.ucl.ac.uk/engage/case-studies/2021/mar/why-did-we-decide-give-february-just-28-days-when-lots-other-months-have-31-days",
+   "https://www.skyatnightmagazine.com/space-science/why-does-february-have-28-days"
+  ]
  }
 ]

@@ -1,0 +1,50 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿DE DÓNDE VIENE?",
+ "voice": {"name": "M1", "speed": 1.1},
+ "scenes": [
+  {"type": "stat", "lines": [
+    {"tts": "¿Sabías que el primer calendario de Roma no tenía ni enero ni febrero?",
+     "caps": ["¿Sabías que el primer", "calendario de *Roma*", "no tenía ni *enero* ni *febrero?*"],
+     "gap": 0.25}]},
+  {"type": "question", "lines": [
+    {"tts": "Entonces, ¿por qué febrero tiene solo veintiocho días?",
+     "caps": ["Entonces, ¿por qué febrero", ["tiene solo *28 días?*", "tiene solo veintiocho días?"]],
+     "gap": 0.25}]},
+  {"type": "equation", "lines": [
+    {"tts": "Por una superstición: los romanos creían que los números pares traían mala suerte.",
+     "caps": ["Por una *superstición:*", "los romanos creían que", "los números *pares*", "traían mala suerte."],
+     "gap": 0.35}]},
+  {"type": "columns", "lines": [
+    {"tts": "Al principio, el año tenía diez meses y trescientos cuatro días.",
+     "caps": ["Al principio, el año tenía", ["*10 meses* y *304 días.*", "diez meses y trescientos cuatro días."]],
+     "gap": 0.2},
+    {"tts": "El invierno ni siquiera se contaba.",
+     "caps": ["El *invierno* ni siquiera se contaba."],
+     "gap": 0.3}]},
+  {"type": "steps", "lines": [
+    {"tts": "Después, el rey Numa sumó enero y febrero, y el año pasó a trescientos cincuenta y cinco días.",
+     "caps": ["Después, el rey *Numa*", "sumó enero y febrero,", "y el año pasó a", ["*355 días.*", "trescientos cincuenta y cinco días."]],
+     "gap": 0.3}]},
+  {"type": "bars", "lines": [
+    {"tts": "Pero doce meses impares siempre suman un número par, y trescientos cincuenta y cinco es impar.",
+     "caps": ["Pero *12 meses impares*", "siempre suman un número *par,*", ["y *355* es impar.", "y trescientos cincuenta y cinco es impar."]],
+     "gap": 0.2},
+    {"tts": "Un mes tenía que ser par.",
+     "caps": ["Un mes tenía que ser *par.*"],
+     "gap": 0.3}]},
+  {"type": "stat", "lines": [
+    {"tts": "Le tocó a febrero, el mes de los ritos de purificación: veintiocho días.",
+     "caps": ["Le tocó a *febrero,*", "el mes de los ritos", ["de purificación: *28 días.*", "de purificación: veintiocho días."]],
+     "gap": 0.4}]},
+  {"type": "outro", "brandLines": ["PREGUNTA", "CLAVE"], "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: Observatorio de Hong Kong y University College London. Cálculo propio. Voz generada con IA.",
+   "lines": [
+    {"tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": ["Lo que todos buscan,", "explicado simple.", "Síguenos en", "*Pregunta Clave.*"],
+     "gap": 0.3}]}
+ ],
+ "miniatura": {"etiqueta": "EL CALENDARIO", "arriba": "FEBRERO TIENE", "cifra": "28", "sufijo": "DÍAS",
+   "pregunta": "¿MALA SUERTE?", "dibujo": "calendario", "dibujo2": "pregunta", "fondo": "verde",
+   "titulo": "¿Por qué febrero tiene 28 días?"}
+}
