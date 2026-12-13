@@ -1,0 +1,500 @@
+{
+ "titulo": "¿Cómo disimular que alguien te gusta?",
+ "musica": "monkeys",
+ "tomas": [
+  {
+   "hasta": "c4",
+   "escenario": "calle",
+   "titulo": "LA PRIMERA CITA",
+   "zoom": 1.1,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 400,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "duda"
+      ],
+      [
+       "c2",
+       "pensar",
+       "duda"
+      ],
+      [
+       "c3+0.3",
+       "pensar",
+       "nervioso"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0,
+      "hasta": "c2"
+     }
+    },
+    {
+     "quien": "nico",
+     "x": 860,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c1+0.4",
+       "saludar",
+       "feliz"
+      ],
+      [
+       "c3",
+       "parado",
+       "esperanza"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c0+0.6",
+     "dur": 1.6
+    },
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c3+0.3",
+     "dur": 1.0,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c0+0.6",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c7",
+   "escenario": "living",
+   "titulo": "EL PLAN",
+   "zoom": 1.3,
+   "foco": 560,
+   "sin": [
+    "sillon"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 560,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "pensar",
+       "duda"
+      ],
+      [
+       "c4+0.5",
+       "senalar",
+       "orgullo"
+      ],
+      [
+       "c5+0.3",
+       "brazos_cruzados",
+       "aburrido"
+      ],
+      [
+       "c6+0.3",
+       "celular",
+       "aburrido"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": "c6+0.3"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "idea",
+     "sobre": "sofi",
+     "t": "c4+0.2",
+     "dur": 1.2
+    },
+    {
+     "que": "mensaje_ok",
+     "sobre": "sofi",
+     "t": "c6+0.6",
+     "dur": 1.4,
+     "dx": 120
+    }
+   ],
+   "sonidos": [
+    [
+     "c4+0.2",
+     "bing"
+    ],
+    [
+     "c6+0.6",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c10",
+   "escenario": "calle",
+   "titulo": "15 MINUTOS ANTES",
+   "zoom": 1.2,
+   "foco": 560,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 560,
+     "mira": 1,
+     "corre": true,
+     "mueve": [
+      [
+       0,
+       360
+      ],
+      [
+       1.0,
+       560
+      ]
+     ],
+     "estados": [
+      [
+       0,
+       "sostener",
+       "esperanza"
+      ],
+      [
+       "c8+0.4",
+       "sostener",
+       "nervioso"
+      ],
+      [
+       "c9+0.3",
+       "ofrecer",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "flores",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c8+0.4",
+     "dur": 0.9,
+     "tam": 0.6
+    },
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c9+0.5",
+     "dur": 1.4,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     0.1,
+     "swish"
+    ],
+    [
+     "c9+0.5",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c13",
+   "escenario": "comedor",
+   "titulo": "LA CENA",
+   "zoom": 1.0,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "silla_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_brazos_cruzados",
+       "neutro"
+      ],
+      [
+       "c11+0.3",
+       "sentado_mesa",
+       "risa"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "en": "silla_der",
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sentado_mesa",
+       "feliz"
+      ],
+      [
+       "c10+0.6",
+       "sentado_mesa",
+       "orgullo"
+      ],
+      [
+       "c12",
+       "sentado_mesa",
+       "sorpresa"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "nota",
+     "sobre": "nico",
+     "t": "c10+0.4",
+     "dur": 1.2,
+     "tam": 0.7
+    },
+    {
+     "que": "brillo",
+     "sobre": "sofi",
+     "t": "c11+0.4",
+     "dur": 1.0,
+     "tam": 0.7
+    },
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c12+0.2",
+     "dur": 1.2,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c11+0.3",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c17",
+   "escenario": "living",
+   "noche": true,
+   "titulo": "ESA NOCHE",
+   "zoom": 1.15,
+   "foco": 520,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_celular",
+       "aburrido"
+      ],
+      [
+       "c15",
+       "sentado_celular",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "mensaje_ok",
+     "sobre": "sofi",
+     "t": "c14+0.3",
+     "dur": 1.3,
+     "dx": 120
+    },
+    {
+     "que": "corazon",
+     "x": 560,
+     "y": 800,
+     "t": "c15+0.6",
+     "dur": 1.6,
+     "tam": 0.6
+    },
+    {
+     "que": "corazon",
+     "x": 700,
+     "y": 800,
+     "t": "c16",
+     "dur": 1.4,
+     "tam": 0.7
+    },
+    {
+     "que": "corazon",
+     "x": 820,
+     "y": 840,
+     "t": "c16+0.3",
+     "dur": 1.1,
+     "tam": 0.6
+    },
+    {
+     "que": "corazon",
+     "x": 640,
+     "y": 800,
+     "t": "c16+0.6",
+     "dur": 0.9,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c14+0.3",
+     "pop"
+    ],
+    [
+     "c16",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "escenario": "dormitorio",
+   "noche": true,
+   "titulo": "MIENTRAS TANTO",
+   "zoom": 1.1,
+   "foco": 700,
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 960,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "sorpresa"
+      ],
+      [
+       "c17+0.3",
+       "celular",
+       "enamorado"
+      ],
+      [
+       "c18+0.5",
+       "manos_cara",
+       "risa"
+      ],
+      [
+       "c20",
+       "saludar_frente",
+       "feliz"
+      ],
+      [
+       "c21+0.6",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c22+0.8",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0,
+      "hasta": "c18+0.5"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c17+0.3",
+     "dur": 1.4
+    },
+    {
+     "que": "escribiendo",
+     "sobre": "nico",
+     "t": "c18+0.6",
+     "dur": 1.4,
+     "dx": -130
+    },
+    {
+     "que": "corazon",
+     "x": 700,
+     "y": 800,
+     "t": "c19+0.3",
+     "dur": 1.4,
+     "tam": 0.6
+    },
+    {
+     "que": "corazon",
+     "x": 900,
+     "y": 760,
+     "t": "c19+0.5",
+     "dur": 1.4,
+     "tam": 0.6
+    },
+    {
+     "que": "brillo",
+     "x": 840,
+     "y": 800,
+     "t": "c21+0.6",
+     "dur": 1.4,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c17+0.3",
+     "pop"
+    ],
+    [
+     "c21+0.6",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "¿SE NOTA",
+  "grande": "QUE TE GUSTA?",
+  "pregunta": "¿Y A TI?",
+  "fondo": "verde",
+  "nico": [
+   "parado",
+   "sorpresa"
+  ],
+  "sofi": [
+   "ofrecer",
+   "enamorado",
+   "flores"
+  ],
+  "efecto": "corazon"
+ }
+}
