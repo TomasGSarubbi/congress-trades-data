@@ -1,0 +1,1003 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "COMPARACIÓN",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "ACCIONES VS. BONOS",
+  "cifra": "63",
+  "sufijo": "A 35",
+  "abajo": "AÑOS GANADOS",
+  "pregunta": "¿A 20 AÑOS?",
+  "dibujo": {
+   "svg": "<ellipse cx=\"100\" cy=\"192\" rx=\"64\" ry=\"7\" fill=\"rgba(8,10,32,.35)\"/><rect x=\"58\" y=\"164\" width=\"84\" height=\"22\" rx=\"9\" fill=\"#8792B8\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><rect x=\"89\" y=\"44\" width=\"22\" height=\"126\" rx=\"8\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><path d=\"M32 62 L4 122 M32 62 L60 122 M168 38 L140 98 M168 38 L196 98\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linecap=\"round\"/><g transform=\"rotate(-10 100 50)\"><rect x=\"20\" y=\"39\" width=\"160\" height=\"22\" rx=\"11\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"8\"/></g><circle cx=\"100\" cy=\"50\" r=\"17\" fill=\"#FF6A3D\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><path d=\"M2 122 H62 C62 154 2 154 2 122 Z\" fill=\"#35E0A1\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M138 98 H198 C198 130 138 130 138 98 Z\" fill=\"#4DA3FF\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linejoin=\"round\"/>"
+  },
+  "fondo": "azul",
+  "titulo": "Acciones 63, bonos 35 en EE. UU.: año por año desde 1928"
+ },
+ "datos": {
+  "nota": "Estados Unidos, años calendario 1928–2025 (98 años). «Acciones» = S&P 500 con dividendos; «bonos» = bono del Tesoro de EE. UU. a 10 años. Rendimientos nominales, sin impuestos ni costos. «Ganar» un año o un período = rendir más que el otro.",
+  "fuente": "Aswath Damodaran (NYU Stern), «Historical Returns on Stocks, Bonds and Bills», tabla anual hasta 2025 (página fechada «January 2026», «Updated: January 5, 2026»).",
+  "anios": [
+   1928,
+   2025
+  ],
+  "acciones_pct": [
+   43.81,
+   -8.3,
+   -25.12,
+   -43.84,
+   -8.64,
+   49.98,
+   -1.19,
+   46.74,
+   31.94,
+   -35.34,
+   29.28,
+   -1.1,
+   -10.67,
+   -12.77,
+   19.17,
+   25.06,
+   19.03,
+   35.82,
+   -8.43,
+   5.2,
+   5.7,
+   18.3,
+   30.81,
+   23.68,
+   18.15,
+   -1.21,
+   52.56,
+   32.6,
+   7.44,
+   -10.46,
+   43.72,
+   12.06,
+   0.34,
+   26.64,
+   -8.81,
+   22.61,
+   16.42,
+   12.4,
+   -9.97,
+   23.8,
+   10.81,
+   -8.24,
+   3.56,
+   14.22,
+   18.76,
+   -14.31,
+   -25.9,
+   37.0,
+   23.83,
+   -6.98,
+   6.51,
+   18.52,
+   31.74,
+   -4.7,
+   20.42,
+   22.34,
+   6.15,
+   31.24,
+   18.49,
+   5.81,
+   16.54,
+   31.48,
+   -3.06,
+   30.23,
+   7.49,
+   9.97,
+   1.33,
+   37.2,
+   22.68,
+   33.1,
+   28.34,
+   20.89,
+   -9.03,
+   -11.85,
+   -21.97,
+   28.36,
+   10.74,
+   4.83,
+   15.61,
+   5.48,
+   -36.55,
+   25.94,
+   14.82,
+   2.1,
+   15.89,
+   32.15,
+   13.52,
+   1.38,
+   11.77,
+   21.61,
+   -4.23,
+   31.21,
+   18.02,
+   28.47,
+   -18.04,
+   26.06,
+   24.88,
+   17.78
+  ],
+  "bonos_pct": [
+   0.84,
+   4.2,
+   4.54,
+   -2.56,
+   8.79,
+   1.86,
+   7.96,
+   4.47,
+   5.02,
+   1.38,
+   4.21,
+   4.41,
+   5.4,
+   -2.02,
+   2.29,
+   2.49,
+   2.58,
+   3.8,
+   3.13,
+   0.92,
+   1.95,
+   4.66,
+   0.43,
+   -0.3,
+   2.27,
+   4.14,
+   3.29,
+   -1.34,
+   -2.26,
+   6.8,
+   -2.1,
+   -2.65,
+   11.64,
+   2.06,
+   5.69,
+   1.68,
+   3.73,
+   0.72,
+   2.91,
+   -1.58,
+   3.27,
+   -5.01,
+   16.75,
+   9.79,
+   2.82,
+   3.66,
+   1.99,
+   3.61,
+   15.98,
+   1.29,
+   -0.78,
+   0.67,
+   -2.99,
+   8.2,
+   32.81,
+   3.2,
+   13.73,
+   25.71,
+   24.28,
+   -4.96,
+   8.22,
+   17.69,
+   6.24,
+   15.0,
+   9.36,
+   14.21,
+   -8.04,
+   23.48,
+   1.43,
+   9.94,
+   14.92,
+   -8.25,
+   16.66,
+   5.57,
+   15.12,
+   0.38,
+   4.49,
+   2.87,
+   1.96,
+   10.21,
+   20.1,
+   -11.12,
+   8.46,
+   16.04,
+   2.97,
+   -9.1,
+   10.75,
+   1.28,
+   0.69,
+   2.8,
+   -0.02,
+   9.64,
+   11.33,
+   -4.42,
+   -17.83,
+   3.88,
+   -1.64,
+   7.8
+  ],
+  "marcador_anual": {
+   "acciones": 63,
+   "bonos": 35,
+   "anios": 98
+  },
+  "anios_bonos": [
+   1929,
+   1930,
+   1931,
+   1932,
+   1934,
+   1937,
+   1939,
+   1940,
+   1941,
+   1946,
+   1953,
+   1957,
+   1960,
+   1962,
+   1966,
+   1969,
+   1970,
+   1973,
+   1974,
+   1977,
+   1981,
+   1982,
+   1984,
+   1986,
+   1990,
+   1992,
+   1993,
+   2000,
+   2001,
+   2002,
+   2007,
+   2008,
+   2011,
+   2018,
+   2022
+  ],
+  "acciones_en_rojo": {
+   "anios": [
+    1929,
+    1930,
+    1931,
+    1932,
+    1934,
+    1937,
+    1939,
+    1940,
+    1941,
+    1946,
+    1953,
+    1957,
+    1962,
+    1966,
+    1969,
+    1973,
+    1974,
+    1977,
+    1981,
+    1990,
+    2000,
+    2001,
+    2002,
+    2008,
+    2018,
+    2022
+   ],
+   "cuantos": 26,
+   "ganados_por_bonos": 26,
+   "bonos_ganan_con_acciones_en_positivo": [
+    1960,
+    1970,
+    1982,
+    1984,
+    1986,
+    1992,
+    1993,
+    2007,
+    2011
+   ]
+  },
+  "periodos": {
+   "1": {
+    "total": 98,
+    "acciones": 63,
+    "bonos": 35
+   },
+   "10": {
+    "total": 89,
+    "acciones": 76,
+    "bonos": 13
+   },
+   "20": {
+    "total": 79,
+    "acciones": 78,
+    "bonos": 1,
+    "excepcion": "1929-1948",
+    "casi_empate": "1989-2008: acciones 8,36% anual, bonos 8,33% anual"
+   }
+  },
+  "excepcion_1929_1948": {
+   "usd100": [
+    [
+     1928,
+     100.0,
+     100.0
+    ],
+    [
+     1929,
+     91.7,
+     104.2
+    ],
+    [
+     1930,
+     68.7,
+     108.9
+    ],
+    [
+     1931,
+     38.6,
+     106.1
+    ],
+    [
+     1932,
+     35.2,
+     115.5
+    ],
+    [
+     1933,
+     52.8,
+     117.6
+    ],
+    [
+     1934,
+     52.2,
+     127.0
+    ],
+    [
+     1935,
+     76.6,
+     132.7
+    ],
+    [
+     1936,
+     101.1,
+     139.3
+    ],
+    [
+     1937,
+     65.4,
+     141.2
+    ],
+    [
+     1938,
+     84.5,
+     147.2
+    ],
+    [
+     1939,
+     83.6,
+     153.7
+    ],
+    [
+     1940,
+     74.7,
+     162.0
+    ],
+    [
+     1941,
+     65.1,
+     158.7
+    ],
+    [
+     1942,
+     77.6,
+     162.3
+    ],
+    [
+     1943,
+     97.0,
+     166.4
+    ],
+    [
+     1944,
+     115.5,
+     170.7
+    ],
+    [
+     1945,
+     156.9,
+     177.2
+    ],
+    [
+     1946,
+     143.7,
+     182.7
+    ],
+    [
+     1947,
+     151.1,
+     184.4
+    ],
+    [
+     1948,
+     159.8,
+     188.0
+    ]
+   ],
+   "acciones": "+59,8%",
+   "bonos": "+88,0%"
+  },
+  "peor_anio": {
+   "acciones": [
+    1931,
+    -43.84
+   ],
+   "bonos": [
+    2022,
+    -17.83
+   ]
+  },
+  "anual_compuesto_1928_2025": {
+   "acciones": 10.02,
+   "bonos": 4.54
+  },
+  "aviso_fuente": "En la página de la fuente, la fila 2025 del bono no cierra consigo misma: el rendimiento dice 7,80% y los valores acumulados (7.159,45 → 7.752,88) implican 8,29%. Ninguna cifra del video cambia: la tasa anual compuesta de los bonos da 4,53% o 4,54% («4,5%»).",
+  "cuenta": "Cálculo propio con código sobre los rendimientos anuales publicados (dos lecturas de la tabla, coincidentes): año por año, 63 a 35; períodos móviles de 10 años, 76 a 13 (89 períodos); de 20 años, 78 a 1 (79 períodos); tasa anual compuesta con los valores acumulados publicados (USD 100 de 1928 → 1.157.598,95 y 7.752,88)."
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "AÑOS GANADOS · EE. UU. · 1928–2025",
+   "text": "63 A 35",
+   "color": "amber",
+   "label": "ACCIONES VS. BONOS, AÑO POR AÑO",
+   "dots": {
+    "count": 98,
+    "cols": 20,
+    "color": "amber",
+    "cue": 1,
+    "dur": 3.0,
+    "label": "Cada cuadro es un año: 1928 → 2025"
+   },
+   "pantalla": {
+    "rotulo": [
+     "EE. UU.",
+     "AÑOS GANADOS · 1928–2025"
+    ],
+    "marcador": [
+     "ACCIONES",
+     "63",
+     "BONOS",
+     "35"
+    ],
+    "grilla": [
+     "98 cuadros (20 por fila), uno por año, del color del que rindió más: 63 amarillos (acciones) y 35 celestes (bonos)",
+     "Cada cuadro, un año: gana el que rindió más."
+    ],
+    "pie": "S&P 500 con dividendos vs. Tesoro a 10 años. Fuente: A. Damodaran (NYU Stern)."
+   },
+   "lines": [
+    {
+     "tts": "Sesenta y tres a treinta y cinco: acciones contra bonos en Estados Unidos, año por año desde mil novecientos veintiocho.",
+     "caps": [
+      [
+       "*63 a 35:*",
+       "Sesenta y tres a treinta y cinco:"
+      ],
+      "acciones contra bonos",
+      "en Estados Unidos,",
+      [
+       "año por año desde *1928.*",
+       "año por año desde mil novecientos veintiocho."
+      ]
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "LOS 35 AÑOS DE LOS BONOS",
+   "center": {
+    "big": "35",
+    "small": "AÑOS"
+   },
+   "parts": [
+    {
+     "label": "Acciones en rojo",
+     "value": 26,
+     "color": "coral",
+     "cue": 2
+    },
+    {
+     "label": "Acciones en positivo",
+     "value": 9,
+     "color": "soft",
+     "cue": 3
+    }
+   ],
+   "pantalla": {
+    "texto": [
+     "LOS BONOS RINDIERON MÁS",
+     "SIEMPRE QUE LAS ACCIONES",
+     "CERRARON EN ROJO"
+    ],
+    "cifra": [
+     "26",
+     "AÑOS",
+     "DE 98"
+    ],
+    "grilla": "la misma grilla: los 63 años de las acciones se apagan y los 26 años en que las acciones rindieron menos de cero pasan a rojo con borde celeste (los 26 son años en que los bonos rindieron más); quedan 9 celestes",
+    "pie": "En 5 de ellos, los bonos también perdieron."
+   },
+   "lines": [
+    {
+     "tts": "Los bonos rindieron más siempre que las acciones cerraron en rojo: veintiséis años.",
+     "caps": [
+      "Los bonos rindieron más",
+      "siempre que las acciones",
+      "cerraron *en rojo:*",
+      [
+       "*26 años.*",
+       "veintiséis años."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "EL MARCADOR SEGÚN EL PLAZO",
+   "max": 100,
+   "cues": [
+    0,
+    1,
+    3
+   ],
+   "rows": [
+    {
+     "label": "1 año",
+     "sub": "98 años",
+     "value": 64.3,
+     "display": "63 A 35",
+     "color": "soft"
+    },
+    {
+     "label": "10 años",
+     "sub": "89 períodos",
+     "value": 85.4,
+     "display": "76 A 13",
+     "color": "soft"
+    },
+    {
+     "label": "20 años",
+     "sub": "79 períodos",
+     "value": 98.7,
+     "display": "78 A 1",
+     "color": "amber"
+    }
+   ],
+   "pantalla": {
+    "titulo": "EL MARCADOR SEGÚN EL PLAZO",
+    "filas": [
+     "98 PERÍODOS DE 1 AÑO · 63 A 35",
+     "89 PERÍODOS DE 10 AÑOS · 76 A 13",
+     "79 PERÍODOS DE 20 AÑOS · 78 A 1"
+    ],
+    "barras": "cada fila, una barra partida en amarillo (acciones) y celeste (bonos): 63/98, 76/89 y 78/79",
+    "pie": "Períodos de 10 y 20 años: se superponen. Fuente: A. Damodaran (NYU Stern)."
+   },
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Con plazos largos, el marcador cambia: en períodos de veinte años, setenta y ocho a uno.",
+     "caps": [
+      "Con plazos largos,",
+      "el marcador cambia:",
+      [
+       "en períodos de *20 años,*",
+       "en períodos de veinte años,"
+      ],
+      [
+       "*78 a 1.*",
+       "setenta y ocho a uno."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "title": "LA EXCEPCIÓN: 1929–1948",
+   "hero": {
+    "text": "1929",
+    "sub": "ANTES DEL CRAC",
+    "color": "coral"
+   },
+   "series": [
+    {
+     "name": "BONOS",
+     "color": "amber",
+     "values": [
+      100.0,
+      104.2,
+      108.9,
+      106.1,
+      115.5,
+      117.6,
+      127.0,
+      132.7,
+      139.3,
+      141.2,
+      147.2,
+      153.7,
+      162.0,
+      158.7,
+      162.3,
+      166.4,
+      170.7,
+      177.2,
+      182.7,
+      184.4,
+      188.0
+     ],
+     "end": "+88%"
+    },
+    {
+     "name": "ACCIONES",
+     "color": "soft",
+     "values": [
+      100.0,
+      91.7,
+      68.7,
+      38.6,
+      35.2,
+      52.8,
+      52.2,
+      76.6,
+      101.1,
+      65.4,
+      84.5,
+      83.6,
+      74.7,
+      65.1,
+      77.6,
+      97.0,
+      115.5,
+      156.9,
+      143.7,
+      151.1,
+      159.8
+     ],
+     "end": "+60%"
+    }
+   ],
+   "yMin": 0,
+   "yMax": 200,
+   "xTicks": [
+    {
+     "i": 0,
+     "label": "1929"
+    },
+    {
+     "i": 20,
+     "label": "1948"
+    }
+   ],
+   "pantalla": {
+    "titulo": "LA EXCEPCIÓN",
+    "lineas": [
+     "BONOS +88%",
+     "ACCIONES +60%"
+    ],
+    "marcas": [
+     "USD 100",
+     "CRAC DE 1929",
+     "1929",
+     "20 AÑOS",
+     "1948"
+    ],
+    "pie": "USD 100 invertidos al inicio de 1929. Otro período, 1989–2008: casi empate."
+   },
+   "lines": [
+    {
+     "tts": "La excepción: quien empezó en mil novecientos veintinueve, antes del crac.",
+     "caps": [
+      "*La excepción:*",
+      [
+       "quien empezó en *1929,*",
+       "quien empezó en mil novecientos veintinueve,"
+      ],
+      "antes del crac."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "EL PEOR AÑO DE CADA UNO",
+   "max": 43.84,
+   "cues": [
+    2,
+    3
+   ],
+   "cols": [
+    {
+     "label": "ACCIONES",
+     "sub": "1931",
+     "value": 43.84,
+     "display": "−43,8%",
+     "color": "coral",
+     "hl": true
+    },
+    {
+     "label": "BONOS",
+     "sub": "2022",
+     "value": 17.83,
+     "display": "−17,8%",
+     "color": "amber"
+    }
+   ],
+   "pantalla": {
+    "titulo": "EL PEOR AÑO DE CADA UNO",
+    "columnas": [
+     "ACCIONES · 1931 · −43,8%",
+     "BONOS · 2022 · −17,8%"
+    ],
+    "pie": "Peor año calendario entre 1928 y 2025. Fuente: A. Damodaran (NYU Stern)."
+   },
+   "lines": [
+    {
+     "tts": "El costo: en su peor año, las acciones cayeron casi cuarenta y cuatro por ciento; los bonos, casi dieciocho.",
+     "caps": [
+      "El costo: en su peor año,",
+      "las acciones cayeron",
+      [
+       "casi *44%;*",
+       "casi cuarenta y cuatro por ciento;"
+      ],
+      [
+       "los bonos, casi *18%.*",
+       "los bonos, casi dieciocho."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "1928–2025 · POR AÑO",
+   "left": "MÁS RENDIMIENTO",
+   "op": "+",
+   "right": "MÁS GOLPES",
+   "pantalla": {
+    "titulo": "EN 98 AÑOS · 1928–2025",
+    "tarjetas": [
+     "ACCIONES · 10,0% · POR AÑO · PEOR AÑO −43,8%",
+     "BONOS · 4,5% · POR AÑO · PEOR AÑO −17,8%"
+    ],
+    "pie": "Antes de inflación, impuestos y costos. El pasado no garantiza resultados futuros."
+   },
+   "cta": "seguir",
+   "ctaCue": 2,
+   "lines": [
+    {
+     "tts": "Más rendimiento, pero con golpes más fuertes.",
+     "caps": [
+      "*Más rendimiento,*",
+      "pero con golpes",
+      "más fuertes."
+     ],
+     "gap": 1.8
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuente: A. Damodaran (NYU Stern), 1928 a 2025. Marcadores: cálculo propio. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "hyperframes": {
+  "escenas": "publicados/2026-12-13_acciones-vs-bonos-63-a-35/",
+  "nota": "Gráficos hechos con HyperFrames: escenas.html y escenas.js de esa carpeta, armados con hf/armar.py. Los tiempos de escenas.js son los de la toma de voz de este video; si se vuelve a generar la voz (cada toma dura distinto) hay que reajustarlos a los nuevos tiempos.txt. Todas las cifras de pantalla salen del bloque «datos» (la grilla de 98 años, las barras y la línea de 1929–1948 se calcularon con código a partir de «acciones_pct» y «bonos_pct»). Colores: acciones en amarillo, bonos en celeste, años en rojo de las acciones en naranja. Los campos de cada escena fuera de «pantalla» y «lines» (type, kicker, rows, series…) describen la misma escena para el motor anterior, por si hiciera falta rehacerlo con él.",
+  "toma": {
+   "total": 38.81,
+   "escenas": [
+    [
+     0.0,
+     7.5
+    ],
+    [
+     7.5,
+     12.766666666666667
+    ],
+    [
+     12.766666666666667,
+     18.566666666666666
+    ],
+    [
+     18.566666666666666,
+     23.366666666666667
+    ],
+    [
+     23.366666666666667,
+     30.533333333333335
+    ],
+    [
+     30.533333333333335,
+     34.5
+    ],
+    [
+     34.5,
+     38.833333333333336
+    ]
+   ],
+   "subtitulos": [
+    [
+     0.2,
+     2.254,
+     "*63 a 35:*"
+    ],
+    [
+     2.254,
+     3.36,
+     "acciones contra bonos"
+    ],
+    [
+     3.36,
+     4.518,
+     "en Estados Unidos,"
+    ],
+    [
+     4.518,
+     7.204,
+     "año por año desde *1928.*"
+    ],
+    [
+     7.604,
+     8.809,
+     "Los bonos rindieron más"
+    ],
+    [
+     8.809,
+     10.067,
+     "siempre que las acciones"
+    ],
+    [
+     10.067,
+     11.272,
+     "cerraron *en rojo:*"
+    ],
+    [
+     11.272,
+     12.425,
+     "*26 años.*"
+    ],
+    [
+     12.875,
+     13.986,
+     "Con plazos largos,"
+    ],
+    [
+     13.986,
+     15.248,
+     "el marcador cambia:"
+    ],
+    [
+     15.248,
+     16.813,
+     "en períodos de *20 años,*"
+    ],
+    [
+     16.813,
+     18.176,
+     "*78 a 1.*"
+    ],
+    [
+     18.676,
+     19.612,
+     "*La excepción:*"
+    ],
+    [
+     19.612,
+     21.976,
+     "quien empezó en *1929,*"
+    ],
+    [
+     21.976,
+     23.01,
+     "antes del crac."
+    ],
+    [
+     23.46,
+     25.141,
+     "El costo: en su peor año,"
+    ],
+    [
+     25.141,
+     26.3,
+     "las acciones cayeron"
+    ],
+    [
+     26.3,
+     28.27,
+     "casi *44%;*"
+    ],
+    [
+     28.27,
+     30.125,
+     "los bonos, casi *18%.*"
+    ],
+    [
+     30.625,
+     31.446,
+     "*Más rendimiento,*"
+    ],
+    [
+     31.446,
+     32.062,
+     "pero con golpes"
+    ],
+    [
+     32.062,
+     32.801,
+     "más fuertes."
+    ],
+    [
+     34.601,
+     35.272,
+     "El dinero,"
+    ],
+    [
+     35.272,
+     36.519,
+     "explicado con datos."
+    ],
+    [
+     36.519,
+     37.046,
+     "Síguenos en"
+    ],
+    [
+     37.046,
+     37.91,
+     "*Cifra Clave.*"
+    ]
+   ]
+  }
+ }
+}
