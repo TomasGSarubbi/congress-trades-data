@@ -1,0 +1,68 @@
+{
+ "brand": "DOS PALITOS",
+ "series": "¿QUÉ ES…?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.05
+ },
+ "scenes": [
+  {
+   "type": "episodio",
+   "lines": [
+    {
+     "tts": "Mucha gente le pregunta a Google qué es el amor.",
+     "caps": [
+      "Mucha gente le pregunta",
+      "a Google qué es el amor."
+     ]
+    },
+    {
+     "tts": "Nico pensaba que el amor eran flores, anillos y cenas con velas.",
+     "caps": [
+      "Nico pensaba que el amor",
+      "eran flores, anillos",
+      "y cenas con velas."
+     ]
+    },
+    {
+     "tts": "Hasta que un lunes cualquiera, Sofi le dio el control remoto.",
+     "caps": [
+      "Hasta que un lunes",
+      "cualquiera, Sofi le dio",
+      "el control remoto."
+     ]
+    },
+    {
+     "tts": "Y eso que esa noche daban su serie favorita.",
+     "caps": [
+      "Y eso que esa noche",
+      "daban su serie favorita."
+     ]
+    },
+    {
+     "tts": "Nico casi llora de la emoción.",
+     "caps": [
+      "Nico casi llora",
+      "de la emoción."
+     ]
+    },
+    {
+     "tts": "Resulta que el amor no siempre es un anillo. A veces, es el control.",
+     "caps": [
+      "Resulta que el amor",
+      "no siempre es un anillo.",
+      "A veces, es el control."
+     ]
+    },
+    {
+     "tts": "Etiqueta a quien te presta el control, y sigue a Dos Palitos.",
+     "caps": [
+      "Etiqueta a quien",
+      "te presta el control,",
+      "y sigue a Dos Palitos."
+     ]
+    }
+   ]
+  }
+ ]
+}

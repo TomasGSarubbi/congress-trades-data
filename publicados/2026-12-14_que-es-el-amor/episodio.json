@@ -1,0 +1,599 @@
+{
+ "titulo": "¿Qué es el amor?",
+ "musica": "carefree",
+ "tomas": [
+  {
+   "hasta": "c2",
+   "escenario": "living",
+   "titulo": "LA PREGUNTA",
+   "zoom": 1.1,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 420,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "neutro"
+      ],
+      [
+       "c1",
+       "pensar",
+       "duda"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0,
+      "hasta": "c1"
+     }
+    },
+    {
+     "quien": "sofi",
+     "x": 860,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c1+0.3",
+       "encoger",
+       "duda"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "nico",
+     "t": "c1+0.1",
+     "dur": 1.5
+    },
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c1+0.5",
+     "dur": 1.1
+    }
+   ],
+   "sonidos": [
+    [
+     "c1+0.1",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c5",
+   "escenario": "comedor",
+   "noche": true,
+   "titulo": "LO QUE ÉL CREÍA",
+   "zoom": 1.0,
+   "foco": 640,
+   "sin": [
+    "silla",
+    "mesa"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 250,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "neutro"
+      ],
+      [
+       "c3+0.3",
+       "manos_cara",
+       "sorpresa"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 530,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "orgullo"
+      ],
+      [
+       "c3",
+       "arrodillado",
+       "esperanza"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       700
+      ],
+      [
+       0.9,
+       530
+      ]
+     ],
+     "mano": {
+      "objeto": "anillo",
+      "desde": "c3",
+      "hasta": "c5"
+     }
+    }
+   ],
+   "objetos": [
+    {
+     "que": "flores",
+     "x": 960,
+     "y": 1230,
+     "aparece": "c3",
+     "porque": "las flores sobre la mesa"
+    },
+    {
+     "que": "vela",
+     "x": 860,
+     "y": 1230,
+     "aparece": "c4",
+     "porque": "cena con velas"
+    },
+    {
+     "que": "vela",
+     "x": 1060,
+     "y": 1230,
+     "aparece": "c4+0.2",
+     "porque": "cena con velas"
+    }
+   ],
+   "efectos": [
+    {
+     "que": "brillo",
+     "x": 960,
+     "y": 1060,
+     "t": "c3+0.2",
+     "dur": 1.0,
+     "tam": 0.7
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "sofi",
+     "t": "c3+0.4",
+     "dur": 1.2,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c3+0.2",
+     "bing"
+    ],
+    [
+     "c4",
+     "pop"
+    ]
+   ],
+   "muebles": [
+    [
+     "mesa",
+     960,
+     1560,
+     {
+      "ancho": 300
+     }
+    ]
+   ]
+  },
+  {
+   "hasta": "c8",
+   "escenario": "living",
+   "noche": true,
+   "titulo": "UN LUNES CUALQUIERA",
+   "zoom": 1.0,
+   "foco": 640,
+   "sin": [
+    "lampara",
+    "planta"
+   ],
+   "muebles": [
+    [
+     "tv",
+     1040,
+     1560,
+     {}
+    ]
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "aburrido"
+      ],
+      [
+       "c7+0.3",
+       "sentado",
+       "sorpresa"
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 760,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "neutro"
+      ],
+      [
+       "c6+0.4",
+       "ofrecer",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       900
+      ],
+      [
+       1.1,
+       760
+      ]
+     ],
+     "mano": {
+      "objeto": "control",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c7+0.4",
+     "dur": 1.2,
+     "dx": -110,
+     "dy": 30
+    }
+   ],
+   "sonidos": [
+    [
+     0.1,
+     "swish"
+    ],
+    [
+     "c7+0.4",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c10",
+   "escenario": "living",
+   "noche": true,
+   "titulo": "SU SERIE FAVORITA",
+   "zoom": 1.15,
+   "foco": 720,
+   "sin": [
+    "lampara",
+    "planta"
+   ],
+   "muebles": [
+    [
+     "tv",
+     1040,
+     1560,
+     {}
+    ]
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "sillon_der",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "feliz"
+      ],
+      [
+       "c9",
+       "sentado_brazos_cruzados",
+       "esperanza"
+      ],
+      [
+       "c9+1.0",
+       "sentado_brazos_cruzados",
+       "feliz"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "sorpresa"
+      ],
+      [
+       "c9+0.5",
+       "sentado",
+       "duda"
+      ]
+     ],
+     "mano": {
+      "objeto": "control",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "nota",
+     "x": 1040,
+     "y": 1220,
+     "t": "c8+0.2",
+     "dur": 1.6,
+     "tam": 0.7
+    },
+    {
+     "que": "corazon",
+     "sobre": "sofi",
+     "t": "c9+0.3",
+     "dur": 1.3,
+     "tam": 0.6
+    },
+    {
+     "que": "pregunta",
+     "sobre": "nico",
+     "t": "c9+0.8",
+     "dur": 1.0,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c9+0.3",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c12",
+   "escenario": "living",
+   "noche": true,
+   "titulo": "SNIF...",
+   "zoom": 1.35,
+   "foco": 540,
+   "sin": [
+    "lampara",
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "sillon_der",
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "feliz"
+      ],
+      [
+       "c11",
+       "sentado",
+       "risa"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado",
+       "llorar"
+      ],
+      [
+       "c11+0.6",
+       "sentado",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "control",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "gota",
+     "t": 0.2,
+     "dur": 0.9,
+     "tam": 0.6,
+     "x": 350,
+     "y": 1050
+    },
+    {
+     "que": "gota",
+     "t": 0.9,
+     "dur": 0.9,
+     "tam": 0.6,
+     "x": 450,
+     "y": 1040
+    },
+    {
+     "que": "corazon",
+     "t": "c11+0.7",
+     "dur": 1.0,
+     "tam": 0.7,
+     "x": 400,
+     "y": 1000
+    }
+   ],
+   "sonidos": [
+    [
+     0.2,
+     "boing"
+    ],
+    [
+     "c11+0.7",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "escenario": "living",
+   "titulo": "EL AMOR ES...",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "planta"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 520,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "frente",
+       "feliz"
+      ],
+      [
+       "c14",
+       "celebrar",
+       "risa"
+      ],
+      [
+       "c15+0.3",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mano": {
+      "objeto": "control",
+      "desde": "c14",
+      "hasta": "c15+0.3"
+     },
+     "mueve": [
+      [
+       0,
+       400
+      ],
+      [
+       1.1,
+       520
+      ]
+     ]
+    },
+    {
+     "quien": "sofi",
+     "x": 780,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "frente",
+       "feliz"
+      ],
+      [
+       "c13",
+       "encoger",
+       "risa"
+      ],
+      [
+       "c15+0.3",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       900
+      ],
+      [
+       1.1,
+       780
+      ]
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "que": "anillo",
+     "x": 640,
+     "y": 1560,
+     "aparece": "c13",
+     "desaparece": "c14",
+     "porque": "el anillo que nombra la voz"
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "x": 650,
+     "y": 900,
+     "t": "c14+0.2",
+     "dur": 1.4
+    },
+    {
+     "que": "brillo",
+     "x": 640,
+     "y": 820,
+     "t": "c17",
+     "dur": 1.6,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     "c14+0.2",
+     "bing"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "¿QUÉ ES",
+  "grande": "EL AMOR?",
+  "pregunta": "¿Y PARA TI?",
+  "fondo": "azul",
+  "nico": [
+   "manos_cara",
+   "enamorado"
+  ],
+  "sofi": [
+   "ofrecer",
+   "feliz",
+   "control"
+  ],
+  "efecto": "corazon"
+ }
+}

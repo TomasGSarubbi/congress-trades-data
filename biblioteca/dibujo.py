@@ -412,6 +412,15 @@ def obj_mesita(seed=270):
     return forma([(0, 0), (170, 0), (170, 30), (0, 30)], seed, COL["madera_clara"]) + rect(10, 30, 150, 150, seed + 1, COL["madera_clara"]) + linea([(60, 100), (110, 100)], seed + 2, 4), 170, 180
 
 
+def obj_vela(seed=280):
+    """Vela encendida en su platito (cenas románticas)."""
+    s = f'<path d="M30,6 C44,26 42,40 30,46 C18,40 16,26 30,6 Z" fill="{COL["amarillo"]}" stroke="{INK}" stroke-width="3"/>'
+    s += f'<path d="M30,22 C36,32 35,40 30,42 C25,40 24,32 30,22 Z" fill="{COL["coral"]}"/>'
+    s += linea([(30, 44), (30, 54)], seed, 3) + rect(16, 54, 28, 86, seed + 1, COL["crema"], 4)
+    s += f'<ellipse cx="30" cy="142" rx="30" ry="9" fill="{COL["mostaza"]}" stroke="{INK}" stroke-width="4"/>'
+    return s, 60, 152
+
+
 OBJETOS = {k[4:]: v for k, v in globals().items() if k.startswith("obj_")}
 
 
