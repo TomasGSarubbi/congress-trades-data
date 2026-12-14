@@ -559,5 +559,40 @@
   ],
   "spec": "publicados/2026-12-13_acciones-vs-bonos-63-a-35.json",
   "escenas": "publicados/2026-12-13_acciones-vs-bonos-63-a-35/"
+ },
+ {
+  "fecha": "2026-12-14",
+  "serie": "MERCADOS",
+  "tema": "petroleo-cae-6-en-un-dia",
+  "titulo": "El petróleo cayó 6% en un día: quién perdió y quién ganó",
+  "cifra": "-6% (barril de Brent, viernes 11/12/2026: de USD 90,18 a USD 84,77); -7,5% en la semana; United Airlines +10,8% y Exxon -5,3% ese día",
+  "miniatura": "BRENT · 11 DIC. 2026 · PETRÓLEO · -6% · EN UN DÍA · ¿Y LOS AVIONES? · avión genérico (dibujo propio) + barril («barril») · violeta",
+  "fuentes": [
+   "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure",
+   "https://live.euronext.com/en/financial-news/oil-settles-higher-tanker-attacks-outweigh-oversupply-concerns",
+   "https://www.nationthailand.com/news/world/40074290",
+   "https://www.nationthailand.com/news/world/40074378",
+   "https://www.nationthailand.com/news/world/40074425",
+   "https://www.nationthailand.com/news/world/40074465",
+   "https://www.nationthailand.com/news/world/40074501",
+   "https://www.thestar.com.my/news/world/2026/12/08/crude-futures-settle-lower",
+   "https://www.oilmonster.com/article/brent-oil-futures-gain-0.96-amid-broad-crude-price-recovery-dec-8-2026/8885",
+   "https://www.oilmonster.com/article/crude-oil-prices-fall-brent-futures-drop-1.16-on-dec.-9/8890",
+   "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/",
+   "https://www.sec.gov/Archives/edgar/data/0000100517/000010051726000186/ual-20260930.htm",
+   "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low",
+   "https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/",
+   "https://ceoeconomy.com/article/nyse-market-close-2026-12-11",
+   "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+   "Brent, futuros en ICE, contrato de febrero de 2027, cierre (settlement) de cada día, leído como texto el 14/12/2026: 04/12 = 91,63; 07/12 = 89,89 (−1,74); 08/12 = 90,75 (+0,86); 09/12 = 89,70 (−1,05); 10/12 = 90,18 (+0,48); 11/12 = 84,77 (−5,41). El 11/12 es de Reuters («settled at $84.77 a barrel, down $5.41, or 6%», nota de E. Seba leída en la copia de Euronext); el 07/12, de Reuters vía The Nation y de Xinhua vía The Star; el 08/12, de The Nation y de OilMonster, que cita a Reuters; el 09/12, de The Nation y de OilMonster; el 10/12, de Reuters (copia de Euronext) y de The Nation; el 04/12, de The Nation y de FinanceFeeds. La cadena cierra sola: cada cierre es el anterior más la variación publicada. WTI del 11/12 (no se muestra): 77,20 (−4,71; −5,75%)",
+   "«su precio más bajo desde agosto»: Reuters, 11/12/2026: «Crude oil futures fell to their lowest level since August on Friday»; FinanceFeeds: el cierre más bajo del Brent desde el 07/08/2026 (USD 83,55). Motivo de la baja: el título de Reuters la atribuye a la votación de la Cámara de Representantes de EE. UU. sobre la guerra con Irán y al cambio de primer ministro en Israel; el texto suma los inventarios en alza y el temor por una economía de EE. UU. más lenta. La voz dice «el mercado ve menos riesgo geopolítico en Medio Oriente», sin nombres ni adjetivos, y el pie de la escena agrega los otros dos motivos",
+   "acciones, cierres del jueves 10/12 y del viernes 11/12/2026 (datos de FMP consultados con Bigdata.com; coinciden con The Motley Fool, 24/7 Wall St., CEO Economy y The Company Chronicle): Exxon Mobil 161,01 → 152,54; Chevron 210,08 → 198,47; United Airlines 102,15 → 113,19; American Airlines 11,82 → 12,92. Los cierres del 10/12 de Exxon y Chevron salen solo de FMP y coinciden con las variaciones publicadas",
+   "United Airlines Holdings, Form 10-Q del trimestre cerrado el 30/09/2026 (SEC), estado de resultados leído como texto el 14/12/2026 (copia guardada por la herramienta de lectura): combustible de aviones 4.843 millones de USD, sueldos y costos relacionados 4.961, gasto operativo total 16.429; mismo trimestre de 2025: 2.997, 4.555 y 13.830",
+   "cálculo propio del 14/12/2026, con código, cierre a cierre: Brent en el día −5,999% y en la semana (04 → 11/12) −7,487%; Exxon −5,261%; Chevron −5,526%; United +10,808%; American +9,306%; United, 3.er trimestre de 2026: combustible 29,478% del gasto operativo, sueldos 30,197%, resto 40,325%; un año antes, combustible 21,670%",
+   "decisiones: lunes, serie MERCADOS. La noticia de la semana en la bolsa fue la baja de los índices (S&P 500 −3,16%, Dow Jones −3,48% en la semana) después del aumento de tasas de la Fed, que ya fue el tema del 11/12, y una «peor semana» de un índice ya se hizo el 23/11; por eso la cifra es la del petróleo, el movimiento más grande y distinto de la semana, contada por sus efectos opuestos en petroleras y aerolíneas. Es otra historia que la del 05/12 (el precio negativo de abril de 2020). «Petróleo» = Brent, la referencia internacional (el WTI bajó 5,75%). La voz redondea («cerca de ochenta y cinco», «más de cinco», «casi once», «casi el treinta») y la cifra exacta está en pantalla. «Sus gastos» son los gastos operativos de United en el 3.er trimestre de 2026 (título y pie de esa escena). El gráfico del Brent va de USD 83 a USD 93, con guías en 85 y 90. Las barras de petroleras y aerolíneas usan la misma escala. Sin recomendaciones ni predicciones: el pie de la última escena dice «Son movimientos de un solo día.» Miniatura: violeta y avión, distinta de la anterior (balanza, azul), de la del 30/11 (verde, «EN UN DÍA») y de la del 05/12 (rojo, barril)",
+   "control: voz, 8 de 8 frases confirmadas por make_audio; el audio del .mp4 final, transcrito escena por escena, coincide con el guion. 94 palabras; 36,07 s. Check de HyperFrames con 0 errores; avisos que quedan, justificados: «LIKE» y «SÍGUENOS» fuera de la zona segura (esperables), «line_unread» en seis subtítulos que van al ritmo de la voz y los de estructura del armado en un solo archivo. final.py: OK. Miniatura: MINIATURA OK. Una revisión independiente (otro agente, con el guion, los cuadros, la miniatura y las fuentes, que volvió a abrir por su cuenta) confirmó todas las cifras, las cuentas y la geometría de los gráficos y no encontró errores; por sus observaciones se agregaron al pie de la escena del motivo los otros dos motivos que da Reuters, se sumó The Nation como fuente, las insignias de las aerolíneas ya no aparecen en rojo antes de girar, el avión dejó de recortarse en el borde de su dibujo (los íconos girados dentro de un SVG necesitan overflow:visible), se corrigió un salto de 7 px en el primer cuadro (el origen de la escala tiene que ir también en el estado inicial del fromTo), se dio más tiempo de lectura a «EN LA SEMANA: -7,5%», a «+9,3%» y a los tramos de la barra de gastos, y el aviso del cierre ya no se corta en «No es». Por esos cambios hubo dos renders, con la misma toma de voz. Se buscó en el registro de HyperFrames antes de dibujar (hay «mk-line-graph», «decline-chart», «data-chart», «animated-bar-chart» y «mk-usage-arc»); se dibujó a mano con HTML y SVG porque el kit arma todo en un solo archivo. No se pudo escuchar el audio. Las fuentes se leyeron como texto con la herramienta de lectura web (en varios casos, copias guardadas), no como página original"
+  ],
+  "spec": "publicados/2026-12-14_petroleo-cae-6-en-un-dia.json",
+  "escenas": "publicados/2026-12-14_petroleo-cae-6-en-un-dia/"
  }
 ]

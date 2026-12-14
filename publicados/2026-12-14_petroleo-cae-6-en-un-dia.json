@@ -1,0 +1,666 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "MERCADOS",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "BRENT · 11 DIC. 2026",
+  "arriba": "PETRÓLEO",
+  "cifra": "-6%",
+  "abajo": "EN UN DÍA",
+  "pregunta": "¿Y LOS AVIONES?",
+  "dibujo": {
+   "svg": "<ellipse cx=\"104\" cy=\"190\" rx=\"70\" ry=\"7\" fill=\"rgba(8,10,32,.35)\"/><g transform=\"rotate(45 100 100)\"><path d=\"M86 84 L8 130 V150 L86 124 Z\" fill=\"#F5F2EA\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M114 84 L192 130 V150 L114 124 Z\" fill=\"#F5F2EA\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M88 158 L54 182 V194 L92 182 Z\" fill=\"#FF6A3D\" stroke=\"#F5F2EA\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M112 158 L146 182 V194 L108 182 Z\" fill=\"#FF6A3D\" stroke=\"#F5F2EA\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"104\" width=\"16\" height=\"30\" rx=\"7\" fill=\"#8792B8\" stroke=\"#F5F2EA\" stroke-width=\"6\"/><rect x=\"144\" y=\"104\" width=\"16\" height=\"30\" rx=\"7\" fill=\"#8792B8\" stroke=\"#F5F2EA\" stroke-width=\"6\"/><path d=\"M100 6 C114 8 117 38 117 60 V150 C117 168 109 188 100 194 C91 188 83 168 83 150 V60 C83 38 86 8 100 6 Z\" fill=\"#F5F2EA\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M90 40 Q100 30 110 40 V50 H90 Z\" fill=\"#141C48\"/><path d=\"M100 70 V146\" stroke=\"#C9D2E8\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-dasharray=\"2 14\"/></g>"
+  },
+  "dibujo2": "barril",
+  "fondo": "violeta",
+  "titulo": "El petróleo cayó 6% en un día: quién perdió y quién ganó"
+ },
+ "datos": {
+  "nota": "Todas las cifras de pantalla salen de este bloque. Variaciones: cálculo propio, cierre a cierre.",
+  "brent_cierres_usd": {
+   "2026-12-04": 91.63,
+   "2026-12-07": 89.89,
+   "2026-12-08": 90.75,
+   "2026-12-09": 89.7,
+   "2026-12-10": 90.18,
+   "2026-12-11": 84.77
+  },
+  "brent_nota": "Futuros de Brent (ICE), contrato de febrero de 2027, precio de cierre (settlement) de cada día.",
+  "brent_dia_11_12": {
+   "anterior": 90.18,
+   "cierre": 84.77,
+   "var_usd": -5.41,
+   "var_pct": -5.999
+  },
+  "brent_semana": {
+   "desde": 91.63,
+   "hasta": 84.77,
+   "var_usd": -6.86,
+   "var_pct": -7.487
+  },
+  "brent_minimo_desde": "agosto de 2026 (Reuters: «lowest level since August»)",
+  "wti_dia_11_12": {
+   "anterior": 81.91,
+   "cierre": 77.2,
+   "var_usd": -4.71,
+   "var_pct": -5.75
+  },
+  "motivo": "Según Reuters (11/12/2026), la baja respondió a los inventarios en alza, al temor por una economía de EE. UU. más lenta y a novedades políticas en Israel y en Washington (una votación en la Cámara de Representantes sobre la guerra con Irán y el cambio de primer ministro en Israel) que redujeron la prima de riesgo geopolítico. El título de la nota destaca lo último; la voz dice «el mercado ve menos riesgo geopolítico en Medio Oriente» y el pie de esa escena suma los otros dos motivos.",
+  "acciones_cierre_usd": {
+   "nota": "Cierre del jueves 10/12 y del viernes 11/12/2026, y variación del día.",
+   "XOM": [
+    161.01,
+    152.54,
+    -5.261
+   ],
+   "CVX": [
+    210.08,
+    198.47,
+    -5.526
+   ],
+   "UAL": [
+    102.15,
+    113.19,
+    10.808
+   ],
+   "AAL": [
+    11.82,
+    12.92,
+    9.306
+   ],
+   "DAL": [
+    80.16,
+    85.58,
+    6.761
+   ]
+  },
+  "united_3t_2026_musd": {
+   "combustible": 4843,
+   "sueldos": 4961,
+   "gasto_operativo_total": 16429,
+   "ingresos": 17875,
+   "combustible_pct": 29.478,
+   "sueldos_pct": 30.197,
+   "resto_pct": 40.325,
+   "precio_galon_usd": 3.9
+  },
+  "united_3t_2025_musd": {
+   "combustible": 2997,
+   "gasto_operativo_total": 13830,
+   "combustible_pct": 21.67,
+   "precio_galon_usd": 2.43
+  },
+  "fuentes": {
+   "brent_11_12": "Reuters, «Oil falls on US House vote to curb Iran war, Netanyahu departure» (E. Seba, 11/12/2026), leída en la copia de Euronext: https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure",
+   "brent_07_12": "Reuters vía The Nation (https://www.nationthailand.com/news/world/40074378) y Xinhua vía The Star (https://www.thestar.com.my/news/world/2026/12/08/crude-futures-settle-lower)",
+   "brent_08_12": "The Nation (https://www.nationthailand.com/news/world/40074425) y OilMonster, que cita a Reuters (https://www.oilmonster.com/article/brent-oil-futures-gain-0.96-amid-broad-crude-price-recovery-dec-8-2026/8885)",
+   "brent_09_12": "The Nation (https://www.nationthailand.com/news/world/40074465: «settled at US$89.70») y OilMonster (https://www.oilmonster.com/article/crude-oil-prices-fall-brent-futures-drop-1.16-on-dec.-9/8890); coincide con el cierre del 10/12 de Reuters menos su variación (90,18 − 0,48)",
+   "brent_10_12": "Reuters, copia en Euronext (https://live.euronext.com/en/financial-news/oil-settles-higher-tanker-attacks-outweigh-oversupply-concerns: «settled 48 cents, or 0.5%, higher at $90.18») y The Nation (https://www.nationthailand.com/news/world/40074501)",
+   "brent_04_12": "The Nation (https://www.nationthailand.com/news/world/40074290: «settle at US$91.63»); coincide con el cierre del 07/12 de Reuters menos su variación (89,89 + 1,74) y con FinanceFeeds (https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/)",
+   "acciones": "cierres del 10 y 11/12/2026: Bigdata.com (datos de FMP) y The Motley Fool (https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low), 24/7 Wall St. (https://247wallst.com/investing/2026/12/12/2-airline-stocks-are-taking-off-as-oil-keeps-falling/) y CEO Economy (https://ceoeconomy.com/article/nyse-market-close-2026-12-11)",
+   "united": "United Airlines Holdings, Form 10-Q del trimestre cerrado el 30/09/2026 (SEC): https://www.sec.gov/Archives/edgar/data/0000100517/000010051726000186/ual-20260930.htm"
+  }
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "PETRÓLEO BRENT · VIERNES 11/12/2026",
+   "text": "-6%",
+   "color": "coral",
+   "label": "EN UN SOLO DÍA",
+   "chips": [
+    {
+     "text": "USD 90,18 → USD 84,77",
+     "color": "outline",
+     "cue": 2
+    }
+   ],
+   "pantalla": {
+    "rotulo": "PETRÓLEO",
+    "cifra": "-6%",
+    "bajada": "EN UN SOLO DÍA",
+    "dibujo": "barril con una flecha hacia abajo",
+    "pie": "Barril de Brent · viernes 11/12/2026"
+   },
+   "lines": [
+    {
+     "tts": "El petróleo cayó seis por ciento en un solo día.",
+     "caps": [
+      "El *petróleo* cayó",
+      [
+       "*6%*",
+       "seis por ciento"
+      ],
+      "en un solo día."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "line",
+   "title": "BRENT · CIERRE DIARIO, USD",
+   "hero": {
+    "text": "USD 84,77",
+    "sub": "EL MÁS BAJO DESDE AGOSTO",
+    "color": "coral",
+    "cue": 1
+   },
+   "series": [
+    {
+     "name": "BRENT",
+     "color": "amber",
+     "values": [
+      91.63,
+      89.89,
+      90.75,
+      89.7,
+      90.18,
+      84.77
+     ],
+     "end": "84,77"
+    }
+   ],
+   "xTicks": [
+    {
+     "i": 0,
+     "label": "Vie 4"
+    },
+    {
+     "i": 3,
+     "label": "Mié 9"
+    },
+    {
+     "i": 5,
+     "label": "Vie 11"
+    }
+   ],
+   "yMin": 83,
+   "yMax": 93,
+   "pantalla": {
+    "titulo": "BRENT · CIERRE DIARIO, USD",
+    "ejes": [
+     "90",
+     "85",
+     "VIE 4",
+     "LUN 7",
+     "MAR 8",
+     "MIÉ 9",
+     "JUE 10",
+     "VIE 11"
+    ],
+    "linea": "seis cierres (datos.brent_cierres_usd); eje vertical de USD 83 a USD 93 (33 px por dólar); el tramo del viernes va en naranja",
+    "marcas": [
+     "90,18",
+     "84,77",
+     "USD POR BARRIL",
+     "-6%"
+    ],
+    "sello": "EL MÁS BAJO DESDE AGOSTO",
+    "chip": "EN LA SEMANA: -7,5%",
+    "pie": "Futuros de Brent (ICE), cierre de cada día. Fuentes: Reuters y The Nation."
+   },
+   "lines": [
+    {
+     "tts": "El barril de Brent cerró cerca de ochenta y cinco dólares: su precio más bajo desde agosto.",
+     "caps": [
+      "El barril de *Brent*",
+      [
+       "cerró cerca de *USD 85:*",
+       "cerró cerca de ochenta y cinco dólares:"
+      ],
+      "su precio más bajo",
+      "*desde agosto.*"
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿POR\nQUÉ?",
+   "answer": "MENOS RIESGO",
+   "answerCue": 2,
+   "pantalla": {
+    "chip": "¿POR QUÉ?",
+    "rotulo": "EL MERCADO VE:",
+    "medidor": [
+     "MENOS",
+     "MÁS",
+     "la aguja pasa de la zona naranja a la amarilla: baja, no llega a cero"
+    ],
+    "texto": [
+     "MENOS RIESGO",
+     "GEOPOLÍTICO · MEDIO ORIENTE"
+    ],
+    "pie": "Según Reuters (11/12/2026). También pesaron: inventarios en alza y temor por la economía."
+   },
+   "lines": [
+    {
+     "tts": "¿Por qué? El mercado ve menos riesgo geopolítico en Medio Oriente.",
+     "caps": [
+      "¿Por qué?",
+      "El mercado ve",
+      "*menos riesgo* geopolítico",
+      "en Medio Oriente."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "PETROLERAS · VIERNES 11/12",
+   "max": 11,
+   "rows": [
+    {
+     "label": "Exxon Mobil",
+     "sub": "acción, en el día",
+     "value": 5.26,
+     "display": "-5,3%",
+     "color": "coral"
+    },
+    {
+     "label": "Chevron",
+     "sub": "acción, en el día",
+     "value": 5.53,
+     "display": "-5,5%",
+     "color": "coral"
+    }
+   ],
+   "cues": [
+    2,
+    2
+   ],
+   "pantalla": {
+    "titulo": "PETROLERAS · VIERNES 11/12",
+    "filas": [
+     "EXXON MOBIL · -5,3%",
+     "CHEVRON · -5,5%"
+    ],
+    "barras": "60 px por cada 1% (la misma escala que en la escena de las aerolíneas)",
+    "dibujo": "torre de petróleo con una gota",
+    "pie": "Variación de la acción en el día."
+   },
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Las petroleras Exxon y Chevron bajaron más de cinco por ciento.",
+     "caps": [
+      "Las *petroleras*",
+      "Exxon y Chevron",
+      [
+       "bajaron más de *5%.*",
+       "bajaron más de cinco por ciento."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "AEROLÍNEAS · VIERNES 11/12",
+   "max": 11,
+   "rows": [
+    {
+     "label": "United Airlines",
+     "sub": "acción, en el día",
+     "value": 10.81,
+     "display": "+10,8%",
+     "color": "mint"
+    },
+    {
+     "label": "American Airlines",
+     "sub": "acción, en el día",
+     "value": 9.31,
+     "display": "+9,3%",
+     "color": "mint"
+    }
+   ],
+   "cues": [
+    2,
+    3
+   ],
+   "pantalla": {
+    "titulo": "AEROLÍNEAS · VIERNES 11/12",
+    "filas": [
+     "UNITED AIRLINES · +10,8%",
+     "AMERICAN AIRLINES · +9,3%"
+    ],
+    "barras": "60 px por cada 1%",
+    "dibujo": "avión genérico",
+    "pie": "Variación de la acción en el día."
+   },
+   "lines": [
+    {
+     "tts": "Las aerolíneas, al revés: United subió casi once por ciento.",
+     "caps": [
+      "Las *aerolíneas,*",
+      "al revés:",
+      "United subió",
+      [
+       "casi *11%.*",
+       "casi once por ciento."
+      ]
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "title": "GASTOS OPERATIVOS DE UNITED",
+   "center": {
+    "big": "29,5%",
+    "small": "COMBUSTIBLE"
+   },
+   "parts": [
+    {
+     "label": "Combustible",
+     "value": 4843,
+     "display": "29,5%",
+     "color": "amber",
+     "cue": 2
+    },
+    {
+     "label": "Sueldos",
+     "value": 4961,
+     "display": "30,2%",
+     "color": "soft"
+    },
+    {
+     "label": "Resto",
+     "value": 6625,
+     "display": "40,3%",
+     "color": "white"
+    }
+   ],
+   "pantalla": {
+    "titulo": "GASTOS OPERATIVOS DE UNITED",
+    "cifra": "29,5%",
+    "etiqueta": "ES COMBUSTIBLE",
+    "barra": [
+     "combustible 29,5% (amarillo)",
+     "SUELDOS 30,2%",
+     "RESTO 40,3%"
+    ],
+    "dibujo": "surtidor de combustible",
+    "pie": "Un año antes: 21,7%. Fuente: United Airlines, informe 10-Q del 3.er trimestre de 2026."
+   },
+   "lines": [
+    {
+     "tts": "¿La razón? El combustible es casi el treinta por ciento de sus gastos.",
+     "caps": [
+      "¿La razón?",
+      "El *combustible*",
+      [
+       "es casi el *30%*",
+       "es casi el treinta por ciento"
+      ],
+      "de sus gastos."
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "EL MISMO BARRIL, MÁS BARATO",
+   "left": "MENOS INGRESOS",
+   "op": "≠",
+   "right": "MENOS COSTOS",
+   "leftIcon": "bill",
+   "rightIcon": "bill",
+   "pantalla": {
+    "centro": [
+     "barril",
+     "MÁS BARATO"
+    ],
+    "izquierda": [
+     "PETROLERAS",
+     "Venden petróleo",
+     "MENOS INGRESOS"
+    ],
+    "derecha": [
+     "AEROLÍNEAS",
+     "Usan combustible",
+     "MENOS COSTOS"
+    ],
+    "pie": "Son movimientos de un solo día."
+   },
+   "cta": "seguir",
+   "ctaCue": 2,
+   "lines": [
+    {
+     "tts": "El mismo barril, más barato: menos ingresos para unas, menos costos para otras.",
+     "caps": [
+      "El mismo barril,",
+      "*más barato:*",
+      "*menos ingresos* para unas,",
+      "*menos costos* para otras."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: Reuters, United Airlines, NYSE y Nasdaq (cierres del 11/12/2026). No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "hyperframes": {
+  "escenas": "publicados/2026-12-14_petroleo-cae-6-en-un-dia/",
+  "nota": "Gráficos hechos con HyperFrames: escenas.html y escenas.js de esa carpeta, armados con hf/armar.py. Los tiempos de escenas.js son los de la toma de voz de este video; si se vuelve a generar la voz (cada toma dura distinto) hay que reajustarlos a los nuevos tiempos.txt. Todas las cifras de pantalla salen del bloque «datos». Colores: bajas en naranja, subas en verde, combustible en amarillo. Las barras de las escenas 3 y 4 usan la misma escala (60 px por cada 1%). Los campos de cada escena fuera de «pantalla» y «lines» (type, kicker, rows, series…) describen la misma escena para el motor anterior, por si hiciera falta rehacerlo con él. El aviso del cierre lleva espacios de no separación en «No es recomendación de inversión.» para que esa frase quede entera en un renglón.",
+  "toma": {
+   "total": 35.54,
+   "escenas": [
+    [
+     0.0,
+     2.933333333333333
+    ],
+    [
+     2.933333333333333,
+     8.866666666666667
+    ],
+    [
+     8.866666666666667,
+     13.033333333333333
+    ],
+    [
+     13.033333333333333,
+     17.133333333333333
+    ],
+    [
+     17.133333333333333,
+     21.5
+    ],
+    [
+     21.5,
+     25.933333333333334
+    ],
+    [
+     25.933333333333334,
+     31.2
+    ],
+    [
+     31.2,
+     35.56666666666667
+    ]
+   ],
+   "subtitulos": [
+    [
+     0.2,
+     0.944,
+     "El *petróleo* cayó"
+    ],
+    [
+     0.944,
+     1.642,
+     "*6%*"
+    ],
+    [
+     1.642,
+     2.619,
+     "en un solo día."
+    ],
+    [
+     3.019,
+     4.011,
+     "El barril de *Brent*"
+    ],
+    [
+     4.011,
+     6.489,
+     "cerró cerca de *USD 85:*"
+    ],
+    [
+     6.489,
+     7.481,
+     "su precio más bajo"
+    ],
+    [
+     7.481,
+     8.527,
+     "*desde agosto.*"
+    ],
+    [
+     8.977,
+     9.68,
+     "¿Por qué?"
+    ],
+    [
+     9.68,
+     10.333,
+     "El mercado ve"
+    ],
+    [
+     10.333,
+     11.539,
+     "*menos riesgo* geopolítico"
+    ],
+    [
+     11.539,
+     12.694,
+     "en Medio Oriente."
+    ],
+    [
+     13.144,
+     13.904,
+     "Las *petroleras*"
+    ],
+    [
+     13.904,
+     14.719,
+     "Exxon y Chevron"
+    ],
+    [
+     14.719,
+     16.783,
+     "bajaron más de *5%.*"
+    ],
+    [
+     17.233,
+     18.256,
+     "Las *aerolíneas,*"
+    ],
+    [
+     18.256,
+     19.064,
+     "al revés:"
+    ],
+    [
+     19.064,
+     19.71,
+     "United subió"
+    ],
+    [
+     19.71,
+     21.164,
+     "casi *11%.*"
+    ],
+    [
+     21.614,
+     22.376,
+     "¿La razón?"
+    ],
+    [
+     22.376,
+     23.086,
+     "El *combustible*"
+    ],
+    [
+     23.086,
+     24.558,
+     "es casi el *30%*"
+    ],
+    [
+     24.558,
+     25.573,
+     "de sus gastos."
+    ],
+    [
+     26.023,
+     27.017,
+     "El mismo barril,"
+    ],
+    [
+     27.017,
+     27.861,
+     "*más barato:*"
+    ],
+    [
+     27.861,
+     29.301,
+     "*menos ingresos* para unas,"
+    ],
+    [
+     29.301,
+     30.791,
+     "*menos costos* para otras."
+    ],
+    [
+     31.291,
+     31.971,
+     "El dinero,"
+    ],
+    [
+     31.971,
+     33.232,
+     "explicado con datos."
+    ],
+    [
+     33.232,
+     33.766,
+     "Síguenos en"
+    ],
+    [
+     33.766,
+     34.64,
+     "*Cifra Clave.*"
+    ]
+   ]
+  }
+ }
+}
