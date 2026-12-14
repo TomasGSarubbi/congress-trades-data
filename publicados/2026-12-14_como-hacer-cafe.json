@@ -1,0 +1,157 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿CÓMO FUNCIONA?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "lines": [
+    {
+     "tts": "¿Sabías que una buena taza de café es más del noventa y ocho por ciento agua?",
+     "caps": [
+      "¿Sabías que una buena",
+      "taza de *café*",
+      [
+       "es más del *98 %* agua?",
+       "es más del noventa y ocho por ciento agua?"
+      ]
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "lines": [
+    {
+     "tts": "Entonces, ¿cómo hacer bien el café?",
+     "caps": [
+      "Entonces, ¿cómo hacer",
+      "bien el *café?*"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "lines": [
+    {
+     "tts": "Con dos números: agua entre noventa y noventa y seis grados, y cincuenta y cinco gramos de café por litro.",
+     "caps": [
+      "Con *dos números:*",
+      [
+       "agua entre *90 y 96 °C,*",
+       "agua entre noventa y noventa y seis grados,"
+      ],
+      [
+       "y *55 gramos* de café",
+       "y cincuenta y cinco gramos de café"
+      ],
+      "por litro."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "lines": [
+    {
+     "tts": "Caliente, pero sin hervir: es lo que la Asociación de Cafés Especiales le exige a una cafetera de filtro.",
+     "caps": [
+      "Caliente, pero *sin hervir:*",
+      "es lo que la *Asociación*",
+      "*de Cafés Especiales*",
+      "le exige a una",
+      "cafetera de filtro."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "lines": [
+    {
+     "tts": "En una taza de doscientos cincuenta mililitros, son unos catorce gramos.",
+     "caps": [
+      [
+       "En una taza de *250 ml,*",
+       "En una taza de doscientos cincuenta mililitros,"
+      ],
+      [
+       "son unos *14 gramos.*",
+       "son unos catorce gramos."
+      ]
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "lines": [
+    {
+     "tts": "¿Y por qué es casi todo agua? Porque el agua disuelve solo un quinto del café molido.",
+     "caps": [
+      "¿Y por qué es casi todo agua?",
+      "Porque el agua disuelve",
+      [
+       "solo *un quinto*",
+       "solo un quinto"
+      ],
+      "del café molido."
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "El resto se queda en el filtro.",
+     "caps": [
+      "El resto se queda en el *filtro.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "El año en la Búsqueda 2026 de Google (España), búsquedas «Cómo». Fuente: Specialty Coffee Association (estándares SCA 310 y Golden Cup). Cálculo propio. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Fue de lo más buscado en Google España. Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Fue de lo más buscado",
+      "en *Google España.*",
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "LO MÁS BUSCADO",
+  "arriba": "TU CAFÉ:",
+  "cifra": "98",
+  "sufijo": "% AGUA",
+  "pregunta": "¿Y EL RESTO?",
+  "dibujo": {
+   "svg": "<path d='M150 78 Q192 78 192 112 Q192 148 144 152' fill='none' stroke='#F5F2EA' stroke-width='12' stroke-linecap='round'/><path d='M28 60 L160 60 L148 172 Q146 186 132 186 L56 186 Q42 186 40 172 Z' fill='#6B3B22' stroke='#F5F2EA' stroke-width='10' stroke-linejoin='round'/><rect x='34' y='66' width='120' height='12' fill='#9A5E38'/><path d='M70 44 Q60 30 72 16 M100 44 Q90 30 102 16 M130 44 Q120 30 132 16' fill='none' stroke='#F5F2EA' stroke-width='7' stroke-linecap='round'/>"
+  },
+  "dibujo2": "gota",
+  "fondo": "violeta",
+  "titulo": "¿Cómo hacer bien el café? Los 2 números clave"
+ }
+}

@@ -1,250 +1,266 @@
 [
- {
-  "fecha": "2026-11-30",
-  "serie": "¿POR QUÉ?",
-  "tema": "dinosaurios",
-  "pregunta": "¿Por qué se extinguieron los dinosaurios?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?», según BioBioChile y 24 Horas (la página oficial de Google no se pudo abrir en la sesión)",
-  "titulo": "¿Por qué se extinguieron los dinosaurios? En 35 segundos",
-  "cifra": "66",
-  "miniatura": "HACE · 66 · MILLONES DE AÑOS · ¿QUÉ PASÓ? · asteroide (propio) + planeta · violeta",
-  "spec": "publicados/2026-11-30_dinosaurios.json",
-  "fuentes": [
-   "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
-   "https://www.nsf.gov/science-matters/moment-changed-world",
-   "https://www.amnh.org/explore/videos/space/how-do-we-know-asteroid-hit-earth",
-   "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
-  ]
- },
- {
-  "fecha": "2026-12-01",
-  "serie": "¿QUÉ ES?",
-  "tema": "capibara",
-  "pregunta": "¿Qué es un capibara?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Qué es?», según BioBioChile (la página oficial de Google no muestra esa lista en texto; las tendencias de hoy no se pudieron abrir en la sesión)",
-  "titulo": "¿Qué es un capibara? El roedor más grande del mundo",
-  "cifra": "60",
-  "miniatura": "UN ROEDOR DE · 60 KG · ¿CUÁL ES? · huella + gota · verde",
-  "spec": "publicados/2026-12-01_capibara.json",
-  "fuentes": [
-   "https://animals.sandiegozoo.org/animals/capybara",
-   "https://www.nhm.ac.uk/discover/things-you-might-not-know-about-capybaras.html",
-   "https://ielc.libguides.com/sdzg/factsheets/capybaras/characteristics",
-   "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
-  ]
- },
- {
-  "fecha": "2026-12-02",
-  "serie": "¿CÓMO FUNCIONA?",
-  "tema": "celular-se-calienta",
-  "pregunta": "¿Por qué se calienta el celular?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?», según BioBioChile (las tendencias de hoy no se pudieron abrir en la sesión)",
-  "titulo": "¿Por qué se calienta el celular? La respuesta en 30 segundos",
-  "cifra": "85",
-  "miniatura": "SUS CHIPS, A · 85 °C · ¿TANTO CALOR? · celular (propio) + rayo · rojo",
-  "spec": "publicados/2026-12-02_celular-se-calienta.json",
-  "fuentes": [
-   "https://newsblog.drexel.edu/2023/10/11/qa-what-is-still-causing-electronic-devices-to-overheat/",
-   "https://www.ornl.gov/publication/understanding-heat-generation-mechanisms-and-interplay-between-joule-heat-and-entropy",
-   "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
-  ]
- },
- {
-  "fecha": "2026-12-03",
-  "serie": "¿DE DÓNDE VIENE?",
-  "tema": "paises-bajos",
-  "pregunta": "¿Por qué se llaman Países Bajos?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?» (puesto 2), según BioBioChile y 24 Horas (las tendencias de hoy no se pudieron abrir en la sesión)",
-  "titulo": "¿Por qué se llaman Países Bajos? En 30 segundos",
-  "cifra": "26",
-  "miniatura": "BAJO EL MAR · 26 % · ¿QUÉ PAÍS? · mar sobre dique (propio) + globo · azul",
-  "spec": "publicados/2026-12-03_paises-bajos.json",
-  "fuentes": [
-   "https://www.pbl.nl/en/correction-wording-flood-risks-for-the-netherlands-in-ipcc-report",
-   "https://www.britannica.com/place/Netherlands",
-   "https://www.etymonline.com/word/Netherlands",
-   "https://kids.nationalgeographic.com/geography/countries/article/netherlands",
-   "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
-  ]
- },
- {
-  "fecha": "2026-12-04",
-  "serie": "¿POR QUÉ?",
-  "tema": "espacio-oscuro",
-  "pregunta": "¿Por qué el espacio es oscuro?",
-  "origen": "Año en Búsquedas 2025 (España): blog oficial de Google España cita «la oscuridad del espacio» entre los «porqués» del año (las listas completas están en imagen/PDF y no se pudieron abrir; tendencias de hoy no se pudieron abrir en la sesión)",
-  "titulo": "¿Por qué el espacio es oscuro? La respuesta en 30 segundos",
-  "cifra": "NEGRO",
-  "miniatura": "CIELO LUNAR · NEGRO · DE DÍA · ¿Y EL SOL? · luna + sol · violeta",
-  "spec": "publicados/2026-12-04_espacio-oscuro.json",
-  "fuentes": [
-   "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html",
-   "https://www.livescience.com/why-does-space-look-black.html",
-   "https://blog.google/intl/es-es/productos/2025-en-busquedas-de-google-espana-busca-respuestas-entre-el-apagon-la-ia-consultas-financieras-y-muchas-mas-preguntas/"
-  ]
- },
- {
-  "fecha": "2026-12-05",
-  "serie": "¿POR QUÉ?",
-  "tema": "gatos-amasan",
-  "pregunta": "¿Por qué los gatos amasan?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?» (puesto 3), según BioBioChile y 24 Horas (tendencias de hoy no se pudieron abrir en la sesión). Sábado: se usó ¿POR QUÉ? en vez de ¿MITO O VERDAD? porque la pregunta salió de lista oficial",
-  "titulo": "¿Por qué los gatos amasan? La respuesta en 30 segundos",
-  "cifra": "8",
-  "miniatura": "MAMANDO HASTA · 8 SEMANAS · ¿QUÉ RECUERDA? · huella + corazón · verde",
-  "spec": "publicados/2026-12-05_gatos-amasan.json",
-  "fuentes": [
-   "https://www.scientificamerican.com/article/why-do-cats-knead-like-theyre-making-biscuits/",
-   "https://www.livescience.com/animals/cats/why-do-cats-knead",
-   "https://theconversation.com/why-do-cats-knead-192743",
-   "https://www.petmd.com/cat/general-health/weaning-kittens",
-   "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml",
-   "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
-  ]
- },
- {
-  "fecha": "2026-12-06",
-  "serie": "¿DE DÓNDE VIENE?",
-  "tema": "gentrificacion",
-  "pregunta": "¿Qué es la gentrificación?",
-  "origen": "Año en Búsquedas 2025 (Colombia), lista «Qué es…», según Xataka Colombia (tendencias de hoy y la página oficial de Google no se pudieron abrir en la sesión)",
-  "titulo": "¿Qué es la gentrificación y de dónde viene?",
-  "cifra": "1964",
-  "miniatura": "NACIÓ EN LONDRES · 1964 · ¿QUÉ PALABRA? · casa + calendario · azul",
-  "spec": "publicados/2026-12-06_gentrificacion.json",
-  "fuentes": [
-   "https://dle.rae.es/gentrificar",
-   "https://www.ucl.ac.uk/bartlett/ideas/100-years-bartlett/ruth-glass-and-coining-gentrification",
-   "https://www.kqed.org/news/136343/gentrification-a-word-from-another-place-and-time",
-   "https://www.xataka.com.co/aplicaciones/year-in-search-2025-que-busco-colombia-google-durante-este-ano-eliminatorias-al-mundial-magnicidio-lista-clinton-ascenso-leon-xiv-busquedas-populares/amp"
-  ]
- },
- {
-  "fecha": "2026-12-07",
-  "serie": "¿POR QUÉ?",
-  "tema": "bostezos",
-  "pregunta": "¿Por qué bostezamos y por qué se contagia?",
-  "origen": "Año en Búsquedas 2025 (España): el blog oficial de Google España cita «el contagio de los bostezos» entre los «porqués» del año (tendencias de hoy no se pudieron abrir: el RSS de Trends vino vacío desde la sesión)",
-  "titulo": "¿Por qué bostezamos y por qué se contagia?",
-  "cifra": "2 DE 3",
-  "miniatura": "BOSTEZAN · 2 DE 3 · ¿SOLO AL VERLO? · luna + reloj · violeta",
-  "spec": "publicados/2026-12-07_bostezos.json",
-  "fuentes": [
-   "https://corporate.dukehealth.org/news/contagious-yawning-may-not-be-linked-empathy-still-largely-unexplained",
-   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954725",
-   "https://kids.frontiersin.org/articles/10.3389/frym.2017.00052",
-   "https://www.britannica.com/story/why-do-we-yawn",
-   "https://blog.google/intl/es-es/productos/2025-en-busquedas-de-google-espana-busca-respuestas-entre-el-apagon-la-ia-consultas-financieras-y-muchas-mas-preguntas/"
-  ]
- },
- {
-  "fecha": "2026-12-08",
-  "serie": "¿QUÉ ES?",
-  "tema": "antropoceno",
-  "pregunta": "¿Qué es el antropoceno?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «Qué es» (puesto 9), según 24 Horas (no hay edición 2026 publicada; el RSS de tendencias de AR/MX/ES vino vacío desde la sesión)",
-  "titulo": "¿Qué es el antropoceno? Explicado en 30 segundos",
-  "cifra": "HUMANA",
-  "miniatura": "LA ÉPOCA · HUMANA · ¿YA EMPEZÓ? · planeta + hoja · verde",
-  "spec": "publicados/2026-12-08_antropoceno.json",
-  "fuentes": [
-   "https://www.nature.com/articles/s41586-020-3010-5",
-   "https://wis-wander.weizmann.ac.il/node/11130",
-   "https://www.iugs.org/_files/ugd/f1fc07_40d1a7ed58de458c9f8f24de5e739663.pdf",
-   "https://www.nhm.ac.uk/discover/what-is-the-anthropocene",
-   "https://education.nationalgeographic.org/resource/anthropocene/",
-   "https://www.cbc.ca/lite/story/1.7134449",
-   "https://eos.org/articles/whats-next-for-the-anthropocene",
-   "https://phys.org/news/2024-03-human-era-earth-geological-history.pdf",
-   "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
-  ]
- },
- {
-  "fecha": "2026-12-09",
-  "serie": "¿POR QUÉ?",
-  "tema": "huemul",
-  "pregunta": "¿Por qué el huemul está en peligro de extinción?",
-  "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?» (puesto 6), según 24 Horas (no hay edición 2026 publicada; el RSS de tendencias AR/MX/ES vino vacío desde la sesión). Miércoles: se usó ¿POR QUÉ? porque la pregunta salió de lista oficial",
-  "titulo": "¿Por qué el huemul está en peligro de extinción?",
-  "cifra": "1.500",
-  "miniatura": "QUEDAN MENOS DE · 1.500 · ¿QUÉ ANIMAL? · hoja + huella · rojo",
-  "spec": "publicados/2026-12-09_huemul.json",
-  "fuentes": [
-   "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2020/12/Hippocamelus_bisulcus_17RCE_PAC.pdf",
-   "https://www.argentina.gob.ar/interior/ambiente/accion/huemul",
-   "https://news.mongabay.com/2020/02/unsung-species-one-of-earths-rarest-land-mammals-clings-to-a-hopeful-future-commentary/",
-   "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
-  ]
- },
- {
-  "fecha": "2026-12-10",
-  "serie": "EN TENDENCIA",
-  "tema": "geiser",
-  "pregunta": "¿Qué es un géiser?",
-  "origen": "El año en búsquedas 2026 de Google (México), lista «Qué» (puesto 7), página oficial trends.withgoogle.com/es-419/year-in-search/2026/mx/ (RSS de tendencias diarias bloqueado desde la sesión, 403)",
-  "titulo": "¿Qué es un géiser? Explicado en 30 segundos",
-  "cifra": "55",
-  "miniatura": "AGUA HIRVIENDO A · 55 M · ¿CÓMO PASA? · gota + sol · azul",
-  "spec": "publicados/2026-12-10_geiser.json",
-  "fuentes": [
-   "https://trends.withgoogle.com/es-419/year-in-search/2026/mx/",
-   "https://home.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
-   "https://www.nps.gov/places/old-faithful-geyser.htm",
-   "https://www.usgs.gov/observatories/yvo/news/yellowstones-thermal-areas-numbers",
-   "https://www.usgs.gov/observatories/yvo/news/how-do-geysers-work-knowledge-gained-two-centuries-scientific-research-and",
-   "https://home.nps.gov/yell/learn/kidsyouth/hydrothermal.htm",
-   "https://www.britannica.com/science/geyser"
-  ]
- },
- {
-  "fecha": "2026-12-11",
-  "serie": "¿CUÁNTO?",
-  "tema": "luz-del-sol",
-  "pregunta": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
-  "origen": "reserva (¿CUÁNTO?, viernes). RSS de tendencias bloqueado desde la sesión (403); las listas de Año en Búsquedas 2026 (MX, AR) y las notas de ES no tenían una pregunta apta (política, salud, famosos o fútbol)",
-  "titulo": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
-  "cifra": "8",
-  "miniatura": "LLEGA EN · 8 MIN · ¿TAN LEJOS? · reloj + planeta · violeta",
-  "spec": "publicados/2026-12-11_luz-del-sol.json",
-  "fuentes": [
-   "https://ssd.jpl.nasa.gov/astro_par.html",
-   "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
-   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
-   "https://phys.org/news/2013-04-sunlight-earth.pdf"
-  ]
- },
- {
-  "fecha": "2026-12-12",
-  "serie": "¿MITO O VERDAD?",
-  "tema": "temblores",
-  "pregunta": "¿Por qué está temblando tanto en el mundo?",
-  "origen": "Año en Búsquedas 2026 (Colombia), lista «¿Por qué?» (puesto 1), según Enter.co (la página oficial de Google y el RSS de tendencias no se pudieron abrir en la sesión)",
-  "titulo": "¿Por qué está temblando tanto en el mundo?",
-  "cifra": "MITO",
-  "miniatura": "TIEMBLA MÁS: · MITO · ¿QUÉ CAMBIÓ? · gráfico + lupa · rojo",
-  "spec": "publicados/2026-12-12_temblores.json",
-  "fuentes": [
-   "https://www.usgs.gov/faqs/why-are-we-having-so-many-earthquakes-has-naturally-occurring-earthquake-activity-been",
-   "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise",
-   "https://ds.iris.edu/ds/support/faq/7/is-the-number-of-earthquakes-increasing/",
-   "https://earthquakes.bgs.ac.uk/news/EQ_increase.html",
-   "https://www.enter.co/colombia/google-revela-que-buscaron-los-colombianos-en-2026-estas-fueron-las-tendencias-del-ano/"
-  ]
- },
- {
-  "fecha": "2026-12-13",
-  "serie": "¿DE DÓNDE VIENE?",
-  "tema": "febrero-28-dias",
-  "pregunta": "¿Por qué febrero tiene 28 días?",
-  "origen": "reserva (¿DE DÓNDE VIENE?, domingo). RSS de tendencias bloqueado desde la sesión (403). En Año en Búsquedas 2026 (España, blog oficial de Google) estaba «por qué Francisco es Paco», pero se descartó por falta de fuentes serias que coincidan; las listas de AR, MX y CL eran de salud, noticias o jerga",
-  "titulo": "¿Por qué febrero tiene 28 días?",
-  "cifra": "28",
-  "miniatura": "FEBRERO TIENE · 28 DÍAS · ¿MALA SUERTE? · calendario + pregunta · verde",
-  "spec": "publicados/2026-12-13_febrero-28-dias.json",
-  "fuentes": [
-   "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00548-Why-is-February-shorter-than-other-months.html",
-   "https://www.ucl.ac.uk/engage/case-studies/2021/mar/why-did-we-decide-give-february-just-28-days-when-lots-other-months-have-31-days",
-   "https://www.skyatnightmagazine.com/space-science/why-does-february-have-28-days"
-  ]
- }
+  {
+    "fecha": "2026-11-30",
+    "serie": "¿POR QUÉ?",
+    "tema": "dinosaurios",
+    "pregunta": "¿Por qué se extinguieron los dinosaurios?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?», según BioBioChile y 24 Horas (la página oficial de Google no se pudo abrir en la sesión)",
+    "titulo": "¿Por qué se extinguieron los dinosaurios? En 35 segundos",
+    "cifra": "66",
+    "miniatura": "HACE · 66 · MILLONES DE AÑOS · ¿QUÉ PASÓ? · asteroide (propio) + planeta · violeta",
+    "spec": "publicados/2026-11-30_dinosaurios.json",
+    "fuentes": [
+      "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+      "https://www.nsf.gov/science-matters/moment-changed-world",
+      "https://www.amnh.org/explore/videos/space/how-do-we-know-asteroid-hit-earth",
+      "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
+    ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "serie": "¿QUÉ ES?",
+    "tema": "capibara",
+    "pregunta": "¿Qué es un capibara?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «¿Qué es?», según BioBioChile (la página oficial de Google no muestra esa lista en texto; las tendencias de hoy no se pudieron abrir en la sesión)",
+    "titulo": "¿Qué es un capibara? El roedor más grande del mundo",
+    "cifra": "60",
+    "miniatura": "UN ROEDOR DE · 60 KG · ¿CUÁL ES? · huella + gota · verde",
+    "spec": "publicados/2026-12-01_capibara.json",
+    "fuentes": [
+      "https://animals.sandiegozoo.org/animals/capybara",
+      "https://www.nhm.ac.uk/discover/things-you-might-not-know-about-capybaras.html",
+      "https://ielc.libguides.com/sdzg/factsheets/capybaras/characteristics",
+      "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
+    ]
+  },
+  {
+    "fecha": "2026-12-02",
+    "serie": "¿CÓMO FUNCIONA?",
+    "tema": "celular-se-calienta",
+    "pregunta": "¿Por qué se calienta el celular?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?», según BioBioChile (las tendencias de hoy no se pudieron abrir en la sesión)",
+    "titulo": "¿Por qué se calienta el celular? La respuesta en 30 segundos",
+    "cifra": "85",
+    "miniatura": "SUS CHIPS, A · 85 °C · ¿TANTO CALOR? · celular (propio) + rayo · rojo",
+    "spec": "publicados/2026-12-02_celular-se-calienta.json",
+    "fuentes": [
+      "https://newsblog.drexel.edu/2023/10/11/qa-what-is-still-causing-electronic-devices-to-overheat/",
+      "https://www.ornl.gov/publication/understanding-heat-generation-mechanisms-and-interplay-between-joule-heat-and-entropy",
+      "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
+    ]
+  },
+  {
+    "fecha": "2026-12-03",
+    "serie": "¿DE DÓNDE VIENE?",
+    "tema": "paises-bajos",
+    "pregunta": "¿Por qué se llaman Países Bajos?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?» (puesto 2), según BioBioChile y 24 Horas (las tendencias de hoy no se pudieron abrir en la sesión)",
+    "titulo": "¿Por qué se llaman Países Bajos? En 30 segundos",
+    "cifra": "26",
+    "miniatura": "BAJO EL MAR · 26 % · ¿QUÉ PAÍS? · mar sobre dique (propio) + globo · azul",
+    "spec": "publicados/2026-12-03_paises-bajos.json",
+    "fuentes": [
+      "https://www.pbl.nl/en/correction-wording-flood-risks-for-the-netherlands-in-ipcc-report",
+      "https://www.britannica.com/place/Netherlands",
+      "https://www.etymonline.com/word/Netherlands",
+      "https://kids.nationalgeographic.com/geography/countries/article/netherlands",
+      "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml"
+    ]
+  },
+  {
+    "fecha": "2026-12-04",
+    "serie": "¿POR QUÉ?",
+    "tema": "espacio-oscuro",
+    "pregunta": "¿Por qué el espacio es oscuro?",
+    "origen": "Año en Búsquedas 2025 (España): blog oficial de Google España cita «la oscuridad del espacio» entre los «porqués» del año (las listas completas están en imagen/PDF y no se pudieron abrir; tendencias de hoy no se pudieron abrir en la sesión)",
+    "titulo": "¿Por qué el espacio es oscuro? La respuesta en 30 segundos",
+    "cifra": "NEGRO",
+    "miniatura": "CIELO LUNAR · NEGRO · DE DÍA · ¿Y EL SOL? · luna + sol · violeta",
+    "spec": "publicados/2026-12-04_espacio-oscuro.json",
+    "fuentes": [
+      "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question52.html",
+      "https://www.livescience.com/why-does-space-look-black.html",
+      "https://blog.google/intl/es-es/productos/2025-en-busquedas-de-google-espana-busca-respuestas-entre-el-apagon-la-ia-consultas-financieras-y-muchas-mas-preguntas/"
+    ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "serie": "¿POR QUÉ?",
+    "tema": "gatos-amasan",
+    "pregunta": "¿Por qué los gatos amasan?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?» (puesto 3), según BioBioChile y 24 Horas (tendencias de hoy no se pudieron abrir en la sesión). Sábado: se usó ¿POR QUÉ? en vez de ¿MITO O VERDAD? porque la pregunta salió de lista oficial",
+    "titulo": "¿Por qué los gatos amasan? La respuesta en 30 segundos",
+    "cifra": "8",
+    "miniatura": "MAMANDO HASTA · 8 SEMANAS · ¿QUÉ RECUERDA? · huella + corazón · verde",
+    "spec": "publicados/2026-12-05_gatos-amasan.json",
+    "fuentes": [
+      "https://www.scientificamerican.com/article/why-do-cats-knead-like-theyre-making-biscuits/",
+      "https://www.livescience.com/animals/cats/why-do-cats-knead",
+      "https://theconversation.com/why-do-cats-knead-192743",
+      "https://www.petmd.com/cat/general-health/weaning-kittens",
+      "https://www.biobiochile.cl/noticias/servicios/toma-nota/2025/12/04/lo-mas-buscado-en-google-el-2025-que-temas-marcaron-la-agenda-de-los-chilenos-este-ano.shtml",
+      "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
+    ]
+  },
+  {
+    "fecha": "2026-12-06",
+    "serie": "¿DE DÓNDE VIENE?",
+    "tema": "gentrificacion",
+    "pregunta": "¿Qué es la gentrificación?",
+    "origen": "Año en Búsquedas 2025 (Colombia), lista «Qué es…», según Xataka Colombia (tendencias de hoy y la página oficial de Google no se pudieron abrir en la sesión)",
+    "titulo": "¿Qué es la gentrificación y de dónde viene?",
+    "cifra": "1964",
+    "miniatura": "NACIÓ EN LONDRES · 1964 · ¿QUÉ PALABRA? · casa + calendario · azul",
+    "spec": "publicados/2026-12-06_gentrificacion.json",
+    "fuentes": [
+      "https://dle.rae.es/gentrificar",
+      "https://www.ucl.ac.uk/bartlett/ideas/100-years-bartlett/ruth-glass-and-coining-gentrification",
+      "https://www.kqed.org/news/136343/gentrification-a-word-from-another-place-and-time",
+      "https://www.xataka.com.co/aplicaciones/year-in-search-2025-que-busco-colombia-google-durante-este-ano-eliminatorias-al-mundial-magnicidio-lista-clinton-ascenso-leon-xiv-busquedas-populares/amp"
+    ]
+  },
+  {
+    "fecha": "2026-12-07",
+    "serie": "¿POR QUÉ?",
+    "tema": "bostezos",
+    "pregunta": "¿Por qué bostezamos y por qué se contagia?",
+    "origen": "Año en Búsquedas 2025 (España): el blog oficial de Google España cita «el contagio de los bostezos» entre los «porqués» del año (tendencias de hoy no se pudieron abrir: el RSS de Trends vino vacío desde la sesión)",
+    "titulo": "¿Por qué bostezamos y por qué se contagia?",
+    "cifra": "2 DE 3",
+    "miniatura": "BOSTEZAN · 2 DE 3 · ¿SOLO AL VERLO? · luna + reloj · violeta",
+    "spec": "publicados/2026-12-07_bostezos.json",
+    "fuentes": [
+      "https://corporate.dukehealth.org/news/contagious-yawning-may-not-be-linked-empathy-still-largely-unexplained",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3954725",
+      "https://kids.frontiersin.org/articles/10.3389/frym.2017.00052",
+      "https://www.britannica.com/story/why-do-we-yawn",
+      "https://blog.google/intl/es-es/productos/2025-en-busquedas-de-google-espana-busca-respuestas-entre-el-apagon-la-ia-consultas-financieras-y-muchas-mas-preguntas/"
+    ]
+  },
+  {
+    "fecha": "2026-12-08",
+    "serie": "¿QUÉ ES?",
+    "tema": "antropoceno",
+    "pregunta": "¿Qué es el antropoceno?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «Qué es» (puesto 9), según 24 Horas (no hay edición 2026 publicada; el RSS de tendencias de AR/MX/ES vino vacío desde la sesión)",
+    "titulo": "¿Qué es el antropoceno? Explicado en 30 segundos",
+    "cifra": "HUMANA",
+    "miniatura": "LA ÉPOCA · HUMANA · ¿YA EMPEZÓ? · planeta + hoja · verde",
+    "spec": "publicados/2026-12-08_antropoceno.json",
+    "fuentes": [
+      "https://www.nature.com/articles/s41586-020-3010-5",
+      "https://wis-wander.weizmann.ac.il/node/11130",
+      "https://www.iugs.org/_files/ugd/f1fc07_40d1a7ed58de458c9f8f24de5e739663.pdf",
+      "https://www.nhm.ac.uk/discover/what-is-the-anthropocene",
+      "https://education.nationalgeographic.org/resource/anthropocene/",
+      "https://www.cbc.ca/lite/story/1.7134449",
+      "https://eos.org/articles/whats-next-for-the-anthropocene",
+      "https://phys.org/news/2024-03-human-era-earth-geological-history.pdf",
+      "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
+    ]
+  },
+  {
+    "fecha": "2026-12-09",
+    "serie": "¿POR QUÉ?",
+    "tema": "huemul",
+    "pregunta": "¿Por qué el huemul está en peligro de extinción?",
+    "origen": "Año en Búsquedas 2025 (Chile), lista «¿Por qué?» (puesto 6), según 24 Horas (no hay edición 2026 publicada; el RSS de tendencias AR/MX/ES vino vacío desde la sesión). Miércoles: se usó ¿POR QUÉ? porque la pregunta salió de lista oficial",
+    "titulo": "¿Por qué el huemul está en peligro de extinción?",
+    "cifra": "1.500",
+    "miniatura": "QUEDAN MENOS DE · 1.500 · ¿QUÉ ANIMAL? · hoja + huella · rojo",
+    "spec": "publicados/2026-12-09_huemul.json",
+    "fuentes": [
+      "https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2020/12/Hippocamelus_bisulcus_17RCE_PAC.pdf",
+      "https://www.argentina.gob.ar/interior/ambiente/accion/huemul",
+      "https://news.mongabay.com/2020/02/unsung-species-one-of-earths-rarest-land-mammals-clings-to-a-hopeful-future-commentary/",
+      "https://www.24horas.cl/tendencias/redes-sociales/google-revela-el-ano-en-busquedas-2025-las-tres-preguntas-que-mas"
+    ]
+  },
+  {
+    "fecha": "2026-12-10",
+    "serie": "EN TENDENCIA",
+    "tema": "geiser",
+    "pregunta": "¿Qué es un géiser?",
+    "origen": "El año en búsquedas 2026 de Google (México), lista «Qué» (puesto 7), página oficial trends.withgoogle.com/es-419/year-in-search/2026/mx/ (RSS de tendencias diarias bloqueado desde la sesión, 403)",
+    "titulo": "¿Qué es un géiser? Explicado en 30 segundos",
+    "cifra": "55",
+    "miniatura": "AGUA HIRVIENDO A · 55 M · ¿CÓMO PASA? · gota + sol · azul",
+    "spec": "publicados/2026-12-10_geiser.json",
+    "fuentes": [
+      "https://trends.withgoogle.com/es-419/year-in-search/2026/mx/",
+      "https://home.nps.gov/yell/planyourvisit/exploreoldfaithful.htm",
+      "https://www.nps.gov/places/old-faithful-geyser.htm",
+      "https://www.usgs.gov/observatories/yvo/news/yellowstones-thermal-areas-numbers",
+      "https://www.usgs.gov/observatories/yvo/news/how-do-geysers-work-knowledge-gained-two-centuries-scientific-research-and",
+      "https://home.nps.gov/yell/learn/kidsyouth/hydrothermal.htm",
+      "https://www.britannica.com/science/geyser"
+    ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "serie": "¿CUÁNTO?",
+    "tema": "luz-del-sol",
+    "pregunta": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+    "origen": "reserva (¿CUÁNTO?, viernes). RSS de tendencias bloqueado desde la sesión (403); las listas de Año en Búsquedas 2026 (MX, AR) y las notas de ES no tenían una pregunta apta (política, salud, famosos o fútbol)",
+    "titulo": "¿Cuánto tarda la luz del Sol en llegar a la Tierra?",
+    "cifra": "8",
+    "miniatura": "LLEGA EN · 8 MIN · ¿TAN LEJOS? · reloj + planeta · violeta",
+    "spec": "publicados/2026-12-11_luz-del-sol.json",
+    "fuentes": [
+      "https://ssd.jpl.nasa.gov/astro_par.html",
+      "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+      "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "https://phys.org/news/2013-04-sunlight-earth.pdf"
+    ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "serie": "¿MITO O VERDAD?",
+    "tema": "temblores",
+    "pregunta": "¿Por qué está temblando tanto en el mundo?",
+    "origen": "Año en Búsquedas 2026 (Colombia), lista «¿Por qué?» (puesto 1), según Enter.co (la página oficial de Google y el RSS de tendencias no se pudieron abrir en la sesión)",
+    "titulo": "¿Por qué está temblando tanto en el mundo?",
+    "cifra": "MITO",
+    "miniatura": "TIEMBLA MÁS: · MITO · ¿QUÉ CAMBIÓ? · gráfico + lupa · rojo",
+    "spec": "publicados/2026-12-12_temblores.json",
+    "fuentes": [
+      "https://www.usgs.gov/faqs/why-are-we-having-so-many-earthquakes-has-naturally-occurring-earthquake-activity-been",
+      "https://www.usgs.gov/news/volcano-watch-are-earthquakes-rise",
+      "https://ds.iris.edu/ds/support/faq/7/is-the-number-of-earthquakes-increasing/",
+      "https://earthquakes.bgs.ac.uk/news/EQ_increase.html",
+      "https://www.enter.co/colombia/google-revela-que-buscaron-los-colombianos-en-2026-estas-fueron-las-tendencias-del-ano/"
+    ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "serie": "¿DE DÓNDE VIENE?",
+    "tema": "febrero-28-dias",
+    "pregunta": "¿Por qué febrero tiene 28 días?",
+    "origen": "reserva (¿DE DÓNDE VIENE?, domingo). RSS de tendencias bloqueado desde la sesión (403). En Año en Búsquedas 2026 (España, blog oficial de Google) estaba «por qué Francisco es Paco», pero se descartó por falta de fuentes serias que coincidan; las listas de AR, MX y CL eran de salud, noticias o jerga",
+    "titulo": "¿Por qué febrero tiene 28 días?",
+    "cifra": "28",
+    "miniatura": "FEBRERO TIENE · 28 DÍAS · ¿MALA SUERTE? · calendario + pregunta · verde",
+    "spec": "publicados/2026-12-13_febrero-28-dias.json",
+    "fuentes": [
+      "https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00548-Why-is-February-shorter-than-other-months.html",
+      "https://www.ucl.ac.uk/engage/case-studies/2021/mar/why-did-we-decide-give-february-just-28-days-when-lots-other-months-have-31-days",
+      "https://www.skyatnightmagazine.com/space-science/why-does-february-have-28-days"
+    ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "serie": "¿CÓMO FUNCIONA?",
+    "tema": "como-hacer-cafe",
+    "pregunta": "¿Cómo hacer bien el café?",
+    "origen": "El Año en la Búsqueda 2026 de Google (España), búsquedas «Cómo…», blog oficial de Google España (blog.google/intl/es-es/productos/elanoenlabusqueda2026/). RSS de tendencias no se pudo abrir desde la sesión (403). Lunes: se usó ¿CÓMO FUNCIONA? porque la pregunta es un «cómo»; «por qué los gorros tienen pompón» se descartó por falta de fuentes serias",
+    "titulo": "¿Cómo hacer bien el café? Los 2 números clave",
+    "cifra": "98 %",
+    "miniatura": "TU CAFÉ: · 98 % AGUA · ¿Y EL RESTO? · taza (propio) + gota · violeta",
+    "spec": "publicados/2026-12-14_como-hacer-cafe.json",
+    "fuentes": [
+      "https://blog.google/intl/es-es/productos/elanoenlabusqueda2026/",
+      "https://sca.coffee/s/SCA_Standard_310-2021.pdf",
+      "https://sca.coffee/s/Coffee-Standards-1.pdf"
+    ]
+  }
 ]
