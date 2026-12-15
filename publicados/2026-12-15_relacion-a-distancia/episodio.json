@@ -1,0 +1,516 @@
+{
+ "titulo": "¿Cómo llevar una relación a distancia?",
+ "musica": "morning",
+ "tomas": [
+  {
+   "hasta": "c8",
+   "escenario": "living",
+   "titulo": "LA VALIJA",
+   "zoom": 1.1,
+   "foco": 620,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 420,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "parado",
+       "esperanza"
+      ],
+      [
+       "c3",
+       "parado",
+       "duda"
+      ],
+      [
+       "c5+0.2",
+       "triste",
+       "triste"
+      ],
+      [
+       "c6+0.3",
+       "manos_cara",
+       "llorar"
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 800,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "sostener",
+       "feliz"
+      ],
+      [
+       "c2",
+       "sostener",
+       "orgullo"
+      ],
+      [
+       "c4",
+       "sostener",
+       "risa"
+      ],
+      [
+       "c7",
+       "sostener",
+       "sorpresa"
+      ]
+     ],
+     "mano": {
+      "objeto": "valija",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "pregunta",
+     "sobre": "sofi",
+     "t": "c1",
+     "dur": 1.4,
+     "tam": 0.7
+    },
+    {
+     "que": "corazon_roto",
+     "sobre": "sofi",
+     "t": "c4+0.4",
+     "dur": 1.8,
+     "tam": 0.6
+    },
+    {
+     "que": "gota",
+     "sobre": "sofi",
+     "t": "c6+0.4",
+     "dur": 1.2,
+     "tam": 0.6,
+     "dx": 40
+    },
+    {
+     "que": "exclamacion",
+     "sobre": "nico",
+     "t": "c7+0.1",
+     "dur": 1.2,
+     "tam": 0.6
+    }
+   ],
+   "sonidos": [
+    [
+     "c4",
+     "swish"
+    ],
+    [
+     "c7+0.1",
+     "boing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c11",
+   "escenario": "calle",
+   "titulo": "DÍA 1",
+   "zoom": 1.2,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "nico",
+     "x": 640,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "celular",
+       "feliz"
+      ],
+      [
+       "c9+0.2",
+       "celular",
+       "risa"
+      ],
+      [
+       "c10+0.2",
+       "celular",
+       "enamorado"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       480
+      ],
+      [
+       1.4,
+       640
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c9+0.3",
+     "dur": 1.2,
+     "tam": 0.6
+    },
+    {
+     "que": "nota",
+     "sobre": "nico",
+     "t": "c10+0.3",
+     "dur": 1.0,
+     "tam": 0.6,
+     "dx": 90
+    }
+   ],
+   "sonidos": [
+    [
+     "c9+0.3",
+     "pop"
+    ]
+   ]
+  },
+  {
+   "hasta": "c15",
+   "escenario": "dormitorio",
+   "noche": true,
+   "titulo": "DÍA 3",
+   "zoom": 1.2,
+   "foco": 640,
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "cama_acostado",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "acostado",
+       "feliz"
+      ],
+      [
+       "c12",
+       "acostado",
+       "dormido"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "zzz",
+     "sobre": "sofi",
+     "t": "c12+0.3",
+     "dur": 1.4,
+     "tam": 1.0
+    },
+    {
+     "que": "zzz",
+     "sobre": "sofi",
+     "t": "c14",
+     "dur": 1.4,
+     "tam": 1.0
+    }
+   ],
+   "sonidos": [
+    [
+     "c12+0.3",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "hasta": "c18",
+   "escenario": "living",
+   "noche": true,
+   "titulo": "MIENTRAS TANTO, NICO",
+   "zoom": 1.3,
+   "foco": 420,
+   "sin": [
+    "lampara"
+   ],
+   "personajes": [
+    {
+     "quien": "nico",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_celular",
+       "duda"
+      ],
+      [
+       "c15+0.3",
+       "sentado_celular",
+       "feliz"
+      ],
+      [
+       "c16+0.4",
+       "sentado_celular",
+       "enamorado"
+      ]
+     ],
+     "mano": {
+      "objeto": "celular",
+      "desde": 0
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "zzz",
+     "sobre": "nico",
+     "t": 0.1,
+     "dur": 1.2,
+     "tam": 0.5,
+     "dx": 120
+    },
+    {
+     "que": "corazon",
+     "sobre": "nico",
+     "t": "c16+0.5",
+     "dur": 1.6,
+     "tam": 0.7
+    }
+   ],
+   "sonidos": [
+    [
+     "c16+0.5",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "hasta": "c20",
+   "escenario": "living",
+   "titulo": "DÍA 5",
+   "zoom": 1.1,
+   "foco": 640,
+   "sin": [
+    "lampara"
+   ],
+   "muebles": [
+    [
+     "puerta",
+     1000,
+     1560,
+     {}
+    ]
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "en": "sillon_izq",
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "sentado_brazos_cruzados",
+       "aburrido"
+      ],
+      [
+       "c19",
+       "sentado",
+       "sorpresa"
+      ]
+     ]
+    }
+   ],
+   "efectos": [
+    {
+     "que": "exclamacion",
+     "sobre": "sofi",
+     "t": "c19",
+     "dur": 0.6,
+     "tam": 1.0
+    }
+   ],
+   "sonidos": [
+    [
+     "c19",
+     "bing"
+    ]
+   ]
+  },
+  {
+   "escenario": "living",
+   "titulo": "¡SORPRESA!",
+   "zoom": 1.1,
+   "foco": 680,
+   "sin": [
+    "lampara"
+   ],
+   "muebles": [
+    [
+     "puerta",
+     1000,
+     1560,
+     {}
+    ]
+   ],
+   "personajes": [
+    {
+     "quien": "sofi",
+     "x": 460,
+     "mira": 1,
+     "estados": [
+      [
+       0,
+       "manos_cara",
+       "sorpresa"
+      ],
+      [
+       "c22+0.3",
+       "manos_cara",
+       "enamorado"
+      ],
+      [
+       "c24",
+       "abrazar",
+       "risa"
+      ],
+      [
+       "c26+0.4",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       "c23+0.6",
+       460
+      ],
+      [
+       "c24",
+       560
+      ]
+     ]
+    },
+    {
+     "quien": "nico",
+     "x": 760,
+     "mira": -1,
+     "estados": [
+      [
+       0,
+       "ofrecer",
+       "nervioso"
+      ],
+      [
+       "c21+0.3",
+       "ofrecer",
+       "feliz"
+      ],
+      [
+       "c24",
+       "abrazar",
+       "enamorado"
+      ],
+      [
+       "c26+0.4",
+       "saludar_frente",
+       "feliz"
+      ]
+     ],
+     "mueve": [
+      [
+       0,
+       900
+      ],
+      [
+       1.2,
+       760
+      ],
+      [
+       "c23+0.6",
+       760
+      ],
+      [
+       "c24",
+       700
+      ]
+     ],
+     "mano": {
+      "objeto": "flores",
+      "desde": 0,
+      "hasta": "c24"
+     }
+    }
+   ],
+   "efectos": [
+    {
+     "que": "brillo",
+     "sobre": "nico",
+     "t": "c22",
+     "dur": 1.0,
+     "tam": 0.6,
+     "dx": -120,
+     "dy": 300
+    },
+    {
+     "que": "corazon",
+     "x": 630,
+     "y": 820,
+     "t": "c24+0.2",
+     "dur": 1.8
+    },
+    {
+     "que": "corazon",
+     "x": 630,
+     "y": 800,
+     "t": "c27",
+     "dur": 1.6,
+     "tam": 0.7
+    },
+    {
+     "que": "brillo",
+     "x": 640,
+     "y": 760,
+     "t": "c28+0.2",
+     "dur": 1.6,
+     "tam": 0.8
+    }
+   ],
+   "sonidos": [
+    [
+     0.1,
+     "swish"
+    ],
+    [
+     "c24+0.2",
+     "pop"
+    ]
+   ]
+  }
+ ],
+ "miniatura": {
+  "arriba": "AMOR A",
+  "grande": "DISTANCIA",
+  "pregunta": "¿LO LOGRARÍAS?",
+  "fondo": "lila",
+  "nico": [
+   "celular",
+   "enamorado",
+   "celular"
+  ],
+  "sofi": [
+   "manos_cara",
+   "llorar"
+  ],
+  "efecto": "corazon"
+ }
+}

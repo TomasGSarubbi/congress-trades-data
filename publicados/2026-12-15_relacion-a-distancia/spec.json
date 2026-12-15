@@ -1,0 +1,11 @@
+{"brand": "DOS PALITOS", "series": "A DISTANCIA", "voice": {"name": "M1", "speed": 1.05},
+ "scenes": [{"type": "episodio", "lines": [
+  {"tts": "Mucha gente busca en Google cómo llevar una relación a distancia.", "caps": ["Mucha gente busca en", "Google cómo llevar", "una relación", "a distancia."]},
+  {"tts": "Nico se va una semana de viaje, y Sofi ya lo extraña antes de que cierre la valija.", "caps": ["Nico se va una semana", "de viaje, y Sofi", "ya lo extraña antes de", "que cierre la valija."]},
+  {"tts": "Día uno: hablan por videollamada tres horas.", "caps": ["Día uno: hablan", "por videollamada", "tres horas."]},
+  {"tts": "Día tres: ella se queda dormida a mitad de la llamada, y él no corta.", "caps": ["Día tres: ella se queda", "dormida a mitad", "de la llamada,", "y él no corta."]},
+  {"tts": "Se queda mirándola dormir, como un bobo enamorado.", "caps": ["Se queda mirándola", "dormir, como un bobo", "enamorado."]},
+  {"tts": "Día cinco: suena el timbre. Es Nico, dos días antes, con flores.", "caps": ["Día cinco:", "suena el timbre.", "Es Nico,", "dos días antes,", "con flores."]},
+  {"tts": "Porque la distancia se arregla con un abrazo bien largo.", "caps": ["Porque la distancia", "se arregla con un", "abrazo bien largo."]},
+  {"tts": "Etiqueta a quien extrañas, y sigue a Dos Palitos.", "caps": ["Etiqueta a quien", "extrañas,", "y sigue a Dos Palitos."]}
+ ]}]}
