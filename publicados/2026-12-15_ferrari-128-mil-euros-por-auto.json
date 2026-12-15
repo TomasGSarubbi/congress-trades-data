@@ -1,0 +1,576 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "EMPRESA EN CIFRAS",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "miniatura": {
+  "etiqueta": "TRIMESTRE JUL–SEP 2026",
+  "arriba": "FERRARI GANA",
+  "prefijo": "€",
+  "cifra": "128.000",
+  "abajo": "POR AUTO",
+  "pregunta": "¿VENDE MUCHOS?",
+  "dibujo": {
+   "svg": "<circle cx=\"145.5\" cy=\"55.5\" r=\"42\" fill=\"#9a6a00\"/><circle cx=\"140\" cy=\"50\" r=\"42\" fill=\"#FFE08A\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><circle cx=\"140\" cy=\"50\" r=\"30.1\" fill=\"none\" stroke=\"#E0B040\" stroke-width=\"5\"/><path d=\"M154.6 35.4 A19.2 19.2 0 1 0 154.6 64.6\" fill=\"none\" stroke=\"#1c1400\" stroke-width=\"8.2\" stroke-linecap=\"round\"/><path d=\"M119.9 44.5 H145.5 M119.9 55.5 H141.8\" stroke=\"#1c1400\" stroke-width=\"7.3\" stroke-linecap=\"round\"/><g transform=\"rotate(-9 100 146)\"><ellipse cx=\"102\" cy=\"167\" rx=\"92\" ry=\"7\" fill=\"rgba(8,10,32,.35)\"/><path d=\"M2 104 H34 L38 114 H6 Z\" fill=\"#E8362E\" stroke=\"#F5F2EA\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M16 114 V124\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M6 146 L3 128 Q3 118 14 117 L46 114 Q64 94 90 94 Q112 94 130 112 L180 120 Q196 124 197 134 L196 146 L178 146 A21 21 0 0 0 136 146 L68 146 A21 21 0 0 0 26 146 Z\" fill=\"#E8362E\" stroke=\"#F5F2EA\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M66 113 Q76 101 90 101 Q106 101 120 113 Z\" fill=\"#141C48\"/><path d=\"M172 127 L188 131\" stroke=\"#FFC83D\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M92 124 L78 134\" stroke=\"#8F1712\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"47\" cy=\"146\" r=\"17\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><circle cx=\"47\" cy=\"146\" r=\"6\" fill=\"#C9D2E8\"/><circle cx=\"157\" cy=\"146\" r=\"17\" fill=\"#141C48\" stroke=\"#F5F2EA\" stroke-width=\"8\"/><circle cx=\"157\" cy=\"146\" r=\"6\" fill=\"#C9D2E8\"/></g>"
+  },
+  "fondo": "verde",
+  "titulo": "Ferrari gana casi 128.000 euros por cada auto que entrega"
+ },
+ "datos": {
+  "nota": "Todas las cifras de pantalla salen de este bloque. Montos en millones de euros, tal como los publica la empresa (resultados preliminares, sin auditar). Cocientes y variaciones: cálculo propio con código (calc.py).",
+  "periodo": "3.er trimestre de 2026: tres meses cerrados el 30/09/2026 (1/7 al 30/9, 92 días)",
+  "t3_2026": {
+   "autos_entregados": 3368,
+   "ingresos_netos_meur": 1896,
+   "ingresos_autos_y_repuestos_meur": 1586,
+   "ingresos_patrocinios_comercial_marca_meur": 220,
+   "ingresos_otros_meur": 90,
+   "ganancia_operativa_ebit_meur": 563,
+   "ganancia_neta_meur": 431
+  },
+  "t3_2025": {
+   "autos_entregados": 3401,
+   "ingresos_netos_meur": 1766,
+   "ingresos_autos_y_repuestos_meur": 1479,
+   "ganancia_operativa_ebit_meur": 503,
+   "ganancia_neta_meur": 382
+  },
+  "nueve_meses_2026": {
+   "autos_entregados": 10170,
+   "ingresos_netos_meur": 5682,
+   "ganancia_neta_meur": 1307
+  },
+  "calculo_propio": {
+   "ganancia_neta_por_auto_t3_2026_eur": 127969.12,
+   "ganancia_neta_por_auto_rango_por_redondeo_eur": [
+    127821,
+    128118
+   ],
+   "ganancia_neta_por_auto_t3_2025_eur": 112319.91,
+   "ganancia_neta_por_auto_9m_2026_eur": 128515.24,
+   "dias_del_trimestre": 92,
+   "autos_por_dia": 36.609,
+   "autos_variacion_unidades": -33,
+   "autos_variacion_pct": -0.97,
+   "ganancia_neta_variacion_meur": 49,
+   "ganancia_neta_variacion_pct": 12.83,
+   "ingresos_autos_y_repuestos_por_auto_t3_2026_eur": 470903,
+   "ingresos_autos_y_repuestos_por_auto_t3_2025_eur": 434872,
+   "ingresos_autos_y_repuestos_por_auto_variacion_pct": 8.29,
+   "margen_neto_t3_2026_pct": 22.73,
+   "ganancia_neta_por_auto_9m_2025_eur": 116228.07
+  },
+  "citas": {
+   "entregas_definicion": "Shipments: «Excluding strictly limited racing cars (such as the XX Programme and the 499P Modificata), one-off and pre-owned cars, and other special sales» (nota 12 del comunicado).",
+   "ingresos_autos": "«Revenues from Cars and spare parts were Euro 1,586 million, up 7%, thanks to a richer sports cars mix and higher personalizations.»",
+   "ganancia_operativa": "«The increase was mostly attributable to a positive product mix – mainly supported by the F80 – and higher personalizations», compensado en parte por más amortizaciones y más gasto de marketing.",
+   "pedidos": "Benedetto Vigna, CEO of Ferrari: «Our order book now reaches into 2028, and we still have two more launches to come this year.»",
+   "caracter": "«consolidated preliminary unaudited results for the third quarter and nine months ended September 30, 2026»; Maranello (Italy), November 3, 2026."
+  },
+  "fuentes": {
+   "oficial": "Ferrari N.V., comunicado de resultados del 3.er trimestre de 2026 («Strong mix and personalizations sustain Q3 growth and further 2026 guidance upgrade», 3/11/2026), anexo 99.1 del formulario 6-K presentado a la SEC: https://www.sec.gov/Archives/edgar/data/1648416/000164841626000141/fnvq32026results.htm",
+   "copia_del_comunicado": "https://finviz.com/news/413995/strong-mix-and-personalizations-sustain-q3-growth-and-further-2026-guidance-upgrade",
+   "prensa": [
+    "https://www.timeslive.co.za/motoring/2026-11-03-ferrari-raises-full-year-outlook-after-stronger-than-expected-q3-results/",
+    "https://en.ilsole24ore.com/art/ferrari-13-per-cent-431-million-profit-in-the-third-quarter-7-per-cent-1896-million-revenue-AJ6hu32B"
+   ]
+  },
+  "nueve_meses_2025": {
+   "autos_entregados": 10488,
+   "ganancia_neta_meur": 1219
+  }
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "FERRARI · 3.er TRIMESTRE DE 2026",
+   "text": "128.000",
+   "color": "amber",
+   "label": "EUROS POR AUTO",
+   "foot": "Ganancia neta de toda la empresa ÷ autos entregados (jul.–sep. de 2026).",
+   "pantalla": {
+    "rotulo": "FERRARI GANA CASI",
+    "cifra": "128.000",
+    "bajada": "EUROS POR AUTO",
+    "dibujo": "auto deportivo genérico, de costado y sin marca: entra rodando sobre una línea de ruta, le aparece encima una moneda con el signo del euro y sale hacia la derecha",
+    "pie": "Ganancia neta de toda la empresa ÷ autos entregados (jul.–sep. de 2026)."
+   },
+   "lines": [
+    {
+     "tts": "Ferrari gana casi ciento veintiocho mil euros por cada auto que entrega.",
+     "caps": [
+      "*Ferrari* gana",
+      [
+       "casi *128.000 euros*",
+       "casi ciento veintiocho mil euros"
+      ],
+      "por cada auto",
+      "que entrega."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "merge",
+   "chip": "JULIO A SEPTIEMBRE DE 2026",
+   "kicker": "LA CUENTA",
+   "a": "431 MILLONES DE €",
+   "verb": "DIVIDIDO",
+   "b": "3.368 AUTOS",
+   "result": "≈ 128.000 € POR AUTO",
+   "aCue": 2,
+   "bCue": 1,
+   "foot": "Fuente: Ferrari (resultados preliminares). Nueve meses de 2026: ≈ 128.500 € por auto.",
+   "pantalla": {
+    "meses": [
+     "JUL",
+     "AGO",
+     "SEP",
+     "DE 2026"
+    ],
+    "fraccion": {
+     "arriba": [
+      "GANANCIA NETA",
+      "MILLONES DE EUROS",
+      "431"
+     ],
+     "signo": "÷",
+     "abajo": [
+      "AUTOS ENTREGADOS",
+      "3.368"
+     ]
+    },
+    "orden": "primero aparece la fórmula (rótulos, raya y signo); después cuentan las dos cifras, cuando la voz las dice; al final, el resultado",
+    "resultado": "≈ 128.000 € POR AUTO",
+    "pie": "Fuente: Ferrari (resultados preliminares). Nueve meses de 2026: ≈ 128.500 € por auto."
+   },
+   "lines": [
+    {
+     "tts": "En tres meses entregó tres mil trescientos sesenta y ocho autos y ganó cuatrocientos treinta y un millones de euros.",
+     "caps": [
+      "En tres meses",
+      [
+       "entregó *3.368 autos*",
+       "entregó tres mil trescientos sesenta y ocho autos"
+      ],
+      [
+       "y ganó *431 millones*",
+       "y ganó cuatrocientos treinta y un millones"
+      ],
+      "de euros."
+     ],
+     "gap": 0.6
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "3.368 AUTOS EN 92 DÍAS",
+   "prefix": "≈",
+   "value": 37,
+   "color": "amber",
+   "label": "AUTOS POR DÍA",
+   "chips": [
+    {
+     "text": "EN TODO EL MUNDO",
+     "color": "outline",
+     "cue": 1
+    }
+   ],
+   "dots": {
+    "count": 37,
+    "cols": 10,
+    "color": "amber",
+    "cue": 0,
+    "dur": 1.2,
+    "label": "autos entregados por día, en promedio"
+   },
+   "pantalla": {
+    "titulo": "3.368 AUTOS ÷ 92 DÍAS",
+    "cifra": "≈ 37",
+    "bajada": "AUTOS POR DÍA",
+    "chip": "EN TODO EL MUNDO",
+    "grilla": "37 autos chicos que se encienden de a uno mientras la cifra los cuenta (filas de 10, 10, 10 y 7)",
+    "pie": "Promedio del 1 de julio al 30 de septiembre."
+   },
+   "lines": [
+    {
+     "tts": "Son unos treinta y siete autos por día.",
+     "caps": [
+      [
+       "Son unos *37 autos*",
+       "Son unos treinta y siete autos"
+      ],
+      "por día."
+     ],
+     "gap": 0.6
+    }
+   ],
+   "foot": "Promedio del 1 de julio al 30 de septiembre."
+  },
+  {
+   "type": "columns",
+   "title": "GANANCIA NETA · MILLONES DE €",
+   "max": 431,
+   "cols": [
+    {
+     "label": "3.er trim. 2025",
+     "sub": "3.401 autos",
+     "value": 382,
+     "display": "382",
+     "color": "soft"
+    },
+    {
+     "label": "3.er trim. 2026",
+     "sub": "3.368 autos",
+     "value": 431,
+     "display": "431",
+     "color": "mint",
+     "hl": true
+    }
+   ],
+   "cues": [
+    0,
+    2
+   ],
+   "pantalla": {
+    "titulo": "3.er TRIMESTRE: 2025 Y 2026",
+    "filas": [
+     "AUTOS ENTREGADOS · 2025: 3.401 · 2026: 3.368 · -1%",
+     "GANANCIA NETA · MILLONES DE € · 2025: 382 · 2026: 431 · +13%"
+    ],
+    "barras": "cada par de barras usa su propia escala (330 px = el valor más alto del par); por eso las dos de autos quedan casi iguales",
+    "remate": "MENOS AUTOS, MÁS GANANCIA",
+    "pie": "Julio a septiembre de cada año. Fuente: Ferrari, comunicado del 3 nov. 2026."
+   },
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Entregó menos autos que un año antes, pero ganó trece por ciento más.",
+     "caps": [
+      "Entregó *menos autos*",
+      "que un año antes,",
+      [
+       "pero ganó *13% más.*",
+       "pero ganó trece por ciento más."
+      ]
+     ],
+     "gap": 0.55
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "question": "¿CÓMO?",
+   "answer": "MODELOS MÁS CAROS",
+   "answerCue": 1,
+   "pantalla": {
+    "chip": "¿CÓMO?",
+    "rotulo": "SEGÚN FERRARI:",
+    "tarjetas": [
+     "MODELOS MÁS CAROS",
+     "MÁS PERSONALIZACIÓN"
+    ],
+    "dibujos": [
+     "auto con una estrella",
+     "cuatro muestras de color"
+    ],
+    "cuenta": "INGRESOS POR AUTO ENTREGADO* · ≈ 471.000 € · +8% · VS. 2025",
+    "pie": "Más modelos caros: sobre todo, el F80. *Autos y repuestos ÷ autos. No es el precio."
+   },
+   "lines": [
+    {
+     "tts": "¿Cómo? Con modelos más caros y más personalización.",
+     "caps": [
+      "¿Cómo?",
+      "Con *modelos más caros*",
+      "y más *personalización.*"
+     ],
+     "gap": 0.85
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "LISTA DE PEDIDOS",
+   "nodes": [
+    {
+     "chip": "2026",
+     "text": "Hoy",
+     "color": "soft"
+    },
+    {
+     "chip": "2027",
+     "text": "Ya pedido",
+     "color": "amber"
+    },
+    {
+     "chip": "2028",
+     "text": "Ya llega hasta acá",
+     "color": "amber"
+    }
+   ],
+   "cues": [
+    0,
+    0,
+    1
+   ],
+   "pantalla": {
+    "titulo": "LISTA DE PEDIDOS",
+    "anios": [
+     "2026",
+     "2027",
+     "2028"
+    ],
+    "rotulo": "PEDIDOS YA TOMADOS",
+    "texto": [
+     "YA LLEGA",
+     "HASTA",
+     "2028"
+    ],
+    "linea_de_tiempo": "la flecha de pedidos arranca al final de 2026, cruza todo 2027 y apenas entra en 2028: la fuente dice «into 2028», no hasta qué mes",
+    "pie": "Según su director ejecutivo (3 nov. 2026). No dijo hasta qué mes de 2028."
+   },
+   "lines": [
+    {
+     "tts": "Y su lista de pedidos ya llega hasta dos mil veintiocho.",
+     "caps": [
+      "Y su *lista de pedidos*",
+      [
+       "ya llega hasta *2028.*",
+       "ya llega hasta dos mil veintiocho."
+      ]
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "kicker": "LA CLAVE",
+   "left": "MÁS AUTOS",
+   "op": "<",
+   "right": "MÁS POR AUTO",
+   "pantalla": {
+    "arriba": [
+     "20 autos chicos, en gris",
+     "VENDER MÁS AUTOS (tachado)"
+    ],
+    "abajo": [
+     "un solo auto, grande",
+     "≈ 128.000 € POR AUTO",
+     "GANA MÁS",
+     "CON CADA UNO"
+    ],
+    "pie": "Ganancia neta ÷ autos entregados. Un año antes: ≈ 112.000 euros por auto."
+   },
+   "cta": "seguir",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "No gana por vender más autos: gana más con cada uno.",
+     "caps": [
+      "No gana por",
+      "vender *más autos:*",
+      "gana más *con cada uno.*"
+     ],
+     "gap": 0.55
+    }
+   ],
+   "foot": "Ganancia neta ÷ autos entregados. Un año antes: ≈ 112.000 euros por auto."
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuente: Ferrari, resultados al 30/9/2026. Cálculos propios. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "hyperframes": {
+  "escenas": "publicados/2026-12-15_ferrari-128-mil-euros-por-auto/",
+  "nota": "Gráficos hechos con HyperFrames: escenas.html y escenas.js de esa carpeta, armados con hf/armar.py. Los tiempos de escenas.js son los de la toma de voz de este video; si se vuelve a generar la voz (cada toma dura distinto) hay que reajustarlos a los nuevos tiempos.txt. Todas las cifras de pantalla salen del bloque «datos». Colores: la cifra central en amarillo, lo que baja en naranja y lo que sube en verde; el auto es un dibujo genérico, sin marca. En la escena 3 cada par de barras usa su propia escala (330 px = el valor más alto del par). En la escena 5 la flecha apenas entra en 2028 porque la fuente dice «into 2028» y no hasta qué mes. Los conteos duran 0,8 s o menos para que un cuadro en pausa casi nunca muestre una cifra intermedia. Los campos de cada escena fuera de «pantalla» y «lines» (type, kicker, cols, nodes…) describen la misma escena para el motor anterior, por si hiciera falta rehacerlo con él. El aviso del cierre lleva espacios de no separación en «No es recomendación de inversión.» para que esa frase quede entera en un renglón.",
+  "toma": {
+   "total": 33.212,
+   "escenas": [
+    [
+     0.0,
+     4.466666666666667
+    ],
+    [
+     4.466666666666667,
+     11.4
+    ],
+    [
+     11.4,
+     14.133333333333333
+    ],
+    [
+     14.133333333333333,
+     18.4
+    ],
+    [
+     18.4,
+     22.1
+    ],
+    [
+     22.1,
+     25.433333333333334
+    ],
+    [
+     25.433333333333334,
+     29.0
+    ],
+    [
+     29.0,
+     33.233333333333334
+    ]
+   ],
+   "subtitulos": [
+    [
+     0.2,
+     0.833,
+     "*Ferrari* gana"
+    ],
+    [
+     0.833,
+     2.52,
+     "casi *128.000 euros*"
+    ],
+    [
+     2.52,
+     3.205,
+     "por cada auto"
+    ],
+    [
+     3.205,
+     4.154,
+     "que entrega."
+    ],
+    [
+     4.554,
+     5.247,
+     "En tres meses"
+    ],
+    [
+     5.247,
+     7.859,
+     "entregó *3.368 autos*"
+    ],
+    [
+     7.859,
+     10.098,
+     "y ganó *431 millones*"
+    ],
+    [
+     10.098,
+     10.898,
+     "de euros."
+    ],
+    [
+     11.498,
+     12.952,
+     "Son unos *37 autos*"
+    ],
+    [
+     12.952,
+     13.631,
+     "por día."
+    ],
+    [
+     14.231,
+     15.149,
+     "Entregó *menos autos*"
+    ],
+    [
+     15.149,
+     16.163,
+     "que un año antes,"
+    ],
+    [
+     16.163,
+     17.95,
+     "pero ganó *13% más.*"
+    ],
+    [
+     18.5,
+     19.025,
+     "¿Cómo?"
+    ],
+    [
+     19.025,
+     20.026,
+     "Con *modelos más caros*"
+    ],
+    [
+     20.026,
+     21.361,
+     "y más *personalización.*"
+    ],
+    [
+     22.211,
+     23.186,
+     "Y su *lista de pedidos*"
+    ],
+    [
+     23.186,
+     25.042,
+     "ya llega hasta *2028.*"
+    ],
+    [
+     25.542,
+     26.077,
+     "No gana por"
+    ],
+    [
+     26.077,
+     27.195,
+     "vender *más autos:*"
+    ],
+    [
+     27.195,
+     28.556,
+     "gana más *con cada uno.*"
+    ],
+    [
+     29.106,
+     29.756,
+     "El dinero,"
+    ],
+    [
+     29.756,
+     30.964,
+     "explicado con datos."
+    ],
+    [
+     30.964,
+     31.475,
+     "Síguenos en"
+    ],
+    [
+     31.475,
+     32.312,
+     "*Cifra Clave.*"
+    ]
+   ]
+  }
+ }
+}
