@@ -1,6 +1,20 @@
 [
  {
   "chamber": "House",
+  "member": "Nancy Pelosi",
+  "owner": "Spouse",
+  "ticker": null,
+  "asset": "1635 Chestnut Street F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New L\u0000\u0000\u0000\u0000\u0000\u0000\u0000: San Francisco, CA, US D\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000: Purchase of residential investment condominium",
+  "asset_type": "OT",
+  "tx_type": "Purchase",
+  "tx_date": "11/16/2026",
+  "filed_date": "12/11/2026",
+  "amount": "$1,000,001 - $5,000,000",
+  "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+  "id": "f955efb8761a8817"
+ },
+ {
+  "chamber": "House",
   "member": "Jake Auchincloss",
   "owner": "Spouse",
   "ticker": "STT",
