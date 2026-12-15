@@ -1,0 +1,163 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿QUÉ ES?",
+ "voice": {
+  "name": "M1",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "lines": [
+    {
+     "tts": "¿Sabías que, si la Tierra fuera un agujero negro, cabría en una canica?",
+     "caps": [
+      "¿Sabías que, si la *Tierra*",
+      "fuera un agujero negro,",
+      "cabría en una *canica?*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "lines": [
+    {
+     "tts": "Entonces, ¿qué es un agujero negro?",
+     "caps": [
+      "Entonces, ¿qué es",
+      "un *agujero negro?*"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "lines": [
+    {
+     "tts": "Es una zona del espacio donde la gravedad es tan fuerte que nada puede salir.",
+     "caps": [
+      "Es una zona del espacio",
+      "donde la *gravedad*",
+      "es tan fuerte que",
+      "*nada* puede salir."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "lines": [
+    {
+     "tts": "Para escapar de la Tierra, alcanza con once kilómetros por segundo.",
+     "caps": [
+      "Para escapar de la Tierra,",
+      [
+       "alcanza con *11 km/s.*",
+       "alcanza con once kilómetros por segundo."
+      ]
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "De un agujero negro, ni siquiera la luz, que va a casi trescientos mil.",
+     "caps": [
+      "De un agujero negro,",
+      "ni siquiera *la luz,*",
+      [
+       "que va a casi *300.000.*",
+       "que va a casi trescientos mil."
+      ]
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "lines": [
+    {
+     "tts": "Muchos nacen cuando una estrella de más de veinte soles agota su combustible y se desploma sobre sí misma.",
+     "caps": [
+      "Muchos nacen cuando",
+      [
+       "una estrella de *+20 soles*",
+       "una estrella de más de veinte soles"
+      ],
+      "agota su combustible",
+      "y se *desploma*",
+      "sobre sí misma."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "lines": [
+    {
+     "tts": "En el centro de nuestra galaxia hay uno de cuatro millones de soles.",
+     "caps": [
+      "En el centro de",
+      "nuestra *galaxia* hay uno",
+      [
+       "de *4 millones* de soles.",
+       "de cuatro millones de soles."
+      ]
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "Tranquilo: está a veintisiete mil años luz.",
+     "caps": [
+      [
+       "Tranquilo: está a",
+       "Tranquilo: está a"
+      ],
+      [
+       "*27.000 años luz.*",
+       "veintisiete mil años luz."
+      ]
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: NASA; MIT y Harvard (Event Horizon Telescope, 2022). Tierra como agujero negro: cálculo propio. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "EL ESPACIO",
+  "arriba": "LA TIERRA EN UNA",
+  "cifra": "CANICA",
+  "pregunta": "¿CÓMO ASÍ?",
+  "dibujo": {
+   "svg": "<circle cx='100' cy='100' r='88' fill='none' stroke='#FFC83D' stroke-width='10' opacity='0.45'/><ellipse cx='100' cy='100' rx='92' ry='30' fill='none' stroke='#FF8A3D' stroke-width='16'/><circle cx='100' cy='100' r='52' fill='#05060A' stroke='#FFC83D' stroke-width='8'/><path d='M8 100 Q100 140 192 100' fill='none' stroke='#FFC83D' stroke-width='16'/>"
+  },
+  "dibujo2": "planeta",
+  "fondo": "azul",
+  "titulo": "¿Qué es un agujero negro? Explicado en 30 segundos"
+ }
+}

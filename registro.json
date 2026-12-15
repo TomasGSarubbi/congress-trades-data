@@ -262,5 +262,22 @@
    "https://sca.coffee/s/SCA_Standard_310-2021.pdf",
    "https://sca.coffee/s/Coffee-Standards-1.pdf"
   ]
+ },
+ {
+  "fecha": "2026-12-15",
+  "serie": "¿QUÉ ES?",
+  "tema": "agujero-negro",
+  "pregunta": "¿Qué es un agujero negro?",
+  "origen": "reserva (¿QUÉ ES?, martes). RSS de tendencias bloqueado desde la sesión (403). Las listas «Qué es» del Año en Búsquedas 2026 (AR, MX, CL según iProfesional, ITSitio, ABC Noticias y Emol; ES según Reason Why) no tenían una pregunta apta: salud (hantavirus, propofol, ébola, sarampión), política (fascismo, Malvinas, CAE), jerga o memes (therian, farmear aura, six seven, nepo baby) o ya hecha (géiser)",
+  "titulo": "¿Qué es un agujero negro? Explicado en 30 segundos",
+  "cifra": "CANICA",
+  "miniatura": "LA TIERRA EN UNA · CANICA · ¿CÓMO ASÍ? · agujero negro (propio) + planeta · azul",
+  "spec": "publicados/2026-12-15_agujero-negro.json",
+  "fuentes": [
+   "https://www.nasa.gov/universe/what-are-black-holes",
+   "https://physics.mit.edu/news/astronomers-snap-first-ever-image-of-supermassive-black-hole-sagitarrius-a/",
+   "https://news.harvard.edu/gazette/story/2022/05/second-black-hole-image-unveiled-first-from-our-galaxy/",
+   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+  ]
  }
 ]
