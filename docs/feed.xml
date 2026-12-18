@@ -6,7 +6,21 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>8 congressional trades disclosed on 17 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>8 trades disclosed by 2 members (4 buys, 4 sells). Largest: Steve Cohen — US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026, BUY, $250,001 – $500,000.</description>
+    </item>
+    <item>
+      <title>10 congressional trades disclosed on 16 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>10 trades disclosed by 3 members (6 buys, 4 sells). Largest: Scott H. Peters — Los Angeles CNTY EXCISE, SELL, $500,001 – $1,000,000.</description>
+    </item>
     <item>
       <title>94 congressional trades disclosed on 15 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -202,20 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
       <description>2 trades disclosed by 2 members (0 buys, 2 sells). Largest: Nancy Pelosi — Warner Bros. Discovery, Inc. - Series A Common Stock (WBD), SELL, $50,001 – $100,000.</description>
-    </item>
-    <item>
-      <title>9 congressional trades disclosed on 5 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>9 trades disclosed by 3 members (6 buys, 3 sells). Largest: Josh Gottheimer — PT Telekomunikasi Indonesia, Tbk (TLK), SELL, $1,001 – $15,000.</description>
-    </item>
-    <item>
-      <title>6 congressional trades disclosed on 4 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>6 trades disclosed by 2 members (1 buys, 5 sells). Largest: Mike Kelly — North Carolina Hsg Fin Agy Hom, BUY, $50,001 – $100,000.</description>
     </item>
   </channel>
 </rss>
