@@ -6,7 +6,14 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>28 congressional trades disclosed on 18 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>28 trades disclosed by 2 members (20 buys, 8 sells). Largest: Dan Newhouse — Accenture plc Class A Ordinary Shares (ACN), SELL · partial, $1,001 – $15,000.</description>
+    </item>
     <item>
       <title>8 congressional trades disclosed on 17 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-09</guid>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
       <description>3 trades disclosed by 2 members (2 buys, 1 sells). Largest: Thomas Suozzi — US Treasury Bill, BUY, $15,001 – $50,000.</description>
-    </item>
-    <item>
-      <title>2 congressional trades disclosed on 6 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>2 trades disclosed by 2 members (0 buys, 2 sells). Largest: Nancy Pelosi — Warner Bros. Discovery, Inc. - Series A Common Stock (WBD), SELL, $50,001 – $100,000.</description>
     </item>
   </channel>
 </rss>

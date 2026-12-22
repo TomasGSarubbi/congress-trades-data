@@ -17,6 +17,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/christopher-a-coons.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/cleo-fields.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/cory-a-booker.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/dan-newhouse.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/daniel-meuser.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/daniel-s-goldman.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/darrell-issa.html</loc></url>
@@ -39,6 +40,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/john-boozman.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/john-fetterman.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/john-j-mcguire-iii.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/john-james.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/john-w-hickenlooper.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/john-w-rose.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/member/jonathan-l-jackson.html</loc></url>
@@ -94,11 +96,13 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/adbe.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/adi.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/adsk.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/aee.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/aeis.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/aep.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/agio.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/aio.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/akam.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/alb.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/alc.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/algm.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/alks.html</loc></url>
@@ -114,6 +118,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/amp.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/amzn.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/anet.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/ant.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/aort.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/apd.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/apg.html</loc></url>
@@ -129,6 +134,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/avav.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/avgo.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/avuv.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/axp.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/azn.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/azo.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/azta.html</loc></url>
@@ -143,6 +149,8 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/bhe.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/biib.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/bj.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/bkng.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/bkr.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/blk.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/bnpqf.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/bns.html</loc></url>
@@ -236,6 +244,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/ese.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/etn.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/etv.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/evrg.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/f.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/fang.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/fds.html</loc></url>
@@ -261,6 +270,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gehc.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gehcv.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gem.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gev.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gh.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gigb.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/gis.html</loc></url>
@@ -510,6 +520,7 @@
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/viav.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/vik.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/vlto.html</loc></url>
+  <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/vmrk.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/vnqi.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/vrsk.html</loc></url>
   <url><loc>https://tomasgsarubbi.github.io/congress-trades-data/ticker/vrt.html</loc></url>
