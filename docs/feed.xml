@@ -6,7 +6,21 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>33 congressional trades disclosed on 22 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description>33 trades disclosed by 1 member (15 buys, 18 sells). Largest: John Boozman — Costco Wholesale Corporation - Common Stock (COST), SELL, $1,001 – $15,000.</description>
+    </item>
+    <item>
+      <title>37 congressional trades disclosed on 21 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>37 trades disclosed by 1 member (26 buys, 11 sells). Largest: Jared Moskowitz — Amazon.com, Inc. - Common Stock (AMZN), SELL · partial, $100,001 – $250,000.</description>
+    </item>
     <item>
       <title>28 congressional trades disclosed on 18 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -202,20 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-11</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <description>4 trades disclosed by 2 members (3 buys, 1 sells). Largest: Richard W. Allen — US Treasury Note 4% DUE 7/31/29 (91282CLC3), BUY, $15,001 – $50,000.</description>
-    </item>
-    <item>
-      <title>66 congressional trades disclosed on 10 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <description>66 trades disclosed by 2 members (35 buys, 31 sells). Largest: Gilbert Cisneros — Wisconsin State Health &amp; Educational Facilities Authority Rev. Bonds, SELL, $250,001 – $500,000.</description>
-    </item>
-    <item>
-      <title>3 congressional trades disclosed on 9 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>3 trades disclosed by 2 members (2 buys, 1 sells). Largest: Thomas Suozzi — US Treasury Bill, BUY, $15,001 – $50,000.</description>
     </item>
   </channel>
 </rss>
