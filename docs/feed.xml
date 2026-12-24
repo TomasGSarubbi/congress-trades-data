@@ -6,13 +6,20 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
     <item>
-      <title>33 congressional trades disclosed on 22 Dec 2026</title>
+      <title>1 congressional trades disclosed on 23 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>1 trades disclosed by 1 member (0 buys, 1 sells). Largest: Dwight Evans — NVIDIA Corporation - Common Stock (NVDA), SELL, $1,001 – $15,000.</description>
+    </item>
+    <item>
+      <title>3092 congressional trades disclosed on 22 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
       <guid isPermaLink="false">capitol-radar-2026-12-22</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description>33 trades disclosed by 1 member (15 buys, 18 sells). Largest: John Boozman — Costco Wholesale Corporation - Common Stock (COST), SELL, $1,001 – $15,000.</description>
+      <description>3092 trades disclosed by 4 members (1769 buys, 1323 sells). Largest: Kevin Hern — Rockwell Automation, Inc. Common Stock (ROK), SELL · partial, $100,001 – $250,000.</description>
     </item>
     <item>
       <title>37 congressional trades disclosed on 21 Dec 2026</title>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-12</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>19 trades disclosed by 1 member (9 buys, 10 sells). Largest: David J. Taylor — Eaton Corporation, PLC Ordinary Shares (ETN), BUY, $1,001 – $15,000.</description>
-    </item>
-    <item>
-      <title>4 congressional trades disclosed on 11 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>4 trades disclosed by 2 members (3 buys, 1 sells). Largest: Richard W. Allen — US Treasury Note 4% DUE 7/31/29 (91282CLC3), BUY, $15,001 – $50,000.</description>
     </item>
   </channel>
 </rss>
