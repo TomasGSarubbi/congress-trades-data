@@ -2,6 +2,7 @@
 # Prepara una sesion nueva para producir Shorts de Cifra Clave.
 # Se puede correr todas las veces que haga falta: solo instala o descarga lo que falta.
 #   bash setup.sh
+# La primera vez tarda unos 4 minutos (descarga 4 GB): correrlo con un limite de tiempo de 10 minutos. Si se corta, volver a correrlo.
 # Los modelos quedan en $CIFRA_CACHE (por defecto ~/.cache/cifra-clave):
 #   chatterbox/  la voz del canal          supertonic/  la voz de reserva          oido/  Whisper, que controla la pronunciacion
 #   kokoro/      la voz de los primeros videos (solo hace falta para rehacerlos)
@@ -19,10 +20,11 @@ pipi() { pip install --break-system-packages -q "$@" 2>/dev/null || pip install 
 
 command -v ffmpeg >/dev/null && ok "ffmpeg" || bad "ffmpeg"
 
-python3 -c "import num2words" 2>/dev/null || pipi --upgrade setuptools wheel   # sin esto a veces falla num2words (docopt)
+# num2words se instala sin docopt: solo lo usa su linea de comandos y en un contenedor nuevo no compila
+python3 -c "import num2words" 2>/dev/null || pipi --no-deps num2words
 python3 -c "import scipy, PIL" 2>/dev/null || pipi scipy pillow
 python3 -c "import scipy, PIL" 2>/dev/null && ok "sonido e imagenes: scipy + pillow" || bad "scipy / pillow"
-python3 -c "import sherpa_onnx, num2words, soundfile, numpy" 2>/dev/null || pipi "sherpa-onnx==2.0.3" num2words soundfile || pipi sherpa-onnx num2words soundfile
+python3 -c "import sherpa_onnx, num2words, soundfile, numpy" 2>/dev/null || pipi "sherpa-onnx==2.0.3" soundfile || pipi sherpa-onnx soundfile
 python3 -c "import sherpa_onnx, num2words, soundfile, numpy" 2>/dev/null && ok "voz y oido: sherpa-onnx + num2words + soundfile" || bad "sherpa-onnx / num2words / soundfile"
 
 python3 -c "import kokoro_onnx" 2>/dev/null || pipi "kokoro-onnx==0.6.1" || pipi kokoro-onnx
@@ -52,7 +54,9 @@ HF="https://huggingface.co/onnx-community/chatterbox-multilingual-ONNX/resolve/4
 getcb() {  # archivo  sha256
   local f="$CACHE/chatterbox/$1"; mkdir -p "$(dirname "$f")"
   [ -s "$f" ] && [ -f "$f.ok-$2" ] && return 0
-  curl -fL --retry 3 --retry-delay 2 -sS -o "$f.part" "$HF/$1" && echo "$2  $f.part" | sha256sum -c --status && mv "$f.part" "$f" && touch "$f.ok-$2"
+  # si una corrida anterior se corto a mitad de la descarga, sigue desde donde quedo
+  echo "$2  $f.part" | sha256sum -c --status 2>/dev/null || curl -fL -C - --retry 3 --retry-delay 2 -sS -o "$f.part" "$HF/$1"
+  if echo "$2  $f.part" | sha256sum -c --status 2>/dev/null; then mv "$f.part" "$f" && touch "$f.ok-$2"; else rm -f "$f.part"; return 1; fi
 }
 CB=(
   tokenizer.json 29d48c4a178f6af3ad5130097c34744639e9294847b38a7b912c8c68027cb819
