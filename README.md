@@ -10,7 +10,7 @@ Esta rama (`shorts-kit`) es independiente del resto del repo: no toca `main` ni 
 | Archivo | Para qué |
 |---|---|
 | `setup.sh` | Prepara una sesión nueva (voz, fuentes, Chrome). Correrlo siempre primero. |
-| `make_audio.py` | Voz (Supertonic 3, `M1`) + control automático de pronunciación + tiempos de cada subtítulo. |
+| `make_audio.py` | Voz (Chatterbox, `AR1`, acento argentino) + control automático de pronunciación + tiempos de cada subtítulo. |
 | `engine.html` | Motor de escenas animadas. No se edita para un video normal. |
 | `lienzo/` | **Escenas ilustradas** (desde el 25/12/2026): fondos, dibujos, textos, música y efectos, control y filmación. Sección 1b. |
 | `hf/` | Gráficos con HyperFrames: solo respaldo. |
@@ -227,14 +227,17 @@ y la segunda con el 2.
 
 ```json
 {"brand": "CIFRA CLAVE", "series": "CONCEPTO",
- "voice": {"name": "M1", "speed": 1.1},
+ "voice": {"name": "AR1"},
  "scenes": [ {"type": "...", "lines": [...]}, ... ]}
 ```
 
-**Voz.** La del canal es `M1` a velocidad `1.1` (Supertonic 3, 44,1 kHz): no cambiarla de un video a otro.
-Esta voz lee las letras tal cual y con palabras mal escritas a propósito pronuncia peor: en `tts` se
-escribe con ortografía normal y solo se cambia la grafía de un nombre extranjero si el control lo marca.
-Hay otras nueve voces (`M2` a `M5`, `F1` a `F5`) por si el dueño del canal pide un cambio. Los specs de
+**Voz.** La del canal es `AR1` (hombre, acento argentino, Chatterbox; elegida por el dueño el 25/12/2026): no cambiarla de un
+video a otro. Cambia el acento, no el guion: se sigue escribiendo en español neutro. Los números van en letras y la ortografía es la
+normal. Es más lenta que la anterior: el audio de un Short tarda varios minutos, así que `make_audio.py` se corre en segundo
+plano y se espera a que termine. Cada toma sale distinta y a veces agrega o cambia una palabra; el control la rehace solo, hasta seis
+veces. Si igual queda un «AVISO VOZ», reescribir esa frase. Si aparece «AVISO MOTOR», no se pudo usar esta voz y el video salió con
+la anterior (`{"name": "M1", "speed": 1.1}`, Supertonic 3): decirlo en las notas. Detalles y licencia en `voces/LEEME.md`.
+Supertonic trae otras nueve voces (`M2` a `M5`, `F1` a `F5`). Los videos del 24/11 al 15/12/2026 usan `M1`. Los specs de
 `publicados/` hasta el 23/11/2026 usan la voz anterior (`{"name": "em_alex", "speed": 1.0, "lang": "es-419"}`,
 Kokoro) y se pueden rehacer tal cual.
 
@@ -469,7 +472,8 @@ promedio visto, entre los videos con flechas y los anteriores (hasta el 02/12/20
 ---
 
 Fuentes tipográficas: Anton e Inter, bajo SIL Open Font License 1.1 (ver `fonts/`).
-Voz: Supertonic 3 (Supertone Inc., licencia BigScience OpenRAIL-M: admite uso comercial y pide avisar
+Voz: Chatterbox multilingüe (Resemble AI, licencia MIT), con acento tomado de OpenSLR 61 (CC BY-SA 4.0); ver `voces/LEEME.md`.
+Voz de reserva: Supertonic 3 (Supertone Inc., licencia BigScience OpenRAIL-M: admite uso comercial y pide avisar
 que el contenido es generado por máquina) mediante `sherpa-onnx` (Apache 2.0).
 Control de pronunciación: Whisper large-v3-turbo (OpenAI, licencia MIT) mediante `sherpa-onnx`.
 Voz de los videos hasta el 23/11/2026: Kokoro (Apache 2.0) mediante `kokoro-onnx`.
