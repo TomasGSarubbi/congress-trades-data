@@ -12,6 +12,9 @@ Hipótesis a comprobar con los primeros 20 videos:
 - Dar la respuesta corta antes del segundo 8 mejora el porcentaje visto frente a guardarla para el final.
 - Las preguntas de siempre (naturaleza, cuerpo, animales) traen público más tiempo; las de tendencia, picos cortos.
 
+- **25/12/2026 · escenas ilustradas, música y efectos.** Los Shorts pasan de gráficos chicos sobre fondo azul a escenas a pantalla
+  completa (sección 1b del README). Comparar la retención, sobre todo la de los primeros 3 segundos, con la de los videos hasta el 15/12/2026.
+
 ## Registro de aprendizajes
 
 _(vacío: completar con el primer corte de métricas)_

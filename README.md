@@ -14,7 +14,8 @@ El nombre del canal es provisorio: si cambia, se cambian `brand`, `brandLines` y
 | `setup.sh` | Prepara una sesión nueva (voz, fuentes, Chrome). Correrlo siempre primero. |
 | `make_audio.py` | Voz (Supertonic 3, `M1`) + control automático de pronunciación + tiempos de cada subtítulo. |
 | `engine.html` | Motor de escenas animadas. No se edita para un video normal. |
-| `hf/` | Gráficos con HyperFrames (desde el 08/12/2026): `armar.py` arma el proyecto, `hf.sh` corre la CLI fijada, `final.py` revisa el `.mp4`. Sección 1b. |
+| `lienzo/` | **Escenas ilustradas** (desde el 25/12/2026): fondos, dibujos, textos, música y efectos, control y filmación. Sección 1b. |
+| `hf/` | Gráficos con HyperFrames: solo respaldo. |
 | `render.py` | Motor anterior (respaldo) y hoja de contactos del video final (`sheet`). |
 | `miniatura.py` | Hace la miniatura vertical (9:16) de cada video y su hoja de control (sección 8). |
 | `publicados/` | El spec de cada video ya hecho de este canal. Permiten rehacer un video (por ejemplo, si cambia el nombre del canal). |
@@ -33,26 +34,21 @@ bash kit/setup.sh                       # termina con "LISTO"; si dice "HAY FALT
 W=trabajo; mkdir -p $W
 # escribir $W/spec.json (secciones 2 a 4) y su bloque "miniatura" (sección 8)
 python3 -I kit/make_audio.py $W/spec.json $W              # voz + control: "OIDO: N de N", sin "AVISO VOZ"
-# escribir $W/escenas.html y $W/escenas.js: los gráficos de cada escena en HyperFrames (sección 1b), con los tiempos de $W/tiempos.txt
-python3 kit/hf/armar.py $W                                # arma $W/hf/ y escribe $W/tiempos.txt: "ARMADO"
-bash kit/hf/hf.sh $W/hf check --json                      # 0 errores; leer los avisos (sección 1b)
-bash kit/hf/hf.sh $W/hf snapshot --at <tiempos> --no-end -o revision    # mirar $W/hf/revision/contact-sheet.jpg y cuadros a tamaño completo
-bash kit/hf/hf.sh $W/hf render --output $PWD/pregunta-clave_AAAA-MM-DD_tema.mp4    # 3–5 minutos
-python3 kit/hf/final.py $W pregunta-clave_AAAA-MM-DD_tema.mp4      # tiene que terminar en "OK"
+# escribir $W/escenas.js: los dibujos de cada escena (sección 1b)
+python3 kit/lienzo/filmar.py hoja $W                      # "CONTROL OK"; mirar $W/hoja.jpg y corregir
+python3 kit/lienzo/filmar.py cuadro $W 3.2 12.5 20        # mirar $W/cuadros/ a tamaño completo
+python3 kit/lienzo/filmar.py video $W pregunta-clave_AAAA-MM-DD_tema.mp4    # alrededor de 1 minuto; tiene que terminar en "OK"
 python3 kit/render.py sheet pregunta-clave_AAAA-MM-DD_tema.mp4 $W/final.jpg     # mirar el archivo final
 python3 kit/miniatura.py $W/spec.json $W pregunta-clave_AAAA-MM-DD_tema_miniatura.jpg   # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg (sección 8)
 ```
 
-Desde el 08/12/2026 los gráficos se hacen con **HyperFrames** (skill instalada en `.claude/skills/hyperframes`, fijada; ver
-`.claude/skills/HYPERFRAMES-VERSION.md`). El motor anterior (`engine.html` + `render.py build/stills/video/finish`) queda
-solo como respaldo: si HyperFrames no arranca o no renderiza después de un reintento, se hace el video con el motor anterior
-(los pasos de siempre) y se avisa en las notas.
+Los gráficos son **escenas ilustradas** hechas con `lienzo/` (sección 1b). HyperFrames (`hf/`) y el motor anterior (`engine.html`) quedan solo como respaldo.
 
 - Si `make_audio.py` deja un `AVISO VOZ`, esa frase no se entendió: reescribirla en `tts` (otra palabra,
   otro orden, o unirla con la frase vecina) y volver a correr. No se filma con avisos pendientes,
   salvo que lo único distinto sea un nombre propio que quedó bien dicho.
 - Si cambia una frase (`tts` o `caps`): volver a correr desde `make_audio.py`.
-- Si cambia solo un gráfico: corregir `escenas.html` / `escenas.js` y volver a correr desde `armar.py`.
+- Si cambia solo un gráfico: corregir `escenas.js` y volver a correr `filmar.py hoja`.
 - Un solo render completo por video: los errores se cazan antes, en los cuadros de revisión.
 - La miniatura es obligatoria: ningún video se entrega sin ella. Su bloque `miniatura` se escribe en el mismo `spec.json`;
   cambiarlo no obliga a rehacer ni el audio ni el video.
@@ -60,44 +56,61 @@ solo como respaldo: si HyperFrames no arranca o no renderiza después de un rein
 
 ---
 
-## 1b. Gráficos con HyperFrames
+## 1b. Escenas ilustradas (el estilo del canal desde el 25/12/2026)
 
-Antes de escribir la primera escena, leer `kit/.claude/skills/hyperframes/SKILL.md` (el contrato) y, para Shorts,
-`references/types/vertical.md`, `references/types/data.md` y `references/motion.md` de esa misma carpeta. No mandar la
-«nota de uso» a HeyGen que propone la skill: estas corridas son automáticas.
+El dueño eligió este estilo: escenas a pantalla completa, con dibujos grandes, colores fuertes que cambian en cada escena,
+cifras gigantes con contorno, cámara y objetos que se mueven, música y efectos. Reemplaza a los gráficos chicos sobre fondo azul.
+Todo está en `kit/lienzo/`. **No se usa HyperFrames** (`hf/`) salvo como respaldo.
 
-**Qué pone solo `armar.py` (no se escribe a mano):** la marca y la serie arriba a la izquierda, los subtítulos (franja fija de
-1090 a 1240 px de alto), los llamados a la acción del `spec.json` (`cta`, `ctaCue`, `ctaDur`, `ctaY`, `ctaText`, si el canal los
-usa), el cierre de la escena `outro` (`brandLines`, `tagline`, `footnote`), la voz, las fuentes Anton e Inter y GSAP local
-(sin internet). El video dura lo que la voz más medio segundo.
+**Antes de escribir, mirar** `kit/lienzo/ejemplos/`: `petroleo.jpg` y `agujero-negro.jpg` (así se tiene que ver) y sus
+`.js` (así se escribe). Sirven de modelo de nivel, no de plantilla: no se copian sus escenas cambiando el número.
 
-**Qué se escribe a mano, en dos archivos de la carpeta de trabajo:**
-- `escenas.html`: un bloque `<style>` con las clases propias y, por cada escena de contenido (todas menos `outro`), un
-  `<div id="sN" class="clip abs" data-start="…" data-duration="…" data-track-index="N" style="inset:0">` con el gráfico
-  adentro. `data-start` y `data-duration` salen de `tiempos.txt` (inicio y fin de la escena). Ids únicos con prefijo
-  (`s2-barra1`).
-- `escenas.js`: solo líneas `tl.fromTo(...)` en **tiempo absoluto del video**: cada cosa aparece en el segundo en que la voz
-  la nombra (el inicio del subtítulo correspondiente en `tiempos.txt`). Siempre `fromTo`, nunca `from`. Nada de
-  `Math.random()`, `Date.now()`, temporizadores ni `repeat: -1`. Animar transformaciones y opacidad, no `left/top/width/height`,
-  y no poner `transform` en el CSS de un elemento que GSAP mueve (envolverlo en otro `div` si hace falta girarlo).
-- Variables de color disponibles: `--amber`, `--mint`, `--coral`, `--sky`, `--soft`, `--muted`, `--text`, `--ink` y `--accent`
-  (el color de la marca). Clases listas: `abs`, `anton`, `foot` (línea chica de fuente debajo del gráfico, a 1000 px).
+**Qué se escribe a mano:** un solo archivo, `$W/escenas.js`, con una escena por cada una del `spec.json`, en el mismo orden:
 
-**Diseño (las mismas reglas de siempre, ahora a mano):**
-- Todo el contenido entre 470 y 1040 px de alto y entre 120 y 880 px de ancho (debajo de 840 px de alto, hasta 780 px):
-  arriba está la marca, abajo los subtítulos y la interfaz de las apps.
-- El cuadro 0 ya muestra el gancho (la cifra o la pregunta), nunca negro. Un cambio visual cada 2 a 4 segundos.
-- Texto de pantalla de 28 px o más; cifras en Anton grande. Los tipos de escena de la sección 4 (cifra gigante, línea,
-  columnas, barras, dona, personas, pasos…) siguen siendo el menú de ideas: se dibujan con HTML, SVG y CSS.
-- Antes de inventar un efecto, gráfico o transición, buscar en el registro de HyperFrames (`/hyperframes-registry`).
-- Mientras dura el llamado de like, dejar libre la franja derecha (de 780 a 1080 px de ancho) a la altura de `ctaY`:
-  el motor nuevo no achica la escena.
+```js
+import * as B from '/lienzo/base.js'; import * as A from '/lienzo/arte.js';
+const {c,W,H,T,tag,pie,ez,sp,pop,cuenta,num,lerp,Easing}=B;      // c = contexto 2D de un lienzo de 1080x1920
+export const musica='finance_drive';   // editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive
+export const escenas=[
+ {entra:'barrido', colorEntra:'#0B2A4A',                           // corte, destello, barrido, circulo, telon
+  efectos:q=>[[q[1],'stamp',.6]],                                  // [segundo, efecto, volumen]
+  dibujo(l,q,d){                                                   // l = segundos desde que empezó la escena, d = cuánto dura
+   B.cielo(['#3B0A2A','#A3122F','#FF5A36']);                       // 1) fondo que llena el cuadro
+   A.barril(c,430,1330,1.1);                                       // 2) dibujo grande
+   T('-6%',540,480,350,{p:pop(l,q[1]),color:'#FFD23F'});           // 3) cifra, cuando la voz la dice
+   pie('Fuente: …',1515)}},                                        // 4) fuente del dato
+];
+```
 
-**Control (`hf.sh … check --json`):** 0 errores. Los avisos `outside_safe_zone` de «LIKE» y «SÍGUENOS» son esperables (apuntan
-a los botones de las apps), igual que `nested_structure_needs_subcomposition` y `timeline_track_too_dense`. Los demás
-(`content_overlap`, `line_unread`, texto chico, fuera de zona segura) se corrigen o se justifican en las notas.
-Después, `snapshot` con un tiempo en el medio de cada escena, uno en cada llamado a la acción y uno en el cierre; mirar la
-hoja y al menos tres cuadros a tamaño completo, igual que antes. Un solo render completo por video.
+- **Los tiempos salen de `q`**: `q[0]`, `q[1]`… es el segundo en que empieza cada subtítulo de la escena. No escribir segundos fijos:
+  así, si se regraba la voz, todo sigue en su lugar.
+- **Lo pone solo la página** (no se dibuja): la marca, los subtítulos (a 1430 px de alto), los llamados `cta` del spec, los textos del
+  cierre, el zoom lento y la transición. La escena `outro` lleva solo el fondo, con el dibujo entre 850 y 1330 px.
+- **Textos:** `T` (título con contorno), `tag` (cartel de color), `pie` (fuente). `p` es la escala: con `pop(l,q[1])` aparece con rebote.
+  `cuenta(l,desde,dur,fin)` hace correr un número y `num(n,dec)` lo escribe en formato español.
+- **Fondos** (`base.js`): `cielo`, `rayos`, `brillo`, `estrellas`, `ruta`, `mitades`, `focos`, `ciudad`, `piso`.
+- **Dibujos** (`arte.js`): `car`, `carTop`, `coin`, `stack` (pila de monedas), `barril`, `gota`, `bomba` (de petróleo), `avion`, `nube`, `surtidor`,
+  `billete`, `casa`, `banco`, `persona` (sin rasgos), `calendario`, `flecha`, `llama`, `tierra`, `sol`, `agujeroNegro`, `cohete`, `galaxia`,
+  `hills`, `pine`. **Lo que falte se dibuja en `escenas.js`** con formas simples, dos o tres tonos por objeto y sin logos.
+- **Efectos:** whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping, paper_flip, data_tick, glitch, shutter, stamp.
+  De uno a tres por escena, en el momento justo.
+
+**Cómo se arma un buen cuadro**
+- Título de 160 a 700 px de alto, dibujo de 700 a 1330, subtítulo a 1430, fuente a 1515. Debajo de 1590 no va texto: lo tapan las apps.
+- El cuadro 0 ya muestra el gancho completo, con la cifra. Algo cambia o se mueve cada 1 a 2 segundos, siempre cuando la voz lo dice.
+- Un dibujo protagonista por escena, grande (más de 500 px), que muestre la idea y no solo la decore.
+- **Cada escena con otra paleta y otro escenario**, y cada video con otros: mirar el anterior en `publicados/` y no repetir su
+  escenario de apertura, su música ni el orden de sus transiciones. YouTube no monetiza videos que parecen de plantilla.
+- Los números y las posiciones de un gráfico salen de los datos del spec, con su escala; nunca a ojo ni de memoria.
+
+**Control.** `filmar.py hoja` saca `$W/hoja.jpg` y avisa textos pisados, cortados o chicos. Tiene que decir «CONTROL OK». Después mirar la hoja
+y tres cuadros a tamaño completo (`filmar.py cuadro $W 3.2 12.5 20`): que se entienda sin sonido, que nada tape un título y que cada
+número sea el de la fuente. `filmar.py video` filma una sola vez, mezcla la voz con la música y los efectos, y termina en «OK».
+El motor de tiempos y el sonido vienen de `doorlessai/explainer-video` (licencia MIT, en `lienzo/motor/`).
+
+**Respaldo.** Si `filmar.py` no arranca después de un reintento, usar el camino anterior: `hf/armar.py`, `hf.sh check`, `hf.sh render`
+(`hf/plantilla.html` y los ejemplos con `escenas.html` en `publicados/` muestran cómo) y avisarlo en las notas.
+
 ---
 
 ## 2. Guía editorial
@@ -239,7 +252,7 @@ Kokoro) y se pueden rehacer tal cual.
 
 Colores disponibles en cualquier campo `color`: `amber` (destacado), `mint` (positivo),
 `coral` (negativo o alerta), `soft` (neutro), `white`; en chips también `outline`.
-El motor ya respeta las zonas seguras de Shorts: no hay que calcular posiciones.
+(Los `type` y campos de esta tabla describen la idea de cada escena; el dibujo se hace en `escenas.js`, sección 1b, y los campos propios del motor anterior son opcionales.)
 `foot` (opcional en cualquier escena) pone una línea chica de fuente debajo del gráfico;
 no usarlo en `line`, `split`, `columns` ni en `stat` con `dots`, que ocupan ese lugar.
 
@@ -277,8 +290,8 @@ Los archivos de `ejemplos/` (de Cifra Clave) y, cuando los haya, los de `publica
 
 ## 5. Control de calidad (antes del render completo)
 
-`render.py stills` sin tiempos saca dos cuadros por escena (mitad y final). Abrir
-`stills/sheet.jpg` **y al menos tres cuadros a tamaño completo** (`stills/tNN.NN.jpg`). Revisar:
+`lienzo/filmar.py hoja` saca los cuadros de cada escena y avisa textos pisados o cortados. Abrir
+`$W/hoja.jpg` **y al menos tres cuadros a tamaño completo** (`filmar.py cuadro`). Revisar:
 
 1. Nada se pisa, nada se corta, nada toca los bordes.
 2. Cada número en pantalla es el de la fuente (comparar uno por uno) y coincide con lo que dice la voz.
@@ -313,8 +326,9 @@ miniatura, su título y su descripción, sin nada mezclado en el medio.
    - **Hashtags**: 3 a 5, con `#Shorts` y `#curiosidades`.
 4. La respuesta final repite título y descripción y recuerda en una línea cómo se sube la miniatura (sección 8).
 
-Después, guardar el spec (con su bloque `miniatura`) en `publicados/AAAA-MM-DD_tema.json` y agregar el video a
-`registro.json` (son los únicos dos cambios que se suben a esta rama en una corrida normal):
+Después, guardar el spec (con su bloque `miniatura`) en `publicados/AAAA-MM-DD_tema.json`, `escenas.js` en
+`publicados/AAAA-MM-DD_tema/` y agregar el video a `registro.json` (son los únicos cambios que se suben a esta rama en una
+corrida normal):
 
 ```json
 {"fecha": "2026-11-30", "serie": "¿POR QUÉ?", "tema": "cielo-azul",
