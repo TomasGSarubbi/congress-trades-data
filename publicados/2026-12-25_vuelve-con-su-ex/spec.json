@@ -1,0 +1,166 @@
+{
+ "brand": "ES TU SIGNO",
+ "series": "RANKING",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Hay un signo que borra a su ex, y a los tres días ya le está escribiendo.",
+     "caps": [
+      "Hay un signo que",
+      "*borra* a su ex,",
+      [
+       "y a los *3 días*",
+       "y a los tres días"
+      ],
+      "ya le está escribiendo."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "pregunta",
+   "lines": [
+    {
+     "tts": "Estos son los tres que más vuelven con su ex, según la astrología.",
+     "caps": [
+      [
+       "Estos son los *3*",
+       "Estos son los tres"
+      ],
+      "que más *vuelven*",
+      "con su ex,",
+      "según la astrología."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "signo",
+   "cta": "like",
+   "ctaCue": 3,
+   "ctaText": "ES ASÍ",
+   "lines": [
+    {
+     "tts": "Tercer puesto, Libra. Odia estar solo, y duda tanto que termina diciendo: ¿y si probamos otra vez?",
+     "caps": [
+      "Tercer puesto, *Libra.*",
+      "Odia estar solo,",
+      "y *duda* tanto",
+      "que termina diciendo:",
+      "¿y si probamos otra vez?"
+     ],
+     "gap": 0.35
+    }
+   ],
+   "ctaY": 1085
+  },
+  {
+   "type": "signo",
+   "lines": [
+    {
+     "tts": "Segundo puesto, Piscis. Se olvida de todas las peleas y solo se acuerda de los besos.",
+     "caps": [
+      "Segundo puesto, *Piscis.*",
+      "Se olvida de",
+      "todas las *peleas*",
+      "y solo se acuerda",
+      "de los *besos.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "signo",
+   "lines": [
+    {
+     "tts": "Y el primer puesto es para Cáncer. Guarda las fotos, los mensajes y hasta el suéter.",
+     "caps": [
+      "Y el primer puesto",
+      "es para *Cáncer.*",
+      "Guarda las fotos,",
+      "los mensajes",
+      "y hasta el *suéter.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "giro",
+   "lines": [
+    {
+     "tts": "¿Y el que nunca vuelve? Escorpio. Ese te bloquea hasta en los sueños.",
+     "caps": [
+      "¿Y el que *nunca* vuelve?",
+      "*Escorpio.*",
+      "Ese te bloquea",
+      "hasta en los *sueños.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "ES TU",
+    "SIGNO"
+   ],
+   "tagline": "No eres tú, es tu signo.",
+   "footnote": "Contenido de entretenimiento, según la astrología popular. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Cuéntame de qué signo es tu ex, y sigue a Es Tu Signo.",
+     "caps": [
+      "Cuéntame de qué",
+      "signo es *tu ex,*",
+      "y sigue a *Es Tu Signo.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "RANKING",
+  "arriba": "¿QUIÉN VUELVE",
+  "grande": "CON SU EX?",
+  "pregunta": "¿ES EL TUYO?",
+  "fondo": "rosa",
+  "signos": [
+   {
+    "k": "piscis",
+    "cara": "enamorado",
+    "brazos": [
+     "pecho",
+     "pecho"
+    ]
+   },
+   {
+    "k": "cancer",
+    "cara": "llora",
+    "brazos": [
+     "celular",
+     "abajo"
+    ]
+   },
+   {
+    "k": "libra",
+    "cara": "duda",
+    "brazos": [
+     "abajo",
+     "abajo"
+    ]
+   }
+  ],
+  "titulo": "¿Qué signo vuelve siempre con su ex?"
+ }
+}
