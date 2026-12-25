@@ -104,3 +104,6 @@ Título de hasta 60 letras; descripción de 2 renglones + «Contenido de entrete
 3 a 5 hashtags (`#Shorts #signos #horoscopo #parejas` y el signo). Un texto corto para Instagram y TikTok.
 Entrada en `registro.json`: `fecha`, `serie`, `tema`, `signos` (los protagonistas), `titulo`, `musica`, `apertura`, `miniatura`, `fuentes`. Se guardan `spec.json` y `escenas.js`
 en `publicados/AAAA-MM-DD_tema/`.
+
+**Si la corrida es un hilo del proyecto «Canales Youtube»** (existe `/mnt/project-files/`): copiar el `.mp4` y la miniatura a `/mnt/project-files/es-tu-signo/` y
+adjuntarlos en el mensaje al dueño; un archivo que no se adjunta, no le llega.
