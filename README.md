@@ -20,7 +20,7 @@ Esta rama (`signos-kit`) es independiente: no toca `main` ni los kits de los otr
 ## 1. Producir un video
 ```bash
 git clone --depth 1 --single-branch -b signos-kit https://github.com/TomasGSarubbi/congress-trades-data kit
-bash kit/setup.sh                                        # "LISTO"
+bash kit/setup.sh                                        # "LISTO"; límite de 10 minutos; si se corta, repetir
 W=$PWD/trabajo; mkdir -p $W                              # escribir $W/spec.json (secciones 2 y 3)
 python3 -I kit/make_audio.py $W/spec.json $W             # en segundo plano, varios minutos; "OIDO: N de N", sin "AVISO VOZ"
                                                          # mientras tanto, escribir $W/escenas.js (sección 4)
