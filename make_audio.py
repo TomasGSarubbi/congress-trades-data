@@ -4,6 +4,7 @@ Uso:  python3 -I make_audio.py <spec.json> <carpeta_salida>
       (la forma anterior, con <modelo.onnx> <voices.bin> adelante, sigue funcionando)
 
 La voz se elige en el campo "voice" del spec:
+  {"name": "AR1"}                                       Chatterbox con acento argentino: la voz de los canales desde el 25/12/2026
   {"name": "M1", "speed": 1.1}                          Supertonic 3: M1 a M5 (hombre), F1 a F5 (mujer)
   {"name": "em_alex", "speed": 1.0, "lang": "es-419"}   Kokoro: em_alex, em_santa, ef_dora (voz de los primeros videos)
 
@@ -25,11 +26,13 @@ if len(_a) == 4: kok_model, kok_voices, spec_path, outdir = _a
 elif len(_a) == 2: kok_model, kok_voices, spec_path, outdir = None, None, _a[0], _a[1]
 else: sys.exit(__doc__)
 
+KIT = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.environ.get("CIFRA_CACHE", os.path.expanduser("~/.cache/cifra-clave"))
 KOKORO_DIR = os.environ.get("CIFRA_MODELS", CACHE + "/kokoro")
 SUPERTONIC_DIR = CACHE + "/supertonic/sherpa-onnx-supertonic-3-tts-int8-2026-05-11"
+CHATTERBOX_DIR = CACHE + "/chatterbox"
 WHISPER_DIR = CACHE + "/oido/sherpa-onnx-whisper-turbo"
-VOZ_DEL_CANAL = {"name": "M1", "speed": 1.1}      # se usa si el spec no trae "voice"
+VOZ_DEL_CANAL = {"name": "AR1"}     # se usa si el spec no trae "voice"
 FPS, LEAD, TAIL = 30, 0.20, 0.90
 NIVEL = "acompressor=threshold=-21dB:ratio=2.2:attack=10:release=150:makeup=1.5,loudnorm=I=-14:TP=-1.5:LRA=11"
 
@@ -85,7 +88,54 @@ class Kokoro:
         return np.asarray(s, dtype=np.float32), sr
 
 
-motor = Supertonic(V) if V.get("name") in Supertonic.VOCES else Kokoro(V)
+class Chatterbox:
+    """Chatterbox multilingüe (Resemble AI, licencia MIT) en ONNX, sin GPU. 24 kHz, unas 5 veces más lento que el audio.
+    El acento sale de voces/<nombre>.npz (ver voces/LEEME.md). Es una voz que improvisa: cada toma sale distinta y a veces
+    agrega o cambia una palabra; por eso hay seis tomas y el oído elige."""
+    TOMAS = (1, 2, 3, 4, 5, 6)                               # semilla de cada toma
+    CADENA = "highpass=f=60," + NIVEL
+    INI, FIN = 6561, 6562
+
+    def __init__(self, v):
+        import onnxruntime as ort
+        from tokenizers import Tokenizer
+        o = ort.SessionOptions(); o.log_severity_level = 3; o.intra_op_num_threads = os.cpu_count() or 2
+        ses = lambda n: ort.InferenceSession(f"{CHATTERBOX_DIR}/onnx/{n}.onnx", o, providers=["CPUExecutionProvider"])
+        self.emb, self.lm, self.dec = ses("embed_tokens"), ses("language_model"), ses("conditional_decoder")
+        self.tok = Tokenizer.from_file(CHATTERBOX_DIR + "/tokenizer.json")
+        self.ref = dict(np.load(f"{KIT}/voces/{v['name']}.npz"))
+        self.enfasis, self.temp = float(v.get("enfasis", 0.55)), float(v.get("temp", 0.6))
+
+    def decir(self, texto, toma=0):
+        azar, e = np.random.default_rng(self.TOMAS[toma]), np.array([self.enfasis], dtype=np.float32)
+        ids = np.array([self.tok.encode("[es]" + texto).ids], dtype=np.int64)
+        pos = np.where(ids >= self.INI, 0, np.arange(ids.shape[1])[None] - 1).astype(np.int64)
+        x = np.concatenate((self.ref["cond"], self.emb.run(None, {"input_ids": ids, "position_ids": pos, "exaggeration": e})[0]), 1)
+        n, sale = x.shape[1], [self.INI]
+        kv = {f"past_key_values.{c}.{k}": np.zeros((1, 16, 0, 64), np.float32) for c in range(30) for k in ("key", "value")}
+        for i in range(60 + int(len(texto) * 4.5)):                                # tope: el doble de lo que dura una lectura normal
+            lo, *pasado = self.lm.run(None, {"inputs_embeds": x, "attention_mask": np.ones((1, n), np.int64), **kv})
+            lo = lo[0, -1].astype(np.float64); u = np.unique(sale); lo[u] = np.where(lo[u] < 0, lo[u] * 1.2, lo[u] / 1.2)
+            p = np.exp((lo - lo.max()) / self.temp); p[p < 0.05] = 0
+            k = int(azar.choice(len(p), p=p / p.sum())); sale.append(k)
+            if k == self.FIN: break
+            kv = dict(zip(kv, pasado)); n += 1
+            x = self.emb.run(None, {"input_ids": np.array([[k]]), "position_ids": np.array([[i + 1]]), "exaggeration": e})[0]
+        t = np.concatenate([self.ref["tokens"], np.array([[z for z in sale[1:] if z < self.INI]], dtype=np.int64)], 1)
+        a = self.dec.run(None, {"speech_tokens": t, "speaker_embeddings": self.ref["voz"], "speaker_features": self.ref["rasgos"]})[0]
+        return a.squeeze().astype(np.float32), 24000
+
+
+def elegir_motor():
+    if V.get("name") in Supertonic.VOCES: return Supertonic(V)
+    if not os.path.exists(f"{KIT}/voces/{V.get('name')}.npz"): return Kokoro(V)
+    try: return Chatterbox(V)
+    except Exception as e:                                                    # sin el modelo argentino el video sale igual, con la voz anterior
+        print(f"AVISO MOTOR: no arranca la voz argentina ({str(e)[:120]}). Se usa M1, la voz anterior: decirlo en las notas.")
+        V.clear(); V.update({"name": "M1", "speed": 1.1}); return Supertonic(V)
+
+
+motor = elegir_motor()
 
 
 def toma(texto, k=0):
