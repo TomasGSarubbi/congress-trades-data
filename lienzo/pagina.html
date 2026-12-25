@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><link rel="icon" href="data:,"><style>@font-face{font-family:Anton;src:url(/fonts/Anton-Regular.ttf)}@font-face{font-family:Inter;font-weight:700;src:url(/fonts/Inter-Bold.otf)}@font-face{font-family:Inter;font-weight:800;src:url(/fonts/Inter-ExtraBold.otf)}body{margin:0;background:#000}canvas{height:100vh}</style><script type="module">
+import * as B from '/lienzo/base.js';
+const {c,W,H,lienzo,textos,TRANS,ez,lerp}=B;
+const [spec,V]=await Promise.all([fetch('/w/spec.timed.json').then(r=>r.json()),import('/w/escenas.js')]);
+await Promise.all([document.fonts.load('400 80px Anton','ÁÑ¿8'),document.fonts.load('700 40px Inter','ÁÑ¿8'),document.fonts.load('800 80px Inter','ÁÑ¿8')]);
+if(V.acento)B.ACENTO[0]=V.acento;document.body.append(lienzo);
+const S=spec.scenes.map((s,i)=>{const caps=s.lines.flatMap(x=>x.caps).map(k=>({...k,esc:s.end}));return {...s,caps,q:caps.map(k=>k.start-s.start),d:s.end-s.start,v:V.escenas[i]||{}}});
+const caps=S.flatMap(s=>s.type==='outro'?[]:s.caps);caps.forEach((k,i)=>{k.fin=Math.min(caps[i+1]?.start??1e9,k.end+.6,k.esc)});
+const total=Math.ceil(((spec.total||S.at(-1).end)+.5)*30)/30,marca=spec.brand||'CIFRA CLAVE';
+window.INFO={total,escenas:S.map(s=>[s.start,s.end]),musica:V.musica||'finance_drive',
+ faltan:S.map((s,i)=>s.v.dibujo||s.type==='outro'?null:i).filter(x=>x!==null),
+ cta:S.flatMap((s,i)=>s.cta?[{tipo:s.cta,escena:i,t:s.start+s.q[Math.min(s.ctaCue||0,s.q.length-1)]}]:[]),
+ eventos:S.flatMap((s,i)=>[...(i?[[.0,'whoosh',.45]]:[]),...(typeof s.v.efectos==='function'?s.v.efectos(s.q,s.d):s.v.efectos||[])].map(([t,sfx,gain=.5])=>({t:Math.max(0,s.start+t),sfx,gain})))};
+window.cuadro=t=>{textos.length=0;let i=S.findIndex(s=>t<s.end);if(i<0)i=S.length-1;const s=S[i],l=t-s.start;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);
+ const z=1+(s.v.quieta?0:.03*Math.min(1,l/4))+(i&&!s.v.quieta?.07*(1-ez(l,0,.28)):0);c.save();c.translate(540,960);c.scale(z,z);c.translate(-540,-960);
+ if(s.v.dibujo){c.save();s.v.dibujo(l,s.q,s.d,s);c.restore()}else if(s.type==='outro')B.cielo(['#2A1B5E','#7A2C7A','#FF7A4A']);if(s.type==='outro')B.cierre(l,s);c.restore();
+ if(i)(TRANS[s.v.entra||'destello'])(l,s.v.colorEntra);
+ if(s.type!=='outro')B.marca(marca);B.subtitulo(t,caps.find(k=>t>=k.start&&t<k.fin));
+ if(s.cta){const a=s.q[Math.min(s.ctaCue||0,s.q.length-1)];B.llamado(s.cta,l-a,Math.min(s.ctaDur||2.4,s.d-a),{y:s.ctaY,texto:s.ctaText})}};
+window.jpg=(t,k=.95,an=0)=>{cuadro(t);if(!an)return lienzo.toDataURL('image/jpeg',k);const m=document.createElement('canvas');m.width=an;m.height=an*16/9;const x=m.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(lienzo,0,0,m.width,m.height);return m.toDataURL('image/jpeg',k)};
+window.leer=t=>{cuadro(t);return textos.slice()};
+window.LISTO=true;const pr=new URLSearchParams(location.search).get('t');if(pr!==null)cuadro(+pr);
+</script>

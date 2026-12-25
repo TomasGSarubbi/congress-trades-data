@@ -19,6 +19,9 @@ pipi() { pip install --break-system-packages -q "$@" 2>/dev/null || pip install 
 
 command -v ffmpeg >/dev/null && ok "ffmpeg" || bad "ffmpeg"
 
+python3 -c "import num2words" 2>/dev/null || pipi --upgrade setuptools wheel   # sin esto a veces falla num2words (docopt)
+python3 -c "import scipy, PIL" 2>/dev/null || pipi scipy pillow
+python3 -c "import scipy, PIL" 2>/dev/null && ok "sonido e imagenes: scipy + pillow" || bad "scipy / pillow"
 python3 -c "import sherpa_onnx, num2words, soundfile, numpy" 2>/dev/null || pipi "sherpa-onnx==2.0.3" num2words soundfile || pipi sherpa-onnx num2words soundfile
 python3 -c "import sherpa_onnx, num2words, soundfile, numpy" 2>/dev/null && ok "voz y oido: sherpa-onnx + num2words + soundfile" || bad "sherpa-onnx / num2words / soundfile"
 
@@ -78,7 +81,7 @@ PY
 if command -v node >/dev/null && HYPERFRAMES_SKIP_SKILLS=1 timeout 240 node "$KIT/.claude/skills/hyperframes/scripts/plugin-cli.mjs" --version >/dev/null 2>&1; then
   ok "HyperFrames (CLI fijada)"
 else
-  bad "HyperFrames: falta Node o no arranca la CLI (si sigue fallando, usar el motor anterior y avisar)"
+  opc "HyperFrames no arranca (es solo el respaldo: no hace falta para el estilo ilustrado)"
 fi
 
 echo "MODELOS=$CACHE"

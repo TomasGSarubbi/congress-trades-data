@@ -19,6 +19,8 @@ Hipótesis a comprobar con los primeros 20 videos:
   mitad) y un cartel «SÍGUENOS» (antes del cierre), de unos 2 segundos cada uno (sección 9 del README). Los videos hasta
   el 02/12/2026 no las tienen: sirven de comparación. Medir «me gusta» y suscriptores ganados por cada mil vistas, y si
   cambia el porcentaje promedio visto.
+- **25/12/2026 · escenas ilustradas, música y efectos.** Los Shorts pasan de gráficos chicos sobre fondo azul a escenas a pantalla
+  completa (sección 1b del README). Comparar la retención, sobre todo la de los primeros 3 segundos, con la de los videos hasta el 15/12/2026.
 
 ## Registro de aprendizajes
 
