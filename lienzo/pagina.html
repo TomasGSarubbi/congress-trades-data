@@ -6,7 +6,7 @@ await Promise.all([document.fonts.load('400 80px Anton','ÁÑ¿8'),document.font
 if(V.acento)B.ACENTO[0]=V.acento;document.body.append(lienzo);
 const S=spec.scenes.map((s,i)=>{const caps=s.lines.flatMap(x=>x.caps).map(k=>({...k,esc:s.end}));return {...s,caps,q:caps.map(k=>k.start-s.start),d:s.end-s.start,v:V.escenas[i]||{}}});
 const caps=S.flatMap(s=>s.type==='outro'?[]:s.caps);caps.forEach((k,i)=>{k.fin=Math.min(caps[i+1]?.start??1e9,k.end+.6,k.esc)});
-const total=Math.ceil(((spec.total||S.at(-1).end)+.5)*30)/30,marca=spec.brand||'CIFRA CLAVE';
+const total=Math.ceil(((spec.total||S.at(-1).end)+.5)*30)/30,marca=(spec.brand||B.MARCA.nombre).toUpperCase();
 window.INFO={total,escenas:S.map(s=>[s.start,s.end]),musica:V.musica||'finance_drive',
  faltan:S.map((s,i)=>s.v.dibujo||s.type==='outro'?null:i).filter(x=>x!==null),
  cta:S.flatMap((s,i)=>s.cta?[{tipo:s.cta,escena:i,t:s.start+s.q[Math.min(s.ctaCue||0,s.q.length-1)]}]:[]),

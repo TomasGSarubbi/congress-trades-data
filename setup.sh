@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Prepara una sesion nueva para producir Shorts de Es Tu Signo.
+# Prepara una sesion nueva para producir Shorts.
 # Se puede correr todas las veces que haga falta: solo instala o descarga lo que falta.
 #   bash setup.sh
 # La primera vez tarda unos 4 minutos (descarga 4 GB): correrlo con un limite de tiempo de 10 minutos. Si se corta, volver a correrlo.

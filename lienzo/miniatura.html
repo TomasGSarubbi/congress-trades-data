@@ -12,6 +12,6 @@ if(n===2)S.corazon(c,540,1010,86,'#FF2D6B',{roto:!!m.roto});
 if(m.etiqueta)tag(m.etiqueta,540,428,54,'#fff',S.TINTA,{a:-.03});
 T(m.arriba||'',540,565,140);T(m.grande,540,775,250,{color:'#FFE14D'});
 const k=textos.length;if(m.pregunta)tag(m.pregunta,m.preguntaX||540,1490,84,'#FFE14D',S.TINTA,{a:-.05});
-B.sinControl(()=>T('ES TU SIGNO',540,340,46,{sw:8}));
+B.sinControl(()=>T(B.MARCA.nombre.toUpperCase(),540,340,46,{sw:8}));
 window.CAJAS=textos.map(t=>({...t,x0:t.x0/2,x1:t.x1/2,y0:t.y0/2,y1:t.y1/2,px:t.px/2})).filter(t=>t.s);window.FONDOS=Object.keys(FONDOS);window.LISTO=true;
 </script>

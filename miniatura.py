@@ -1,4 +1,4 @@
-"""Miniatura vertical (2160x3840 JPG) de un Short de Es Tu Signo.
+"""Miniatura vertical (2160x3840 JPG) de un Short.
   python3 kit/miniatura.py <carpeta_trabajo> <salida.jpg>   -> "MINIATURA OK" y <carpeta>/miniatura_prueba.jpg
 Lee el bloque "miniatura" de <carpeta>/spec.json (README, sección 6).
 """

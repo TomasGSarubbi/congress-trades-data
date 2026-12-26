@@ -1,4 +1,4 @@
-// Los 12 signos de «Es Tu Signo»: siempre los mismos personajes. Se dibujan con código y tienen caras, brazos y movimiento.
+// Los 12 signos del canal: siempre los mismos personajes. Se dibujan con código y tienen caras, brazos y movimiento.
 //   signo(c, x, y, s, 'cancer', {l, cara:'llora', brazos:['celular','abajo'], mira:-1, giro:0, salto:0, sinSombra:false, alpha:1})
 //   x = centro, y = piso. Con s = 1 mide unos 620 px de alto y 420 de ancho (más cuernos, melena, etc.).
 // No se cambia el diseño de un signo de un video a otro: es lo que hace reconocible al canal. Cosas nuevas (objetos, caras) sí se suman.

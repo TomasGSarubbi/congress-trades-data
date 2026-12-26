@@ -1,8 +1,9 @@
-# Es Tu Signo · kit de Shorts
+# Parejas y horóscopo · kit de Shorts
 
-**Es Tu Signo — «No eres tú, es tu signo.»** Shorts verticales (1080×1920, 25–45 s) de parejas y horóscopo, con humor.
-**Cada video mezcla las dos cosas** (pedido del dueño, 26/12/2026): una situación de pareja que cualquiera vivió («¿Sabías que si tu hombre dice que no le
-pasa nada, es porque no le pasa nada?») y cómo la vive cada signo. La pareja (`el` y `ella`) y los 12 signos son personajes dibujados con código, siempre los mismos. Usuario en todas las redes: `estusigno.amor`. Sin servicios pagos.
+Shorts verticales (1080×1920, 25–45 s) de parejas y horóscopo, con humor. **Hay tres tipos de video** (pedido del dueño, 25/12/2026): solo de pareja, solo de
+horóscopo y, a veces, los dos combinados. La pareja (`el` y `ella`) y los 12 signos son personajes dibujados con código, siempre los mismos. Sin servicios pagos.
+**El nombre, el lema, el usuario y el prefijo de los archivos (`archivo`) están en un solo lugar: `lienzo/marca.json`.** De ahí los toman la esquina del video, el cierre,
+la miniatura, la foto y el banner. Acá abajo, `NOMBRE` y `ARCHIVO` son esos datos.
 Esta rama (`signos-kit`) es independiente: no toca `main` ni los kits de los otros canales.
 
 | Archivo | Para qué |
@@ -12,9 +13,10 @@ Esta rama (`signos-kit`) es independiente: no toca `main` ni los kits de los otr
 | `lienzo/signos.js` | **Los personajes** (cara, brazos, movimiento) y cosas de pareja: globos de chat, celular, corazones, podio, rueda. |
 | `lienzo/personajes.jpg` | Cómo se ven los 12 signos, sus caras y objetos. Mirarlo antes de escribir. |
 | `lienzo/pareja.jpg` | Cómo se ven él y ella. |
+| `lienzo/marca.json` | Nombre, lema, usuario y prefijo de archivos del canal. |
 | `lienzo/base.js`, `arte.js` | Textos, fondos, subtítulos, transiciones y dibujos generales. |
 | `lienzo/filmar.py` | Hoja de control, cuadros sueltos y video final con música y efectos. |
-| `lienzo/ejemplos/` | `no-me-pasa-nada` es **el modelo**: la mezcla de pareja y signos (`.json`, `.js`, `.jpg`). `vuelve-con-su-ex` es solo de signos: sirve por los dibujos. |
+| `lienzo/ejemplos/` | `no-me-pasa-nada` (pareja y remate con signos) y `vuelve-con-su-ex` (horóscopo), cada uno con `.json`, `.js` y `.jpg`. Al dueño le encantaron los dos: marcan tono y nivel. |
 | `miniatura.py` | Miniatura 2160×3840. |
 | `marca/` | Foto de perfil y banner (se dibujan con `lienzo/marca.js`). |
 | `registro.json`, `publicados/` | Qué se hizo, para no repetir. |
@@ -28,34 +30,35 @@ python3 -I kit/make_audio.py $W/spec.json $W             # en segundo plano, var
                                                          # mientras tanto, escribir $W/escenas.js (sección 4)
 python3 kit/lienzo/filmar.py hoja $W                     # "CONTROL OK"; mirar $W/hoja.jpg y corregir
 python3 kit/lienzo/filmar.py cuadro $W 3.2 12.5 20       # mirar $W/cuadros/ a tamaño completo
-python3 kit/lienzo/filmar.py video $W es-tu-signo_AAAA-MM-DD_tema.mp4      # una sola vez; termina en "OK"
-python3 kit/render.py sheet es-tu-signo_AAAA-MM-DD_tema.mp4 $W/final.jpg   # mirar el archivo final
-python3 kit/miniatura.py $W es-tu-signo_AAAA-MM-DD_tema_miniatura.jpg      # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg
+python3 kit/lienzo/filmar.py video $W ARCHIVO_AAAA-MM-DD_tema.mp4      # una sola vez; termina en "OK"
+python3 kit/render.py sheet ARCHIVO_AAAA-MM-DD_tema.mp4 $W/final.jpg   # mirar el archivo final
+python3 kit/miniatura.py $W ARCHIVO_AAAA-MM-DD_tema_miniatura.jpg      # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg
 ```
 `AVISO VOZ`: reescribir esa frase en `tts` y volver a correr. `AVISO MOTOR`: salió con la voz de reserva; seguir y decirlo en las notas.
 
 ## 2. Qué se cuenta
-**La mezcla:** la primera mitad es de pareja (él, ella, los dos) y la segunda la llevan 2 o 3 signos que viven esa misma situación cada uno a su modo.
-La situación tiene que entenderla alguien que no cree en el horóscopo; los signos son el remate. Una serie por día (Buenos Aires):
+El tipo de video cambia según el día (Buenos Aires):
 
-| Día | `series` | Forma | Ejemplos |
+| Día | Tipo | Forma | Ejemplos |
 |---|---|---|---|
-| Lunes | `¿SABÍAS QUE?` | Una verdad de pareja dicha en serio, y qué signos la cumplen | «si dice que no le pasa nada» · «si dice "ya salgo", recién se va a bañar» |
-| Martes | `ÉL Y ELLA` | La misma escena vista por cada uno, y dos signos que la llevan al extremo | elegir qué cenar · el control del aire · «¿en qué piensas?» |
-| Miércoles | `TIPOS DE PAREJA` | Tres maneras de hacer lo mismo, cada una de un signo | pedir perdón · llegar tarde · dormir juntos y robarse la manta |
-| Jueves | `MENSAJES` | Un chat de pareja y cómo lo contesta cada signo | «tenemos que hablar» · el «ok.» · el audio de seis minutos |
-| Viernes | `RANKING` | Una situación de pareja y los 3 signos que más la hacen, del 3 al 1 | los que no eligen película · los que dicen «cinco minutos» |
+| Lunes | `PAREJA` | Una verdad de pareja dicha muy en serio | «Cuando le preguntas qué quiere comer y dice "nada", es nada» · «si dice "ya salgo", recién se va a bañar» |
+| Martes | `HORÓSCOPO` | Los 3 signos que más… (del 3 al 1) y un giro final | más celosos · los que no contestan · los más difíciles de olvidar |
+| Miércoles | `PAREJA` | La misma escena vista por él y por ella, o un chat de pareja | el control del aire · «tenemos que hablar» · elegir película |
+| Jueves | `HORÓSCOPO` | Un solo signo enamorado, dos signos en pareja, o adivina el signo con tres pistas | «Capricornio no dice te amo: te arregla la llave» · Leo y Escorpio |
+| Viernes | `COMBINADO` | Primero la situación de pareja, después cómo la vive cada uno de 2 o 3 signos | pedir perdón · llegar tarde · robarse la manta |
 
-No todos arrancan igual: variar entre pregunta, escena ya empezada, diálogo, chat o comparación. Que no se repita el molde del modelo.
+- **`PAREJA` no nombra signos, ni astrología, ni muestra la rueda del zodiaco.** Es una situación que cualquiera reconoce, contada con él y ella, con dos o tres
+  vueltas y un remate. No necesita artículos: se cuenta como humor, sin «está comprobado» ni porcentajes.
+- **`HORÓSCOPO`** va con los signos; la pareja puede aparecer, pero no hace falta.
+- **Variar el arranque:** pregunta, escena ya empezada, diálogo, chat o comparación. Que no se repita el molde del video anterior.
 
-- **Elegir el tema:** mirar `registro.json` y no repetir tema; en cada video, protagonistas distintos a los de
-  los dos anteriores. Los 12 signos tienen que aparecer parejo a lo largo del mes: priorizar los que menos salieron. Si hay una fecha cercana
+- **Elegir el tema:** mirar `registro.json` y no repetir tema; si hay signos, distintos a los de los dos videos anteriores con signos. Los 12 signos tienen que aparecer parejo a lo largo del mes: priorizar los que menos salieron. Si hay una fecha cercana
   (Año Nuevo, San Valentín, el cambio de signo del mes), aprovecharla.
-- **Los rasgos salen de la astrología popular**: abrir uno o dos artículos sobre el tema y usar lo que se repite; las bromas son nuestras. Anotar las
+- **Los rasgos de los signos salen de la astrología popular**: abrir uno o dos artículos sobre el tema y usar lo que se repite; las bromas son nuestras. Anotar las
   fuentes. Nunca copiar frases de un artículo ni de otro canal.
 - **Gancho en los primeros 2 segundos:** una escena que cualquiera vivió («Hay un signo que borra a su ex, y a los tres días ya le está escribiendo»),
-  sin revelar la respuesta. En `RANKING` los signos salen en sombra hasta que la voz los nombra.
-- **Cierre que haga comentar**, distinto cada vez y terminado en «sigue a Es Tu Signo»: «Cuéntame de qué signo es tu ex», «Etiqueta a tu Tauro».
+  sin revelar la respuesta. En un ranking los signos salen en sombra hasta que la voz los nombra.
+- **Cierre que haga comentar**, distinto cada vez y terminado en «sigue a NOMBRE»: «Etiqueta al que hace esto», «Cuéntame de qué signo es tu ex».
 
 **No va:** predicciones («esta semana te escribe», «en 2027 te casas»), fechas ni promesas; salud, embarazo, dinero o trabajo; consejos de terapia ni
 «déjalo»; decir que algo está probado o que «los estudios dicen»; nada sexual ni insinuado; celos que controlan, espiar el celular o maltrato contados
@@ -65,12 +68,12 @@ Con la pareja sí se dice «tu hombre», «tu novia», «él», «ella». Se car
 unos inútiles» ni «están locas», ni de quién debe cocinar, limpiar, pagar o mandar.
 
 ## 3. `spec.json`
-Mirar `lienzo/ejemplos/no-me-pasa-nada.json`. 65 a 90 palabras, 6 a 8 escenas, la última `outro`. Español neutro, sin voseo ni modismos de un solo país
+Mirar los `.json` de `lienzo/ejemplos/`. `series`: el tipo de video. No hace falta `brand`, `brandLines` ni `tagline`: salen de `marca.json`. 65 a 90 palabras, 6 a 8 escenas, la última `outro`. Español neutro, sin voseo ni modismos de un solo país
 (cambia el acento de la voz, no el guion). `tts` es lo que dice la voz, con los números en letras. `caps` son los subtítulos, de hasta 26 letras, con
 `*lo destacado*`; si lo que se ve difiere de lo que se dice, va `["lo que se ve","lo que se dice"]`. Todos los tramos sumados tienen que dar la frase `tts`.
 Evitar frases sueltas de dos o tres palabras: a la voz le cuestan. `gap`: pausa, 0.3 a 0.5. `cta`: `"like"` una vez por video, a la mitad (con
-`ctaCue` y `ctaText` de hasta 8 letras). `outro`: `brandLines` `["ES TU","SIGNO"]`, `tagline` «No eres tú, es tu signo.» y `footnote`
-«Contenido de entretenimiento, según la astrología popular. Voz generada con IA.»
+`ctaCue` y `ctaText` de hasta 8 letras). El `outro` lleva `footnote`:
+«Contenido de entretenimiento, según la astrología popular. Voz generada con IA.» (en `PAREJA`: «Contenido de humor. Voz generada con IA.»)
 
 ## 4. `escenas.js`
 Una escena por cada una del spec, en orden. `dibujo(l,q,d)`: `l` = segundos de la escena; `q[i]` = cuándo empieza el subtítulo `i`. No usar segundos fijos.
@@ -106,10 +109,10 @@ De 1 a 3 personajes (signos, `el`, `ella`) con caras exageradas (`"silueta":true
 violeta, azul, verde, rojo, noche; distinto al del video anterior. Es honesta: no promete ni revela la respuesta.
 
 ## 7. Entrega y registro
-Título de hasta 60 letras; descripción de 2 renglones + «Contenido de entretenimiento, según la astrología popular. Animación hecha con código. Voz generada con IA.»;
-3 a 5 hashtags (`#Shorts #signos #horoscopo #parejas` y el signo). Un texto corto para Instagram y TikTok.
-Entrada en `registro.json`: `fecha`, `serie`, `tema` (la situación de pareja), `signos` (los protagonistas), `titulo`, `musica`, `apertura`, `miniatura`, `fuentes`. Se guardan `spec.json` y `escenas.js`
+Título de hasta 60 letras; descripción de 2 renglones + «Contenido de entretenimiento, según la astrología popular. Animación hecha con código. Voz generada con IA.» (en `PAREJA`, «Contenido de humor.» en lugar de la primera frase);
+3 a 5 hashtags (`#Shorts #parejas #humor` y, si hay signos, `#signos #horoscopo` y el signo). Un texto corto para Instagram y TikTok.
+Entrada en `registro.json`: `fecha`, `serie`, `tema`, `signos` (los protagonistas; vacío en `PAREJA`), `titulo`, `musica`, `apertura`, `miniatura`, `fuentes`. Se guardan `spec.json` y `escenas.js`
 en `publicados/AAAA-MM-DD_tema/`.
 
-**Si la corrida es un hilo del proyecto «Canales Youtube»** (existe `/mnt/project-files/`): copiar el `.mp4` y la miniatura a `/mnt/project-files/es-tu-signo/` y
+**Si la corrida es un hilo del proyecto «Canales Youtube»** (existe `/mnt/project-files/`): copiar el `.mp4` y la miniatura a `/mnt/project-files/parejas-y-signos/` y
 adjuntarlos en el mensaje al dueño; un archivo que no se adjunta, no le llega.
