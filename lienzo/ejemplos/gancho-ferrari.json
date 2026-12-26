@@ -1,0 +1,10 @@
+{"brand":"CIFRA CLAVE","series":"EMPRESA EN CIFRAS","voice":{"name":"AR1"},
+"scenes":[
+{"type":"gancho","lines":[{"tts":"Ferrari hace tres cosas para ganar más vendiendo menos, y la última te va a volar la cabeza.","caps":[["Ferrari hace *3 cosas*","Ferrari hace tres cosas"],"para ganar *más*","vendiendo *menos,*","y la *última*","te va a volar la cabeza."],"gap":0.3}]},
+{"type":"prueba","lines":[{"tts":"Entregó menos autos que hace un año, y ganó trece por ciento más.","caps":["Entregó *menos autos*","que hace un año,",["y ganó *13% más.*","y ganó trece por ciento más."]],"gap":0.35}]},
+{"type":"uno","cta":"like","ctaCue":3,"ctaY":1035,"lines":[{"tts":"Lo primero: te hace esperar. Su lista de pedidos ya llega a dos mil veintiocho.","caps":["Lo primero:","te hace *esperar.*","Su lista de pedidos",["ya llega a *2028.*","ya llega a dos mil veintiocho."]],"gap":0.35}]},
+{"type":"dos","lines":[{"tts":"Lo segundo: vende modelos más caros. Su súper auto cuesta tres coma seis millones de euros.","caps":["Lo segundo: vende","modelos *más caros.*","Su súper auto cuesta",["*3,6 millones* de euros.","tres coma seis millones de euros."]],"gap":0.35}]},
+{"type":"intriga","lines":[{"tts":"Y lo tercero ni siquiera es un auto.","caps":["Y lo *tercero*","ni siquiera es *un auto.*"],"gap":0.5}]},
+{"type":"revelacion","cta":"seguir","ctaCue":5,"lines":[{"tts":"Es la pintura, las costuras y los detalles a pedido: más de uno de cada cinco euros que factura en autos y repuestos.","caps":["Es la *pintura,*","las costuras y los","detalles *a pedido:*",["más de *1 de cada 5 euros*","más de uno de cada cinco euros"],"que factura en","autos y repuestos."],"gap":0.4}]},
+{"type":"outro","brandLines":["CIFRA","CLAVE"],"tagline":"El dinero, explicado con datos.","pregunta":"¿DE QUÉ COLOR\nPEDIRÍAS EL TUYO?","footnote":"Fuente: Ferrari, resultados al 30/9/2026. No es recomendación de inversión. Voz generada con IA.","lines":[{"tts":"¿Tú de qué color lo pedirías? Déjalo en los comentarios, y síguenos en Cifra Clave.","caps":["¿Tú de qué color","lo pedirías?","Déjalo en los *comentarios,*","y síguenos en *Cifra Clave.*"],"gap":0.3}]}
+]}

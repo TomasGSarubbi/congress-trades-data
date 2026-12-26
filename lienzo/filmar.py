@@ -44,6 +44,18 @@ class Pagina:
     def cerrar(self): self.b.close(); self.pw.stop(); self.s.shutdown()
 
 
+def guion(W):
+    """Gancho y cierre: lo que se puede comprobar solo (README, sección «Gancho y cierre»)."""
+    E = json.load(open(os.path.join(W, "spec.timed.json")))["scenes"]; g, f = E[0], E[-1]; av = []
+    dicho = " ".join(x["tts"] for x in f["lines"]).lower(); ini = " ".join(x["tts"] for x in g["lines"])
+    if not f.get("pregunta"): av.append("el cierre no tiene «pregunta» (la que se contesta en los comentarios)")
+    if not re.search(r"coment|cuénta|dime|escríbe|etiqueta|déja", dicho): av.append("la voz no invita a comentar en el cierre")
+    if g["end"] - g["start"] > 7.5: av.append(f"el gancho dura {g['end'] - g['start']:.1f} s: acortarlo a 7 o menos")
+    if len(ini.split()) > 24: av.append("el gancho tiene más de 24 palabras")
+    for a in av: print("  AVISO GUION:", a)
+    print("GUION: gancho «" + ini + "»"); return not av
+
+
 def control(P):
     """Busca textos cortados, pisados o muy chicos. Solo avisa si el problema dura más de medio segundo."""
     I, vistos, paso = P.info, {}, .25
@@ -80,7 +92,7 @@ def hoja(W):
     im = Image.new("RGB", (an * col, (al + 20) * -(-len(ts) // col)), "#111"); d = ImageDraw.Draw(im)
     for k, t in enumerate(ts):
         x, y = k % col * an, k // col * (al + 20); im.paste(Image.open(io.BytesIO(P.jpg(t, .9, an))), (x, y + 20)); d.text((x + 6, y + 4), f"{t:.2f} s", fill="#fff")
-    im.save(os.path.join(W, "hoja.jpg"), quality=90); print(f"HOJA: {W}/hoja.jpg | {len(ts)} cuadros | video de {P.info['total']:.2f} s"); ok = control(P); P.cerrar(); return ok
+    im.save(os.path.join(W, "hoja.jpg"), quality=90); print(f"HOJA: {W}/hoja.jpg | {len(ts)} cuadros | video de {P.info['total']:.2f} s"); ok = control(P); P.cerrar(); return guion(W) and ok
 
 
 def tramo(a):
