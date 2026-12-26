@@ -56,9 +56,7 @@ El tipo de video cambia según el día (Buenos Aires):
   (Año Nuevo, San Valentín, el cambio de signo del mes), aprovecharla.
 - **Los rasgos de los signos salen de la astrología popular**: abrir uno o dos artículos sobre el tema y usar lo que se repite; las bromas son nuestras. Anotar las
   fuentes. Nunca copiar frases de un artículo ni de otro canal.
-- **Gancho en los primeros 2 segundos:** una escena que cualquiera vivió («Hay un signo que borra a su ex, y a los tres días ya le está escribiendo»),
-  sin revelar la respuesta. En un ranking los signos salen en sombra hasta que la voz los nombra.
-- **Cierre que haga comentar**, distinto cada vez y terminado en «sigue a NOMBRE»: «Etiqueta al que hace esto», «Cuéntame de qué signo es tu ex».
+- **Gancho con algo guardado y cierre que pide un comentario:** sección «Gancho y cierre». En un ranking los signos salen en sombra hasta que la voz los nombra.
 
 **No va:** predicciones («esta semana te escribe», «en 2027 te casas»), fechas ni promesas; salud, embarazo, dinero o trabajo; consejos de terapia ni
 «déjalo»; decir que algo está probado o que «los estudios dicen»; nada sexual ni insinuado; celos que controlan, espiar el celular o maltrato contados
@@ -67,12 +65,58 @@ Los signos no tienen sexo: «un Leo», «tu Cáncer».
 Con la pareja sí se dice «tu hombre», «tu novia», «él», «ella». Se carga a los dos por igual, en el mismo video o de un video a otro, y nunca con desprecio: nada de «son todos
 unos inútiles» ni «están locas», ni de quién debe cocinar, limpiar, pagar o mandar.
 
+## Gancho y cierre (obligatorio desde el 26/12/2026)
+
+Lo pidió el dueño: «no hay hooks en los videos», «la última te volará la mente y mostrar como un signo de pregunta y la imagen que vas a mostrar después en negro»,
+«siempre terminar el video llevando a la persona a interactuar». **Esta sección manda sobre cualquier otra que diga algo distinto del gancho o del cierre.**
+Modelo completo: `lienzo/ejemplos/gancho-ferrari` (`.json`, `.js` y `.jpg`). Se copia el mecanismo, no el tema, los textos ni los dibujos.
+
+**1. El gancho (primera escena, hasta 7 segundos y 24 palabras).** Dos partes en una sola frase:
+- *qué va a ver*, concreto y con el tema en las primeras palabras (nada de saludos ni de presentar el canal);
+- *qué queda guardado*: algo que se muestra en negro con un «?» y que recién se responde cerca del final.
+
+Formas para alternar (la tabla del día dice el tipo de video; esto, cómo empieza):
+| Forma | Ejemplo |
+|---|---|
+| Ranking con el último guardado | «Estos son los tres signos más celosos, y el último seguro no te lo esperas.» |
+| Lista de pareja | «Tres cosas que dice tu novio y lo que quieren decir de verdad, y la última la dijo hoy.» |
+| Adivina | «Hay un signo que dice que ya superó a su ex, y tiene su foto de fondo de pantalla.» |
+| Escena con final guardado | «Ella le pregunta qué quiere comer, y lo que él contesta termina en pelea.» |
+| Para etiquetar | «Si tu pareja hace la tercera, no la sueltes.» |
+
+En los rankings, el orden va del 3 al 1 y el guardado es el 1; que sea un signo que sorprenda, sin contradecir los artículos. Una lista de tres, como mucho dos veces por semana.
+
+**2. La sorpresa en negro.** El dibujo que se va a revelar aparece como silueta con un «?» **desde el cuadro 0**, y crece cuando la voz lo anuncia:
+`B.incognita(g=>A.barril(g,540,1300,1.3),l,{y:1050,size:320})`. El dibujo recibe `g` en lugar de `c`; `rev` de 0 a 1 lo pasa a color. Tiene que ser un dibujo de una
+sola pieza (no un texto ni un cartel) y no adivinarse a la primera: si la silueta regala la respuesta, elegir otro objeto. Con personajes:
+`B.incognita(g=>S.signo(g,540,1360,1,'virgo',{l,cara:'neutro'}),l,{y:900,size:330})`; en `PAREJA`, el objeto o la prueba (el celular, la manta, la última porción), nunca un signo.
+
+**3. Sostener la intriga.** En las listas, `B.contador(n)` pone 1 · 2 · ? arriba a la derecha en cada escena del medio (`B.contador(3,3,true)` al revelar). Justo antes de la revelación va
+una escena corta que la vuelve a prometer con una pista nueva («Y lo tercero ni siquiera es un auto»), otra vez con la silueta. La revelación cae entre el 60% y el 80% del video,
+con destello, golpe de sonido y el mismo dibujo a color. Nada de resumen después: revelación, remate y cierre.
+
+**4. Prometer solo lo que se cumple.** Lo guardado es de verdad lo más sorprendente del video. Si no sorprende, se cambia el orden o el tema. «Te va a volar la cabeza» y parecidas, como mucho una vez por semana.
+
+**5. El cierre pide un comentario (siempre).** La escena `outro` lleva `"pregunta"` (hasta 2 renglones de 16 letras, separados con `\n`): la página la dibuja gigante, con el cuadro «DÉJALO EN LOS
+COMENTARIOS» y el cartel de seguir. La voz hace esa pregunta, invita a contestarla y termina en «sigue a NOMBRE». `"comenta"` cambia el texto del cuadro (hasta 26 letras).
+La pregunta se contesta en una o dos palabras, sin saber del tema, sale de lo que se acaba de ver y cada uno tiene una respuesta distinta.
+Ejemplos: «¿De qué signo es tu ex?», «¿Quién se roba la manta?», «¿Él o ella?», «Etiqueta al que hace la tercera». Es el canal donde más fácil sale: que den ganas de etiquetar a alguien. Nunca pedir que cuenten una infidelidad, una pelea seria ni datos de otra persona.
+No sirven «¿qué te pareció?», «¿lo sabías?» ni pedir comentarios a cambio de algo.
+
+**6. Variar.** Anotar en `registro.json` el campo `gancho` (forma y primera frase) y `pregunta_cierre`. No repetir la forma del video anterior, ni la misma pregunta de cierre en 30 días.
+YouTube no monetiza lo que parece hecho con plantilla.
+
+**Control.** `filmar.py hoja` revisa el largo del gancho y que el cierre pregunte e invite a comentar («AVISO GUION»). Lo que no puede revisar, mirarlo: ¿el cuadro 0 da ganas de quedarse sin sonido?
+¿Se ve la silueta? ¿La respuesta es distinta de lo que uno esperaba?
+
+---
+
 ## 3. `spec.json`
 Mirar los `.json` de `lienzo/ejemplos/`. `series`: el tipo de video. No hace falta `brand`, `brandLines` ni `tagline`: salen de `marca.json`. 65 a 90 palabras, 6 a 8 escenas, la última `outro`. Español neutro, sin voseo ni modismos de un solo país
 (cambia el acento de la voz, no el guion). `tts` es lo que dice la voz, con los números en letras. `caps` son los subtítulos, de hasta 26 letras, con
 `*lo destacado*`; si lo que se ve difiere de lo que se dice, va `["lo que se ve","lo que se dice"]`. Todos los tramos sumados tienen que dar la frase `tts`.
 Evitar frases sueltas de dos o tres palabras: a la voz le cuestan. `gap`: pausa, 0.3 a 0.5. `cta`: `"like"` una vez por video, a la mitad (con
-`ctaCue` y `ctaText` de hasta 8 letras). El `outro` lleva `footnote`:
+`ctaCue` y `ctaText` de hasta 8 letras). El `outro` lleva `pregunta` (sección «Gancho y cierre») y `footnote`:
 «Contenido de entretenimiento, según la astrología popular. Voz generada con IA.» (en `PAREJA`: «Contenido de humor. Voz generada con IA.»)
 
 ## 4. `escenas.js`

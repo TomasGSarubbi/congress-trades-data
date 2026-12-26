@@ -59,7 +59,24 @@ export function llamado(tipo,l,dur,o={}){if(l<0||l>dur)return;const s=Math.min(s
 export function parrafo(s,y,size,max=900){c.font=`700 ${size}px ${I}`;const L=[];let r='';for(const w of s.split(' ')){const n=r?r+' '+w:w;if(c.measureText(n).width>max&&r){L.push(r);r=w}else r=n}L.push(r);L.forEach((x,i)=>pie(x,y+i*size*1.32,{size}));return L.length}
 // nombre, lema y usuario del canal: un solo lugar, lienzo/marca.json
 export const MARCA=await fetch('/lienzo/marca.json').then(r=>r.json());
-export function cierre(l,esc){const [a,b]=esc.brandLines||MARCA.lineas;T(a,540,290,270,{p:pop(l,.05,.6)});T(b,540,570,270,{p:pop(l,.18,.6),color:ACENTO[0]});T((esc.tagline||MARCA.lema).toUpperCase().replace(/\.$/,''),540,770,66,{p:ez(l,.45,.35)});if(l>.5)parrafo(esc.footnote||'',1400,33)}
+export function cierre(l,esc){if(esc.pregunta){comentar(l,esc,MARCA.nombre);if(l>.5)parrafo(esc.footnote||'',1400,33);return}const [a,b]=esc.brandLines||MARCA.lineas;T(a,540,290,270,{p:pop(l,.05,.6)});T(b,540,570,270,{p:pop(l,.18,.6),color:ACENTO[0]});T((esc.tagline||MARCA.lema).toUpperCase().replace(/\.$/,''),540,770,66,{p:ez(l,.45,.35)});if(l>.5)parrafo(esc.footnote||'',1400,33)}
+// ---- gancho y cierre (README, sección «Gancho y cierre») ----
+// incognita: el dibujo de la sorpresa en negro, con un signo de pregunta. dib recibe el contexto: g=>A.barril(g,540,1200,1).
+// o: x,y del «?», size, rev 0..1 (revela el dibujo a color), brillo (halo), tinta
+let SOM=null;
+export function incognita(dib,l,o={}){const rev=clamp(o.rev||0);if(!SOM){SOM=document.createElement('canvas');SOM.width=W;SOM.height=H}
+ if(rev<1){const g=SOM.getContext('2d');g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';g.globalAlpha=1;g.clearRect(0,0,W,H);g.save();dib(g);g.restore();g.globalCompositeOperation='source-in';g.fillStyle=o.tinta||'#0B0614';g.fillRect(0,0,W,H);
+  c.save();c.globalAlpha*=1-rev;c.shadowColor=o.brillo||'#FFD23F';c.shadowBlur=38+14*Math.sin(l*5);c.drawImage(SOM,0,0);c.restore()}
+ if(rev>0){c.save();c.globalAlpha*=rev;dib(c);c.restore()}
+ if(rev<.6)T('?',o.x??W/2,o.y??1050,o.size||330,{p:(1-rev/.6)*(1+.05*Math.sin(l*5)),a:Math.sin(l*2.6)*.07,color:o.color||ACENTO[0]})}
+// contador: 1 2 3 arriba a la derecha; el último queda en «?» hasta que se revela. n = cuántos van, fin = ya se mostró el último
+export function contador(n,total=3,fin=false){sinControl(()=>{for(let i=1;i<=total;i++){const x=W-64-(total-i)*84,on=i<=n;c.save();c.globalAlpha*=on?1:.8;c.fillStyle=on?ACENTO[0]:'rgba(15,6,20,.72)';c.beginPath();c.arc(x,76,35,0,7);c.fill();c.strokeStyle='#fff';c.lineWidth=5;c.stroke();T(i===total&&!fin?'?':i,x,76,44,{color:on?'#1A0E1E':'#fff',stroke:null});c.restore()}})}
+// cierre con pregunta: la pregunta grande, el cuadro de comentarios y la invitación a seguir. pregunta: hasta 2 renglones separados con \n
+export function comentar(l,esc,nombre){const R=esc.pregunta.split('\n'),z=R.length>1?190:230;R.forEach((s,i)=>T(s,540,(R.length>1?265:330)+i*205,z,{p:pop(l,.02+i*.1,.7),color:i===R.length-1?ACENTO[0]:'#fff'}));
+ const p=pop(l,.45,.6);if(p>.01){c.save();c.translate(540,655);c.scale(p,p);c.fillStyle='rgba(15,6,20,.4)';c.beginPath();c.roundRect(-452,-62+10,920,136,68);c.fill();c.fillStyle='#fff';c.beginPath();c.roundRect(-460,-68,920,136,68);c.fill();c.beginPath();c.moveTo(-330,50);c.lineTo(-372,118);c.lineTo(-250,60);c.fill();
+  c.fillStyle='#FF2D55';c.beginPath();c.arc(385,0,46,0,7);c.fill();c.strokeStyle='#fff';c.lineWidth=11;c.lineCap=c.lineJoin='round';const v=Math.sin(l*7)*5;c.beginPath();c.moveTo(385,22+v);c.lineTo(385,-22+v);c.moveTo(367,-4+v);c.lineTo(385,-22+v);c.lineTo(403,-4+v);c.stroke();c.restore();
+  T(esc.comenta||'DÉJALO EN LOS COMENTARIOS',-0+495,655,66,{p,color:'#1A0E1E',stroke:null,max:720})}
+ tag('SIGUE A '+nombre.toUpperCase(),540,815,58,ACENTO[0],'#1A0E1E',{p:pop(l,1,.6),max:900})}
 // ---- transiciones de entrada: se dibujan encima de la escena que empieza ----
 export const TRANS={corte(){},destello(l){if(l<.14){c.fillStyle=`rgba(255,255,255,${.6*(1-l/.14)})`;c.fillRect(0,0,W,H)}},
  barrido(l,col){const p=ez(l,-.1,.36,Easing.easeInOutCubic);if(p<1){c.fillStyle=col||'#1A0E1E';c.beginPath();const x=lerp(-120,W+260,p);c.moveTo(x-140,0);c.lineTo(W+400,0);c.lineTo(W+400,H);c.lineTo(x-300,H);c.fill();c.fillStyle=ACENTO[0];c.beginPath();c.moveTo(x-140,0);c.lineTo(x-90,0);c.lineTo(x-250,H);c.lineTo(x-300,H);c.fill()}},
