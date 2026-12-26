@@ -1,0 +1,154 @@
+{
+ "brand": "ES TU SIGNO",
+ "series": "PAREJAS",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "¿Sabías que si tu hombre dice que no le pasa nada, es porque no le pasa nada?",
+     "caps": [
+      "¿Sabías que",
+      "si *tu hombre* dice",
+      "que *no le pasa nada,*",
+      "es porque",
+      "*no le pasa nada?*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "pareja",
+   "lines": [
+    {
+     "tts": "Tú crees que está enojado, y él está pensando si los pingüinos tienen rodillas.",
+     "caps": [
+      "Tú crees que",
+      "está *enojado,*",
+      "y él está pensando",
+      "si los *pingüinos*",
+      "tienen *rodillas.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "pareja",
+   "cta": "like",
+   "ctaCue": 2,
+   "ctaText": "ES ASÍ",
+   "ctaY": 1085,
+   "lines": [
+    {
+     "tts": "Ahora, si ella dice que no le pasa nada, sí le pasa. Y le pasa desde el martes.",
+     "caps": [
+      "Ahora, si *ella* dice",
+      "que no le pasa nada,",
+      "*sí le pasa.*",
+      "Y le pasa",
+      "desde el *martes.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "signo",
+   "lines": [
+    {
+     "tts": "Y según el signo, cambia todo. Si es Tauro, no está enojado, tiene hambre.",
+     "caps": [
+      "Y según *el signo,*",
+      "cambia todo.",
+      "Si es *Tauro,*",
+      "no está enojado,",
+      "tiene *hambre.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "signo",
+   "lines": [
+    {
+     "tts": "Si es Virgo, doblaste mal la toalla, y lo está superando.",
+     "caps": [
+      "Si es *Virgo,*",
+      "doblaste mal",
+      "*la toalla,*",
+      "y lo está superando."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "signo",
+   "lines": [
+    {
+     "tts": "Y si es Leo, se cortó el pelo y nadie le dijo nada.",
+     "caps": [
+      "Y si es *Leo,*",
+      "se cortó *el pelo*",
+      "y nadie le dijo nada."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "ES TU",
+    "SIGNO"
+   ],
+   "tagline": "No eres tú, es tu signo.",
+   "footnote": "Contenido de entretenimiento, según la astrología popular. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "¿Y a tu pareja, qué le pasa? Cuéntame su signo, y sigue a Es Tu Signo.",
+     "caps": [
+      "¿Y a *tu pareja,*",
+      "qué le pasa?",
+      "Cuéntame *su signo,*",
+      "y sigue a *Es Tu Signo.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "PAREJAS Y SIGNOS",
+  "arriba": "DICE QUE NO LE PASA",
+  "grande": "NADA",
+  "pregunta": "¿SEGURO?",
+  "fondo": "violeta",
+  "signos": [
+   {
+    "k": "ella",
+    "cara": "celoso",
+    "brazos": [
+     "cruzado",
+     "cruzado"
+    ],
+    "mira": 0.8
+   },
+   {
+    "k": "el",
+    "cara": "neutro",
+    "brazos": [
+     "abajo",
+     "abajo"
+    ]
+   }
+  ],
+  "titulo": "Si tu hombre dice que no le pasa nada…"
+ }
+}

@@ -3,12 +3,40 @@
   "fecha": "2026-12-25",
   "serie": "RANKING",
   "tema": "qué signo vuelve siempre con su ex",
-  "signos": ["cancer", "piscis", "libra", "escorpio"],
+  "signos": [
+   "cancer",
+   "piscis",
+   "libra",
+   "escorpio"
+  ],
   "titulo": "¿Qué signo SIEMPRE vuelve con su ex? 💔",
   "musica": "bento_warm",
   "apertura": "signo en sombra borra a su ex del celular y a los 3 días le escribe",
   "miniatura": "¿QUIÉN VUELVE CON SU EX? · piscis, cáncer y libra · rosa",
-  "fuentes": ["losandes.com.ar n5949322", "elespectador.com/cromos", "losandes.com.ar n5981625"],
+  "fuentes": [
+   "losandes.com.ar n5949322",
+   "elespectador.com/cromos",
+   "losandes.com.ar n5981625"
+  ],
   "nota": "Short de prueba, hecho a mano al crear el canal"
+ },
+ {
+  "fecha": "2026-12-26",
+  "serie": "¿SABÍAS QUE?",
+  "tema": "dice que no le pasa nada",
+  "signos": [
+   "tauro",
+   "virgo",
+   "leo"
+  ],
+  "titulo": "Si tu hombre dice que NO le pasa nada… 😶",
+  "musica": "editorial_pulse",
+  "apertura": "él y ella en el sofá, ella pregunta si está enojado",
+  "miniatura": "DICE QUE NO LE PASA NADA · ella y él · violeta",
+  "fuentes": [
+   "https://www.marie-claire.es/horoscopos/articulo/que-enfada-a-cada-signo-del-zodiaco-511624370829",
+   "https://www.mdzol.com/horoscopo-los-signos-del-zodiaco-que-conquistaras-una-comida-casera-n1272041"
+  ],
+  "nota": "Short de prueba de la mezcla pareja + signos"
  }
 ]
