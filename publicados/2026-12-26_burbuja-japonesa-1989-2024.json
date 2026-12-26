@@ -1,0 +1,798 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "HISTORIA",
+ "voice": {
+  "name": "AR1"
+ },
+ "miniatura": {
+  "etiqueta": "BOLSA DE JAPÓN",
+  "cifra": "34",
+  "sufijo": "AÑOS",
+  "abajo": "PARA RECUPERARSE",
+  "pregunta": "¿POR QUÉ TANTO?",
+  "dibujo": {
+   "svg": "<g transform=\"rotate(-8 100 100)\"><circle cx=\"101\" cy=\"72\" r=\"68\" fill=\"#F0432E\" stroke=\"#F5F2EA\" stroke-width=\"9\"/><path d=\"M0 186 C46 174 70 122 83 70 L91 75 L98 67 L106 75 L114 68 L119 71 C133 124 156 174 200 186 Z\" fill=\"#2D5DB8\"/><path d=\"M106 75 L114 68 L119 71 C133 124 156 174 200 186 L100 186 L110 160 L98 138 L106 112 Z\" fill=\"#1B3D84\"/><path d=\"M83 70 L91 75 L98 67 L106 75 L106 112 L101 142 L92 110 L84 134 L76 108 L62 128 C71 109 78 90 83 70 Z\" fill=\"#FFFFFF\"/><path d=\"M106 75 L114 68 L119 71 C124 90 131 110 140 128 L126 110 L119 136 L111 112 L101 142 L106 112 Z\" fill=\"#C2D5F6\"/><path d=\"M0 186 C46 174 70 122 83 70 L91 75 L98 67 L106 75 L114 68 L119 71 C133 124 156 174 200 186 Z\" fill=\"none\" stroke=\"#F5F2EA\" stroke-width=\"9\" stroke-linejoin=\"round\"/></g>"
+  },
+  "fondo": "rojo",
+  "titulo": "La bolsa de Japón cayó 82% y tardó 34 años en volver"
+ },
+ "datos": {
+  "nota": "Índice Nikkei 225 (225 empresas de la Bolsa de Tokio), cierres diarios, en puntos y sin dividendos.",
+  "pico": [
+   "1989-12-29",
+   38915.87
+  ],
+  "piso": [
+   "2009-03-10",
+   7054.98
+  ],
+  "vuelta": [
+   "2024-02-22",
+   39098.68
+  ],
+  "octubre_1990": [
+   "1990-10-01",
+   20221.86
+  ],
+  "cierres_fin_de_anio": {
+   "1984": 11542.6,
+   "1985": 13113.3,
+   "1986": 18701.3,
+   "1987": 21564.0,
+   "1988": 30159.0,
+   "1989": 38915.87,
+   "1990": 23848.71,
+   "1991": 22983.77,
+   "1992": 16924.95,
+   "1993": 17417.24,
+   "1994": 19723.06,
+   "1995": 19868.15,
+   "1996": 19361.35,
+   "1997": 15258.74,
+   "1998": 13842.17,
+   "1999": 18934.34,
+   "2000": 13785.69,
+   "2001": 10542.62,
+   "2002": 8578.95,
+   "2003": 10676.64,
+   "2004": 11488.76,
+   "2005": 16111.43,
+   "2006": 17225.83,
+   "2007": 15307.78,
+   "2008": 8859.56,
+   "2009": 10546.44,
+   "2010": 10228.92,
+   "2011": 8455.35,
+   "2012": 10395.18,
+   "2013": 16291.31,
+   "2014": 17450.77,
+   "2015": 19033.71,
+   "2016": 19114.37,
+   "2017": 22764.94,
+   "2018": 20014.77,
+   "2019": 23656.62,
+   "2020": 27444.17,
+   "2021": 28791.71,
+   "2022": 26094.5,
+   "2023": 33464.17
+  },
+  "serie_grafico": [
+   [
+    1989.991,
+    38915.87
+   ],
+   [
+    1990.991,
+    23848.71
+   ],
+   [
+    1991.991,
+    22983.77
+   ],
+   [
+    1992.994,
+    16924.95
+   ],
+   [
+    1993.991,
+    17417.24
+   ],
+   [
+    1994.991,
+    19723.06
+   ],
+   [
+    1995.991,
+    19868.15
+   ],
+   [
+    1996.994,
+    19361.35
+   ],
+   [
+    1997.991,
+    15258.74
+   ],
+   [
+    1998.991,
+    13842.17
+   ],
+   [
+    1999.991,
+    18934.34
+   ],
+   [
+    2000.994,
+    13785.69
+   ],
+   [
+    2001.991,
+    10542.62
+   ],
+   [
+    2002.991,
+    8578.95
+   ],
+   [
+    2003.991,
+    10676.64
+   ],
+   [
+    2004.994,
+    11488.76
+   ],
+   [
+    2005.991,
+    16111.43
+   ],
+   [
+    2006.991,
+    17225.83
+   ],
+   [
+    2007.991,
+    15307.78
+   ],
+   [
+    2008.994,
+    8859.56
+   ],
+   [
+    2009.186,
+    7054.98
+   ],
+   [
+    2009.991,
+    10546.44
+   ],
+   [
+    2010.991,
+    10228.92
+   ],
+   [
+    2011.991,
+    8455.35
+   ],
+   [
+    2012.994,
+    10395.18
+   ],
+   [
+    2013.991,
+    16291.31
+   ],
+   [
+    2014.991,
+    17450.77
+   ],
+   [
+    2015.991,
+    19033.71
+   ],
+   [
+    2016.994,
+    19114.37
+   ],
+   [
+    2017.991,
+    22764.94
+   ],
+   [
+    2018.991,
+    20014.77
+   ],
+   [
+    2019.991,
+    23656.62
+   ],
+   [
+    2020.994,
+    27444.17
+   ],
+   [
+    2021.991,
+    28791.71
+   ],
+   [
+    2022.991,
+    26094.5
+   ],
+   [
+    2023.991,
+    33464.17
+   ],
+   [
+    2024.142,
+    39098.68
+   ]
+  ],
+  "tasa_oficial_descuento_pct": [
+   [
+    "hasta 1989-05-30",
+    2.5
+   ],
+   [
+    "1989-05-31",
+    3.25
+   ],
+   [
+    "1989-10-11",
+    3.75
+   ],
+   [
+    "1989-12-25",
+    4.25
+   ],
+   [
+    "1990-03-20",
+    5.25
+   ],
+   [
+    "1990-08-30",
+    6.0
+   ]
+  ],
+  "calculos": {
+   "anios_pico_a_record": 34.15,
+   "texto": "34 años, 1 mes y 24 días",
+   "x_1984_1989": 3.371,
+   "queda_de_100_en_2009": 18.13,
+   "caida_pico_a_2009_pct": -81.87,
+   "x_para_volver": 5.516,
+   "caida_al_1_10_1990_pct": -48.04,
+   "meses_pico_a_1_10_1990": 9.1
+  },
+  "fuentes": {
+   "cierres diarios del Nikkei 225": "https://fred.stlouisfed.org/data/NIKKEI225 (serie NIKKEI225, de Nikkei Industry Research Institute; leída el 26/12/2026, con datos al 25/12/2026)",
+   "segunda fuente de los cierres": "https://indexes.nikkei.co.jp/70th/historyofthemarket-article.html · https://indexes.nikkei.co.jp/atoz/2020/10/70thanniv2.html · https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html · https://the-shashi.com/stats/stock-index/1/",
+   "tasa oficial de descuento": "https://www.boj.or.jp/en/statistics/boj/other/discount/discount.htm",
+   "contexto de la burbuja": "https://www.imes.boj.or.jp/research/papers/english/me19-s1-14.pdf",
+   "dividendos": "https://indexes.nikkei.co.jp/atoz/2019/10/basics13.html · https://nextfunds.jp/semi/article929.html"
+  },
+  "cierres_nota": "1985 y 1986: Oficina de Estadística de Japón, Historical Statistics of Japan, tabla 14-26 (vía the-shashi.com); FRED trae 13.083,18 y 18.820,64 con fecha 31/12, cuando la bolsa ya estaba cerrada. El resto: FRED, último cierre de cada año."
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "LA BOLSA DE JAPÓN",
+   "value": 34,
+   "suffix": "AÑOS",
+   "label": "EN VOLVER A SU RÉCORD",
+   "lines": [
+    {
+     "tts": "La bolsa de Japón tardó treinta y cuatro años en volver a su récord.",
+     "caps": [
+      "La bolsa de *Japón*",
+      [
+       "tardó *34 años*",
+       "tardó treinta y cuatro años"
+      ],
+      "en volver a su récord."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "columns",
+   "title": "SU PICO: 1989",
+   "cols": [
+    {
+     "label": "1984",
+     "value": 11542.6
+    },
+    {
+     "label": "1985",
+     "value": 13113.3
+    },
+    {
+     "label": "1986",
+     "value": 18701.3
+    },
+    {
+     "label": "1987",
+     "value": 21564.0
+    },
+    {
+     "label": "1988",
+     "value": 30159.0
+    },
+    {
+     "label": "1989",
+     "value": 38915.87
+    }
+   ],
+   "lines": [
+    {
+     "tts": "Su pico fue en mil novecientos ochenta y nueve: en cinco años se había triplicado.",
+     "caps": [
+      [
+       "Su pico fue en *1989:*",
+       "Su pico fue en mil novecientos ochenta y nueve:"
+      ],
+      "en cinco años",
+      "se había *triplicado.*"
+     ],
+     "gap": 0.65
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "TASA DEL BANCO CENTRAL",
+   "from": "2,5%",
+   "to": "6%",
+   "tag": "-48% EN 9 MESES",
+   "lines": [
+    {
+     "tts": "Mientras el banco central subía la tasa al seis por ciento, la burbuja estalló.",
+     "caps": [
+      "Mientras el banco central",
+      [
+       "subía la tasa al *6%,*",
+       "subía la tasa al seis por ciento,"
+      ],
+      "la burbuja *estalló.*"
+     ],
+     "gap": 1.0
+    }
+   ],
+   "pasos": [
+    [
+     "HASTA MAYO DE 1989",
+     2.5
+    ],
+    [
+     "31 MAYO 1989",
+     3.25
+    ],
+    [
+     "11 OCT 1989",
+     3.75
+    ],
+    [
+     "25 DIC 1989",
+     4.25
+    ],
+    [
+     "20 MAR 1990",
+     5.25
+    ],
+    [
+     "30 AGO 1990",
+     6.0
+    ]
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "100 YENES EN EL PICO",
+   "value": 18,
+   "suffix": "YENES",
+   "tag": "-82%",
+   "dots": {
+    "count": 100
+   },
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Quien puso cien yenes en el pico, en dos mil nueve tenía dieciocho.",
+     "caps": [
+      [
+       "Quien puso *100 yenes*",
+       "Quien puso cien yenes"
+      ],
+      "en el pico,",
+      [
+       "en 2009 tenía *18.*",
+       "en dos mil nueve tenía dieciocho."
+      ]
+     ],
+     "gap": 0.95
+    }
+   ],
+   "serie": [
+    [
+     1989.991,
+     38915.87
+    ],
+    [
+     1990.991,
+     23848.71
+    ],
+    [
+     1991.991,
+     22983.77
+    ],
+    [
+     1992.994,
+     16924.95
+    ],
+    [
+     1993.991,
+     17417.24
+    ],
+    [
+     1994.991,
+     19723.06
+    ],
+    [
+     1995.991,
+     19868.15
+    ],
+    [
+     1996.994,
+     19361.35
+    ],
+    [
+     1997.991,
+     15258.74
+    ],
+    [
+     1998.991,
+     13842.17
+    ],
+    [
+     1999.991,
+     18934.34
+    ],
+    [
+     2000.994,
+     13785.69
+    ],
+    [
+     2001.991,
+     10542.62
+    ],
+    [
+     2002.991,
+     8578.95
+    ],
+    [
+     2003.991,
+     10676.64
+    ],
+    [
+     2004.994,
+     11488.76
+    ],
+    [
+     2005.991,
+     16111.43
+    ],
+    [
+     2006.991,
+     17225.83
+    ],
+    [
+     2007.991,
+     15307.78
+    ],
+    [
+     2008.994,
+     8859.56
+    ],
+    [
+     2009.186,
+     7054.98
+    ],
+    [
+     2009.991,
+     10546.44
+    ],
+    [
+     2010.991,
+     10228.92
+    ],
+    [
+     2011.991,
+     8455.35
+    ],
+    [
+     2012.994,
+     10395.18
+    ],
+    [
+     2013.991,
+     16291.31
+    ],
+    [
+     2014.991,
+     17450.77
+    ],
+    [
+     2015.991,
+     19033.71
+    ],
+    [
+     2016.994,
+     19114.37
+    ],
+    [
+     2017.991,
+     22764.94
+    ],
+    [
+     2018.991,
+     20014.77
+    ],
+    [
+     2019.991,
+     23656.62
+    ],
+    [
+     2020.994,
+     27444.17
+    ],
+    [
+     2021.991,
+     28791.71
+    ],
+    [
+     2022.991,
+     26094.5
+    ],
+    [
+     2023.991,
+     33464.17
+    ],
+    [
+     2024.142,
+     39098.68
+    ]
+   ]
+  },
+  {
+   "type": "equation",
+   "left": "2009",
+   "op": "×",
+   "right": "5,5",
+   "lines": [
+    {
+     "tts": "Para recuperarlos, la bolsa tenía que multiplicarse por cinco y medio.",
+     "caps": [
+      "Para *recuperarlos,*",
+      "la bolsa tenía que",
+      [
+       "multiplicarse *por 5,5.*",
+       "multiplicarse por cinco y medio."
+      ]
+     ],
+     "gap": 0.6
+    }
+   ],
+   "factor": 5.516
+  },
+  {
+   "type": "line",
+   "title": "FEBRERO DE 2024",
+   "value": "39.099",
+   "lines": [
+    {
+     "tts": "Lo logró en febrero de dos mil veinticuatro.",
+     "caps": [
+      "Lo logró en",
+      [
+       "*febrero de 2024.*",
+       "febrero de dos mil veinticuatro."
+      ]
+     ],
+     "gap": 1.35
+    }
+   ],
+   "serie": [
+    [
+     1989.991,
+     38915.87
+    ],
+    [
+     1990.991,
+     23848.71
+    ],
+    [
+     1991.991,
+     22983.77
+    ],
+    [
+     1992.994,
+     16924.95
+    ],
+    [
+     1993.991,
+     17417.24
+    ],
+    [
+     1994.991,
+     19723.06
+    ],
+    [
+     1995.991,
+     19868.15
+    ],
+    [
+     1996.994,
+     19361.35
+    ],
+    [
+     1997.991,
+     15258.74
+    ],
+    [
+     1998.991,
+     13842.17
+    ],
+    [
+     1999.991,
+     18934.34
+    ],
+    [
+     2000.994,
+     13785.69
+    ],
+    [
+     2001.991,
+     10542.62
+    ],
+    [
+     2002.991,
+     8578.95
+    ],
+    [
+     2003.991,
+     10676.64
+    ],
+    [
+     2004.994,
+     11488.76
+    ],
+    [
+     2005.991,
+     16111.43
+    ],
+    [
+     2006.991,
+     17225.83
+    ],
+    [
+     2007.991,
+     15307.78
+    ],
+    [
+     2008.994,
+     8859.56
+    ],
+    [
+     2009.186,
+     7054.98
+    ],
+    [
+     2009.991,
+     10546.44
+    ],
+    [
+     2010.991,
+     10228.92
+    ],
+    [
+     2011.991,
+     8455.35
+    ],
+    [
+     2012.994,
+     10395.18
+    ],
+    [
+     2013.991,
+     16291.31
+    ],
+    [
+     2014.991,
+     17450.77
+    ],
+    [
+     2015.991,
+     19033.71
+    ],
+    [
+     2016.994,
+     19114.37
+    ],
+    [
+     2017.991,
+     22764.94
+    ],
+    [
+     2018.991,
+     20014.77
+    ],
+    [
+     2019.991,
+     23656.62
+    ],
+    [
+     2020.994,
+     27444.17
+    ],
+    [
+     2021.991,
+     28791.71
+    ],
+    [
+     2022.991,
+     26094.5
+    ],
+    [
+     2023.991,
+     33464.17
+    ],
+    [
+     2024.142,
+     39098.68
+    ]
+   ]
+  },
+  {
+   "type": "people",
+   "title": "NACIDO EN EL PICO",
+   "big": "34 AÑOS",
+   "cta": "seguir",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Un bebé nacido el día del pico ya tenía treinta y cuatro años.",
+     "caps": [
+      "Un *bebé* nacido",
+      "el día del pico",
+      [
+       "ya tenía *34 años.*",
+       "ya tenía treinta y cuatro años."
+      ]
+     ],
+     "gap": 0.7
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "CIFRA",
+    "CLAVE"
+   ],
+   "tagline": "El dinero, explicado con datos.",
+   "footnote": "Fuentes: Nikkei 225 (Nikkei Inc., vía FRED) y Banco de Japón. Sin dividendos. Datos de 1984 a 2024. No es recomendación de inversión.",
+   "lines": [
+    {
+     "tts": "El dinero, explicado con datos. Síguenos en Cifra Clave.",
+     "caps": [
+      "El dinero,",
+      "explicado con datos.",
+      "Síguenos en",
+      "*Cifra Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ]
+}

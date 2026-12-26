@@ -615,5 +615,35 @@
   ],
   "spec": "publicados/2026-12-15_ferrari-128-mil-euros-por-auto.json",
   "escenas": "publicados/2026-12-15_ferrari-128-mil-euros-por-auto/"
+ },
+ {
+  "fecha": "2026-12-26",
+  "serie": "HISTORIA",
+  "tema": "burbuja-japonesa-1989-2024",
+  "titulo": "La bolsa de Japón cayó 82% y tardó 34 años en volver",
+  "cifra": "34 años (Nikkei 225: de 38.915,87 el 29/12/1989 a 39.098,68 el 22/2/2024); -82% hasta el 10/3/2009; ×5,5 para volver",
+  "miniatura": "BOLSA DE JAPÓN · 34 AÑOS · PARA RECUPERARSE · ¿POR QUÉ TANTO? · monte nevado con sol rojo (dibujo propio), sin segundo dibujo · rojo",
+  "fuentes": [
+   "https://fred.stlouisfed.org/data/NIKKEI225",
+   "https://www.boj.or.jp/en/statistics/boj/other/discount/discount.htm",
+   "https://www.imes.boj.or.jp/research/papers/english/me19-s1-14.pdf",
+   "https://indexes.nikkei.co.jp/70th/historyofthemarket-article.html",
+   "https://indexes.nikkei.co.jp/atoz/2020/10/70thanniv2.html",
+   "https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html",
+   "https://www.japantimes.co.jp/business/2024/02/22/markets/japan-stocks-hits-record-high/",
+   "https://the-shashi.com/stats/stock-index/1/",
+   "https://indexes.nikkei.co.jp/atoz/2019/10/basics13.html",
+   "https://nextfunds.jp/semi/article929.html",
+   "FRED (Reserva Federal de St. Louis), tabla diaria de la serie NIKKEI225, leída como texto el 26/12/2026 (copia de ese día, con datos hasta el 25/12/2026): 1984-12-31 11542.60; 1989-12-29 38915.87; 1990-10-01 20221.86; 2009-03-10 7054.98; 2024-02-21 38262.16; 2024-02-22 39098.68, y el último cierre de cada año de 1989 a 2023 para el gráfico. En las filas leídas, ningún cierre entre los dos récords supera los 38.915,87",
+   "Segunda fuente de cada cierre que se dice o se escribe: 1989, Nikkei («ended 1989 at a record high 38,915 yen») y Banco de Japón («hit a peak of ¥38,915 at end-1989»); 2009, Nikkei («On March 10, 2009 […] closed at 7,054.98 yen»); 22/2/2024, nippon.com y The Japan Times («closed at 39,098.68»); 1/10/1990, Nikkei: el 2/10 subió 2.676,55 y cerró en 22.898,41, o sea 20.221,86 el día anterior; 1984, la tabla 14-26 de la Oficina de Estadística de Japón reproducida en the-shashi.com (11.542,6)",
+   "Cierres de 1985 y 1986 (13.113,3 y 18.701,3; solo la altura de dos torres, sin número en pantalla): tabla 14-26 de la Oficina de Estadística de Japón, vía the-shashi.com. FRED trae 13.083,18 y 18.820,64 con fecha 31/12, cuando la bolsa ya estaba cerrada; la diferencia es de menos de 2 píxeles",
+   "Banco de Japón, tasa oficial de descuento («Official Discount Rates», primera columna): 2,50% desde el 23/2/1987; 3,25% el 31/5/1989; 3,75% el 11/10/1989; 4,25% el 25/12/1989; 5,25% el 20/3/1990; 6,00% el 30/8/1990",
+   "Banco de Japón, Okina, Shirakawa y Shiratsuka (2001), p. 398: el pico fue 3,1 veces el nivel de septiembre de 1985 (12.598), lo que respalda «se había triplicado». Sobre la causa el estudio es cauto (las subas tardaron en notarse); por eso la voz dice «mientras» y no «porque»",
+   "cálculo propio del 26/12/2026, con código: 38.915,87 / 11.542,60 = 3,37; 20.221,86 / 38.915,87 - 1 = -48,0% (9,1 meses); 7.054,98 / 38.915,87 = 18,1%, o sea -81,9%; 38.915,87 / 7.054,98 = 5,52; del 29/12/1989 al 22/2/2024: 34 años, 1 mes y 24 días",
+   "dividendos: el Nikkei 225 no los cuenta (Nikkei, «Basics 13»), y en pantalla dice «sin dividendos». Con dividendos la vuelta llegó antes: el TOPIX con dividendos superó su nivel de fines de 1989 a fines de febrero de 2021 (Nomura, NEXT FUNDS). No se encontró la fecha exacta para el Nikkei con dividendos",
+   "decisiones: sábado, serie HISTORIA; tema de la lista de reserva («la burbuja japonesa»), elegido porque el 29/12/2026 se cumplen 37 años del pico. Se descartó comparar el valor del suelo de Japón con el de EE. UU.: ninguna fuente abierta en la sesión daba el «cuatro o cinco veces» que se suele repetir. Primer Short del registro hecho con escenas ilustradas: monte y estaciones, torres a escala, globo y alfiler, 100 monedas, bambú, grulla de papel sobre la curva, cochecito y torta. Música editorial_pulse. Control de textos OK; cada número comparado con el spec por código. Se filmó dos veces: en la primera, las puntas de una flecha aparecían encimadas medio segundo en el gráfico de 2024. La voz se comprobó transcribiendo el archivo final (se entendió todo sobre la música); no se pudo escuchar de oído"
+  ],
+  "spec": "publicados/2026-12-26_burbuja-japonesa-1989-2024.json",
+  "escenas": "publicados/2026-12-26_burbuja-japonesa-1989-2024/"
  }
 ]
