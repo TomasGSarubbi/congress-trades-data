@@ -1,0 +1,140 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿MITO O VERDAD?",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "stat",
+   "lines": [
+    {
+     "tts": "Pesa menos de un kilo y medio, pero gasta una de cada cinco calorías de tu cuerpo.",
+     "caps": [
+      [
+       "Pesa menos de *1,5 kg,*",
+       "Pesa menos de un kilo y medio,"
+      ],
+      [
+       "pero gasta *1 de cada 5*",
+       "pero gasta una de cada cinco"
+      ],
+      "calorías de tu cuerpo."
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "lines": [
+    {
+     "tts": "Es tu cerebro. ¿Es verdad que solo usamos el diez por ciento?",
+     "caps": [
+      "Es tu *cerebro.*",
+      "¿Es verdad que solo",
+      [
+       "usamos el *10%?*",
+       "usamos el diez por ciento?"
+      ]
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "equation",
+   "lines": [
+    {
+     "tts": "No. Es un mito: usamos todo el cerebro, todos los días.",
+     "caps": [
+      "No. Es un *mito:*",
+      "usamos *todo* el cerebro,",
+      "todos los días."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "lines": [
+    {
+     "tts": "Los escáneres cerebrales muestran que todas sus zonas trabajan a lo largo del día.",
+     "caps": [
+      "Los escáneres cerebrales",
+      "muestran que *todas* sus zonas",
+      "trabajan a lo largo del día."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "cta": "like",
+   "ctaCue": 1,
+   "lines": [
+    {
+     "tts": "Incluso cuando dormimos, el cerebro sigue activo.",
+     "caps": [
+      "Incluso cuando *dormimos,*",
+      "el cerebro sigue *activo.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "lines": [
+    {
+     "tts": "El mito se suele vincular con una frase del psicólogo Uíliam Yeims, de hace más de un siglo.",
+     "caps": [
+      "El mito se suele vincular",
+      "con una frase del psicólogo",
+      [
+       "*William James,*",
+       "Uíliam Yeims,"
+      ],
+      "de hace más de un siglo."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "footnote": "Fuentes: MIT McGovern Institute; Scientific American; Universidad de Washington (E. Chudler). Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave.",
+     "caps": [
+      "Lo que todos buscan,",
+      "explicado simple.",
+      "Síguenos en",
+      "*Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "MITO O VERDAD",
+  "arriba": "SOLO EL 10%:",
+  "cifra": "MITO",
+  "pregunta": "¿Y EL RESTO?",
+  "dibujo": {
+   "svg": "<path d='M100 30 C70 18 38 30 34 58 C14 66 12 98 26 112 C18 136 38 160 62 156 C72 176 98 176 100 160 Z' fill='#FF8FB8' stroke='#FFFFFF' stroke-width='8'/><path d='M100 30 C130 18 162 30 166 58 C186 66 188 98 174 112 C182 136 162 160 138 156 C128 176 102 176 100 160 Z' fill='#FF6FA3' stroke='#FFFFFF' stroke-width='8'/><path d='M52 70 Q70 62 78 80 M44 112 Q66 100 80 118 M148 70 Q130 62 122 80 M156 112 Q134 100 120 118 M100 34 L100 158' fill='none' stroke='#B8336A' stroke-width='9' stroke-linecap='round'/>"
+  },
+  "dibujo2": "rayo",
+  "fondo": "violeta",
+  "titulo": "¿Usamos solo el 10% del cerebro? La respuesta"
+ }
+}

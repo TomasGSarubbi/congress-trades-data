@@ -279,5 +279,21 @@
    "https://news.harvard.edu/gazette/story/2022/05/second-black-hole-image-unveiled-first-from-our-galaxy/",
    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
   ]
+ },
+ {
+  "fecha": "2026-12-26",
+  "serie": "¿MITO O VERDAD?",
+  "tema": "cerebro-10-por-ciento",
+  "pregunta": "¿Usamos solo el 10% del cerebro?",
+  "origen": "reserva (¿MITO O VERDAD?, sábado). RSS de tendencias bloqueado desde la sesión (403 y permiso de lectura no concedido); las listas del Año en Búsquedas 2026 ya se habían revisado sin preguntas aptas (15/12)",
+  "titulo": "¿Usamos solo el 10% del cerebro? La respuesta",
+  "cifra": "MITO",
+  "miniatura": "MITO O VERDAD · SOLO EL 10%: · MITO · ¿Y EL RESTO? · cerebro (propio) + rayo · violeta",
+  "spec": "publicados/2026-12-26_cerebro-10-por-ciento.json",
+  "fuentes": [
+   "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+   "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+   "https://faculty.washington.edu/chudler/tenper.html"
+  ]
  }
 ]
