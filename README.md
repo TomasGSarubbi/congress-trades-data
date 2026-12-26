@@ -85,7 +85,7 @@ export const escenas=[
 - **Los tiempos salen de `q`**: `q[0]`, `q[1]`… es el segundo en que empieza cada subtítulo de la escena. No escribir segundos fijos:
   así, si se regraba la voz, todo sigue en su lugar.
 - **Lo pone solo la página** (no se dibuja): la marca, los subtítulos (a 1430 px de alto), los llamados `cta` del spec, los textos del
-  cierre, el zoom lento y la transición. La escena `outro` lleva solo el fondo, con el dibujo entre 850 y 1330 px.
+  cierre, el zoom lento y la transición. La escena `outro` lleva solo el fondo, con el dibujo entre 890 y 1330 px.
 - **Textos:** `T` (título con contorno), `tag` (cartel de color), `pie` (fuente). `p` es la escala: con `pop(l,q[1])` aparece con rebote.
   `cuenta(l,desde,dur,fin)` hace correr un número y `num(n,dec)` lo escribe en formato español.
 - **Fondos** (`base.js`): `cielo`, `rayos`, `brillo`, `estrellas`, `ruta`, `mitades`, `focos`, `ciudad`, `piso`.
@@ -200,14 +200,61 @@ repetido, de plantilla ni engañoso.
 
 ---
 
+## Gancho y cierre (obligatorio desde el 26/12/2026)
+
+Lo pidió el dueño: «no hay hooks en los videos», «la última te volará la mente y mostrar como un signo de pregunta y la imagen que vas a mostrar después en negro»,
+«siempre terminar el video llevando a la persona a interactuar». **Esta sección manda sobre cualquier otra que diga algo distinto del gancho o del cierre.**
+Modelo completo: `lienzo/ejemplos/gancho-ferrari` (`.json`, `.js` y `.jpg`). Se copia el mecanismo, no el tema, los textos ni los dibujos.
+
+**1. El gancho (primera escena, hasta 7 segundos y 24 palabras).** Dos partes en una sola frase:
+- *qué va a ver*, concreto y con el tema en las primeras palabras (nada de saludos ni de presentar el canal);
+- *qué queda guardado*: algo que se muestra en negro con un «?» y que recién se responde cerca del final.
+
+Orden de este canal: gancho con la intriga → la pregunta en pantalla antes del segundo 4 (puede aparecer escrita mientras la voz termina el gancho) → la respuesta corta antes del segundo 10 → el porqué → **lo guardado** → cierre.
+La respuesta corta no se esconde: lo que se guarda es *otro* dato, el más raro, prometido en el gancho.
+Formas para alternar:
+| Forma | Ejemplo |
+|---|---|
+| Dato + algo guardado | «Tu cerebro pesa un kilo y medio y gasta como un gigante, y lo que hace cuando duermes es lo más raro.» |
+| Lista con la última guardada | «Hay tres cosas que hacen que el mar sea salado, y la última está en el fondo.» |
+| Lo ves todos los días | «Esto lo ves todos los días, y casi nadie sabe por qué pasa.» + silueta |
+| Adivina | «Este animal duerme de pie, y no es el que piensas.» |
+| Mito | «Te lo dijeron mil veces, y una parte es mentira.» |
+
+(Los ejemplos muestran la forma: cada dato se verifica como siempre.)
+
+**2. La sorpresa en negro.** El dibujo que se va a revelar aparece como silueta con un «?» **desde el cuadro 0**, y crece cuando la voz lo anuncia:
+`B.incognita(g=>A.barril(g,540,1300,1.3),l,{y:1050,size:320})`. El dibujo recibe `g` en lugar de `c`; `rev` de 0 a 1 lo pasa a color. Tiene que ser un dibujo de una
+sola pieza (no un texto ni un cartel) y no adivinarse a la primera: si la silueta regala la respuesta, elegir otro objeto.
+
+**3. Sostener la intriga.** En las listas, `B.contador(n)` pone 1 · 2 · ? arriba a la derecha en cada escena del medio (`B.contador(3,3,true)` al revelar). Justo antes de la revelación va
+una escena corta que la vuelve a prometer con una pista nueva («Y lo tercero ni siquiera es un auto»), otra vez con la silueta. La revelación cae entre el 60% y el 80% del video,
+con destello, golpe de sonido y el mismo dibujo a color. Nada de resumen después: revelación, remate y cierre.
+
+**4. Prometer solo lo que se cumple.** Lo guardado es de verdad lo más sorprendente del video. Si no sorprende, se cambia el orden o el tema. «Te va a volar la cabeza» y parecidas, como mucho una vez por semana.
+
+**5. El cierre pide un comentario (siempre).** La escena `outro` lleva `"pregunta"` (hasta 2 renglones de 16 letras, separados con `\n`): la página la dibuja gigante, con el cuadro «DÉJALO EN LOS
+COMENTARIOS» y el cartel de seguir. La voz hace esa pregunta, invita a contestarla y termina en «síguenos en Pregunta Clave». `"comenta"` cambia el texto del cuadro (hasta 26 letras).
+La pregunta se contesta en una o dos palabras, sin saber del tema, sale de lo que se acaba de ver y cada uno tiene una respuesta distinta.
+Ejemplos: «¿Eres de dormir poco o mucho?», «¿Perro o gato?», «¿Qué pregunta respondemos mañana?» (esta última, como mucho una vez cada dos semanas). Nunca preguntar por la salud de nadie.
+No sirven «¿qué te pareció?», «¿lo sabías?» ni pedir comentarios a cambio de algo.
+
+**6. Variar.** Anotar en `registro.json` el campo `gancho` (forma y primera frase) y `pregunta_cierre`. No repetir la forma del video anterior, ni la misma pregunta de cierre en 30 días.
+YouTube no monetiza lo que parece hecho con plantilla.
+
+**Control.** `filmar.py hoja` revisa el largo del gancho y que el cierre pregunte e invite a comentar («AVISO GUION»). Lo que no puede revisar, mirarlo: ¿el cuadro 0 da ganas de quedarse sin sonido?
+¿Se ve la silueta? ¿La respuesta es distinta de lo que uno esperaba?
+
+---
+
 ## 3. El guion
 
 - **70 a 95 palabras** en total, 6 a 8 escenas, la última siempre `outro`.
-- **Primera frase = gancho que siembra la duda** (pedido del dueño, 03/12/2026): no se arranca diciendo el tema ni la respuesta, sino con un «¿Sabías que…?» con el dato más sorprendente o una intriga verdadera (variar la fórmula de un video a otro). Enseguida, la pregunta tal como se busca, en pantalla antes del segundo 4.
+- **Gancho y cierre:** como dice la sección «Gancho y cierre»; la cifra o la intriga, en los primeros dos segundos.
 - **La respuesta corta llega antes del segundo 10.**
 - `stat` con `dots` enciende siempre todos los puntos (no sirve para «59 de 100»: usar `split` o `people` con `mark`), y el sello `answer` de `question` queda tapado por los subtítulos: mejor no usarlo. Después viene el porqué, paso a paso, y un dato que sorprende.
 - Frases cortas. Una idea por escena. Cada frase cambia algo en pantalla.
-- Cierre fijo: `"Lo que todos buscan, explicado simple. Síguenos en Pregunta Clave."`
+- Cierre: la pregunta para comentar y el final «síguenos en Pregunta Clave». El lema del canal ya no se dice: puede ir en la descripción.
 
 Cada escena lleva `lines`: una o dos frases. Cada frase tiene:
 
@@ -274,7 +321,7 @@ no usarlo en `line`, `split`, `columns` ni en `stat` con `dots`, que ocupan ese 
 | `payout` | Cifra + personas que cobran + nota citada. | `prefix`, `value`, `suffix`, `label`, `recipients`, `peopleLabel`, `note:{title,quote}`, `valueCue`, `recipientsCue`, `noteCue` |
 | `equation` | A (signo) B: la conclusión en tres palabras. | `kicker`, `left`, `op` (`≠ = > < + × →`), `right`, `leftIcon`, `rightIcon` (`doc`, `person`, `bill`), `leftCue`, `opCue`, `rightCue`, `kickerCue` |
 | `question` | Pregunta gigante, con sello de respuesta opcional. | `question` (usar `\n`, hasta 3 renglones cortos), `answer`, `answerCue` |
-| `outro` | Cierre con marca, lema y aviso. Siempre última. | `brandLines: ["PREGUNTA","CLAVE"]`, `tagline` (`"Lo que todos buscan, explicado simple."`), `footnote` (fuente + «Voz generada con IA.») |
+| `outro` | Cierre con marca, lema y aviso. Siempre última. | `pregunta` (obligatorio: la que se contesta en los comentarios), `brandLines: ["PREGUNTA","CLAVE"]`, `tagline` (`"Lo que todos buscan, explicado simple."`), `footnote` (fuente + «Voz generada con IA.») |
 
 Consejos que salen de los videos ya hechos:
 - Variar: no usar el mismo `type` dos veces seguidas, y no más de dos veces por video.

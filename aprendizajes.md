@@ -14,6 +14,8 @@ Hipótesis a comprobar con los primeros 20 videos:
 
 - **25/12/2026 · escenas ilustradas, música y efectos.** Los Shorts pasan de gráficos chicos sobre fondo azul a escenas a pantalla
   completa (sección 1b del README). Comparar la retención, sobre todo la de los primeros 3 segundos, con la de los videos hasta el 15/12/2026.
+- **26/12/2026 · gancho con sorpresa en negro y cierre que pide un comentario** (README, «Gancho y cierre»). Comparar el porcentaje que eligió ver, la retención en los
+  segundos 3 y 7 y los comentarios por cada mil vistas con los videos hasta el 26/12/2026.
 
 ## Registro de aprendizajes
 
