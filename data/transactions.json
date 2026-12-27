@@ -64202,19 +64202,5 @@
   "amount": "$50,001 - $100,000",
   "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
   "id": "d674a1b0ab75e559"
- },
- {
-  "chamber": "Senate",
-  "member": "Christopher A Coons",
-  "owner": "Spouse",
-  "ticker": null,
-  "asset": "W.L. Gore & Associates, Inc.Company:W.L. Gore & Associates, Inc.\n                                                    \n                                                         (Newark, Delaware)Description:Advanced materials manufacturing",
-  "asset_type": "Non-Public Stock",
-  "tx_type": "Sale (Partial)",
-  "tx_date": "08/07/2026",
-  "filed_date": "08/28/2026",
-  "amount": "$100,001 - $250,000",
-  "source": "https://efdsearch.senate.gov/search/view/ptr/5a76ceb6-2d1d-4430-8a17-6512bcb402be/",
-  "id": "aaca78817fed1fba"
  }
 ]
