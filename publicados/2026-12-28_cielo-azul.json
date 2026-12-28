@@ -1,0 +1,148 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Lo ves todos los días, y en otro planeta es justo al revés.",
+     "caps": [
+      "Lo ves *todos los días,*",
+      "y en *otro planeta*",
+      "es justo *al revés.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "respuesta",
+   "lines": [
+    {
+     "tts": "La respuesta corta: el aire desvía más la luz azul.",
+     "caps": [
+      "La respuesta corta:",
+      "el aire *desvía más*",
+      "la *luz azul.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "colores",
+   "lines": [
+    {
+     "tts": "La luz del Sol parece blanca, pero trae todos los colores.",
+     "caps": [
+      "La luz del Sol",
+      "parece *blanca,*",
+      "pero trae *todos los colores.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "ondas",
+   "lines": [
+    {
+     "tts": "El azul viaja en ondas cortas, y el aire lo rebota casi seis veces más que al rojo.",
+     "caps": [
+      "El azul viaja en",
+      "*ondas cortas,*",
+      "y el aire lo rebota",
+      [
+       "*casi 6 veces más*",
+       "casi seis veces más"
+      ],
+      "que al rojo."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "atardecer",
+   "lines": [
+    {
+     "tts": "Al atardecer, la luz cruza más aire, el azul se pierde y quedan los rojos.",
+     "caps": [
+      "Al *atardecer,*",
+      "la luz cruza *más aire,*",
+      "el azul se pierde",
+      "y quedan *los rojos.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "intriga",
+   "lines": [
+    {
+     "tts": "Pero en otro planeta, el polvo cambia todo.",
+     "caps": [
+      "Pero en *otro planeta,*",
+      "el *polvo* cambia todo."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "revelacion",
+   "lines": [
+    {
+     "tts": "En Marte es al revés: el cielo de día es naranja, y el atardecer es azul.",
+     "caps": [
+      "En *Marte* es al revés:",
+      "el cielo de día",
+      "es *naranja,*",
+      "y el atardecer es *azul.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "pregunta": "¿ROJO\nO AZUL?",
+   "comenta": "¿QUÉ ATARDECER PREFIERES?",
+   "footnote": "Fuentes: NASA Space Place, NOAA SciJinks, NASA/JPL (Curiosity, 2015). Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "¿Qué atardecer prefieres, rojo o azul? Déjalo en los comentarios y síguenos en Pregunta Clave.",
+     "caps": [
+      "¿Qué atardecer prefieres,",
+      "*rojo* o *azul?*",
+      "Déjalo en los *comentarios*",
+      "y síguenos en *Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "EL CIELO",
+  "arriba": "UN ATARDECER",
+  "cifra": "AZUL",
+  "pregunta": "¿EN MARTE?",
+  "dibujo": "sol",
+  "dibujo2": {
+   "svg": "<circle cx='100' cy='100' r='84' fill='#D2542B' stroke='#fff' stroke-width='8'/><ellipse cx='70' cy='110' rx='22' ry='13' fill='#8A2A16'/><ellipse cx='128' cy='72' rx='16' ry='10' fill='#8A2A16'/><ellipse cx='125' cy='135' rx='18' ry='11' fill='#8A2A16'/><ellipse cx='100' cy='26' rx='30' ry='9' fill='#FFF4EC'/>"
+  },
+  "fondo": "azul",
+  "titulo": "¿Por qué el cielo es azul? La respuesta simple"
+ }
+}

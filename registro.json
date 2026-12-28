@@ -295,5 +295,24 @@
    "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
    "https://faculty.washington.edu/chudler/tenper.html"
   ]
+ },
+ {
+  "fecha": "2026-12-28",
+  "serie": "¿POR QUÉ?",
+  "tema": "cielo-azul",
+  "pregunta": "¿Por qué el cielo es azul?",
+  "origen": "reserva (¿POR QUÉ?, lunes). RSS de Google Trends bloqueado desde la sesión (403 desde la consola y permiso de lectura no concedido); las listas del Año en Búsquedas 2026 ya se habían revisado sin preguntas aptas (15/12 y 26/12)",
+  "titulo": "¿Por qué el cielo es azul? La respuesta simple",
+  "cifra": "AZUL",
+  "miniatura": "EL CIELO · UN ATARDECER · AZUL · ¿EN MARTE? · sol + Marte (propio) · azul",
+  "gancho": "lo ves todos los días · «Lo ves todos los días, y en otro planeta es justo al revés.» (Marte en negro)",
+  "pregunta_cierre": "¿Qué atardecer prefieres, rojo o azul?",
+  "spec": "publicados/2026-12-28_cielo-azul.json",
+  "fuentes": [
+   "https://spaceplace.nasa.gov/blue-sky/",
+   "https://scijinks.gov/about/k-12-education/atmosphere/why-the-sky-blue",
+   "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+   "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+  ]
  }
 ]
