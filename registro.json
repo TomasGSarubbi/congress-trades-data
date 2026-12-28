@@ -645,5 +645,36 @@
   ],
   "spec": "publicados/2026-12-26_burbuja-japonesa-1989-2024.json",
   "escenas": "publicados/2026-12-26_burbuja-japonesa-1989-2024/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "serie": "MERCADOS",
+  "tema": "dow-jones-quien-pesa-mas",
+  "titulo": "Dow Jones en 50.539: la que más pesa no es Apple ni Nvidia",
+  "cifra": "50.539 puntos (Dow Jones, cierre del 24/12/2026: 50.539,15; +1,9% en la semana). Goldman Sachs es la que más pesa: 9,6%, con la acción más cara de las 30 (USD 819,19); Apple es 9.ª (4,1%) y Nvidia, 24.ª (1,7%); Apple vale en la bolsa 21 veces lo que Goldman",
+  "miniatura": "BOLSA DE EE. UU. · DOW JONES · 50.000 PUNTOS · ¿QUIÉN MANDA? · pesa de hierro con un signo de pregunta (dibujo propio), sin segundo dibujo · violeta",
+  "gancho": "Adivina: «El Dow Jones volvió a los cincuenta mil puntos, y la empresa que más pesa no es la que piensas.» Sorpresa en negro: la puerta de una bóveda, que en silueta parece un engranaje",
+  "pregunta_cierre": "¿En qué empresa pensaste tú?",
+  "fuentes": [
+   "https://fred.stlouisfed.org/series/DJIA/",
+   "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-dow-jones-industrial-average-etf-trust-dia",
+   "https://www.spglobal.com/spdji/en/index-literacy/the-sp-500-and-the-dow/",
+   "https://spglobal.com/spdji/es/documents/methodologies/methodology-dj-averages-spanish.pdf",
+   "https://press.spglobal.com/2026-06-23-Alphabet-Set-to-Join-and-Honeywell-International-to-Remain-in-Dow-Jones-Industrial-Average?asPDF=1",
+   "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000026/aapl-20260926.htm",
+   "https://www.sec.gov/Archives/edgar/data/0000886982/000088698226000532/gs-20260930.htm",
+   "https://www.slickcharts.com/dowjones",
+   "https://www.insiderfinance.io/dow-jones-companies",
+   "https://finviz.com/news/436364/dow-closes-above-50000-as-nvidia-rebounds-and-us-china-truce-is-extended",
+   "Cierres del Dow Jones (S&P Dow Jones Indices, vía FRED, serie DJIA, leída el 28/12/2026): 18/12 = 49.574,63; 21/12 = 49.799,83; 22/12 = 49.781,23; 23/12 = 50.106,46; 24/12 = 50.539,15. El del 23/12 fue el primer cierre sobre 50.000 desde el 9/12 (Finviz); por eso la voz dice «volvió»",
+   "Cómo se pondera: S&P Dow Jones Indices, «The Dow is price-weighted» y «the numerator is the sum of the prices of its component stocks»; metodología en español: «Este índice está ponderado por precio». De ahí sale el carrito con una acción de cada empresa",
+   "Pesos en el índice al 24/12/2026 (State Street, «Index Top Holdings»): Goldman Sachs 9,63%; Caterpillar 6,92%; Amgen 5,60%; Microsoft 5,49%; Visa 5,26%; Travelers 4,54%; UnitedHealth 4,12%; Sherwin-Williams 4,08%; Apple 4,07% (9.ª); Home Depot 3,91%",
+   "Precios de las 30 acciones al 24/12/2026: Slickcharts e InsiderFinance, iguales en las 30. Comprobación propia: suman USD 8.503,12 y, divididos por el divisor 0,16824816528350 (Wikipedia, vigente desde el 29/6/2026), dan 50.539,15, el cierre oficial",
+   "Valor en bolsa, cálculo propio: Apple, 14.532.182.000 acciones (portada del 10-K, al 23/10/2026) × 345,67 = USD 5,02 billones; Goldman Sachs, 288.434.583 acciones (portada del 10-Q, al 16/10/2026) × 819,19 = USD 236.283 millones; cociente = 21,3. InsiderFinance da lo mismo (5,02 billones y 236.300 millones) y Apple como la más valiosa de las 30",
+   "Cálculo propio: Apple 4,07% + Nvidia 1,67% + Alphabet clase A (Google) 3,44% = 9,18%, contra 9,63% de Goldman Sachs. La diferencia es chica y puede darse vuelta otro día: en pantalla va la fecha",
+   "decisiones: lunes, serie MERCADOS. Se descartaron la tasa del bono a 10 años sobre 5% (ya había pasado en septiembre) y el rebote de bitcoin (las fuentes no coincidían en el cierre). Se eligió el regreso del Dow a 50.000 y se explicó qué lo mueve. Música bento_warm; feria nocturna, ascensor de vidrio, barras con un chip que salta, supermercado, teléfono con 21 siluetas, bóveda, subibaja y rueda de la fortuna. Revelación al 62% del video"
+  ],
+  "spec": "publicados/2026-12-28_dow-jones-quien-pesa-mas.json",
+  "escenas": "publicados/2026-12-28_dow-jones-quien-pesa-mas/"
  }
 ]
