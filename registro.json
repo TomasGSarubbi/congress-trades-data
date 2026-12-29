@@ -314,5 +314,23 @@
    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
    "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
   ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "serie": "¿QUÉ ES?",
+  "tema": "inteligencia-artificial",
+  "pregunta": "¿Qué es la inteligencia artificial?",
+  "origen": "reserva (¿QUÉ ES?, martes). RSS de Google Trends bloqueado desde la sesión (403 desde la consola y permiso de lectura no respondido); las listas del Año en Búsquedas 2026 ya se habían revisado sin preguntas aptas (15/12, 26/12 y 28/12)",
+  "titulo": "¿Qué es la inteligencia artificial? Explicado simple",
+  "cifra": "1955",
+  "miniatura": "¿QUÉ ES? · LA IA NACIÓ EN · 1955 · ¿TAN VIEJA? · chip (propio) + calendario · verde",
+  "gancho": "adivina · «Parece un invento de ayer, pero tiene una edad que casi nadie adivina.» (pastel de cumpleaños en negro)",
+  "pregunta_cierre": "¿La usas todos los días? ¿Sí o no?",
+  "spec": "publicados/2026-12-29_inteligencia-artificial.json",
+  "fuentes": [
+   "https://hai.stanford.edu/sites/default/files/2023-03/AI-Key-Terms-Glossary-Definition.pdf",
+   "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth",
+   "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
+  ]
  }
 ]

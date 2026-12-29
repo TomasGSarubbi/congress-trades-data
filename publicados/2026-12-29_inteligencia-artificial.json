@@ -1,0 +1,37 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿QUÉ ES?",
+ "voice": {"name": "AR1"},
+ "scenes": [
+  {"type": "gancho", "lines": [
+   {"tts": "Parece un invento de ayer, pero tiene una edad que casi nadie adivina.",
+    "caps": ["Parece un *invento de ayer,*", "pero tiene una *edad*", "que casi nadie adivina."], "gap": 0.3}]},
+  {"type": "respuesta", "lines": [
+   {"tts": "¿Qué es la inteligencia artificial?", "caps": ["¿Qué es la *inteligencia artificial?*"], "gap": 0.25},
+   {"tts": "Son programas que aprenden de datos para hacer tareas humanas.",
+    "caps": ["Son *programas*", "que *aprenden de datos*", "para hacer tareas humanas."], "gap": 0.35}]},
+  {"type": "ejemplos", "lines": [
+   {"tts": "No siguen reglas una por una: aprenden de ejemplos, como muchas fotos de gatos.",
+    "caps": ["No siguen *reglas*", "una por una:", "aprenden de *ejemplos,*", "como muchas *fotos de gatos.*"], "gap": 0.35}]},
+  {"type": "chats", "lines": [
+   {"tts": "Y los chats eligen la palabra más probable que sigue.",
+    "caps": ["Y los *chats* eligen", "la palabra *más probable*", "que sigue."], "gap": 0.4}]},
+  {"type": "intriga", "lines": [
+   {"tts": "Pero lo más curioso es cuántos años tiene.",
+    "caps": ["Pero lo más curioso", "es *cuántos años* tiene."], "gap": 0.45}]},
+  {"type": "revelacion", "lines": [
+   {"tts": "Su nombre nació en mil novecientos cincuenta y cinco: tiene más de setenta años.",
+    "caps": ["Su nombre *nació*", ["en *1955:*", "en mil novecientos cincuenta y cinco:"], ["tiene *más de 70 años.*", "tiene más de setenta años."]], "gap": 0.45}]},
+  {"type": "outro", "brandLines": ["PREGUNTA", "CLAVE"], "tagline": "Lo que todos buscan, explicado simple.",
+   "pregunta": "¿SÍ\nO NO?", "comenta": "¿LA USAS TODOS LOS DÍAS?",
+   "footnote": "Fuentes: Dartmouth, Stanford HAI, Georgetown CSET. Voz generada con IA.",
+   "lines": [
+   {"tts": "¿La usas todos los días? Dilo en los comentarios y síguenos en Pregunta Clave.",
+    "caps": ["¿La usas *todos los días?*", "Dilo en los *comentarios*", "y síguenos en *Pregunta Clave.*"], "gap": 0.3}]}
+ ],
+ "miniatura": {"etiqueta": "¿QUÉ ES?", "arriba": "LA IA NACIÓ EN", "cifra": "1955",
+  "pregunta": "¿TAN VIEJA?",
+  "dibujo": {"svg": "<rect x='40' y='40' width='120' height='120' rx='18' fill='#1E2A3A' stroke='#fff' stroke-width='8'/><rect x='70' y='70' width='60' height='60' rx='8' fill='#38E0B0'/><g stroke='#fff' stroke-width='8' stroke-linecap='round'><line x1='70' y1='40' x2='70' y2='14'/><line x1='100' y1='40' x2='100' y2='14'/><line x1='130' y1='40' x2='130' y2='14'/><line x1='70' y1='160' x2='70' y2='186'/><line x1='100' y1='160' x2='100' y2='186'/><line x1='130' y1='160' x2='130' y2='186'/><line x1='40' y1='70' x2='14' y2='70'/><line x1='40' y1='100' x2='14' y2='100'/><line x1='40' y1='130' x2='14' y2='130'/><line x1='160' y1='70' x2='186' y2='70'/><line x1='160' y1='100' x2='186' y2='100'/><line x1='160' y1='130' x2='186' y2='130'/></g>"},
+  "dibujo2": "calendario", "fondo": "verde",
+  "titulo": "¿Qué es la inteligencia artificial? Explicado simple"}
+}
