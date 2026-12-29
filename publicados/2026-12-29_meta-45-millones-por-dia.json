@@ -1,0 +1,34 @@
+{
+ "brand": "CIFRA CLAVE",
+ "series": "EMPRESA EN CIFRAS",
+ "voice": {"name": "AR1"},
+ "miniatura": {"etiqueta": "LA DUEÑA DE TUS APPS", "prefijo": "USD", "cifra": "-45", "abajo": "MILLONES POR DÍA", "pregunta": "¿EN QUÉ?", "dibujo": {"svg": "<g transform=\"translate(2 14) scale(.90)\"><ellipse cx=\"102\" cy=\"193\" rx=\"66\" ry=\"6\" fill=\"rgba(8,10,32,.35)\"/><g><path d=\"M74 108 C72 66 48 28 -6 8 C-10 28 -4 44 8 54 C2 55 -1 54 -4 53 C-1 70 9 81 24 85 C18 87 14 87 10 86 C17 101 34 110 56 112 Z\" fill=\"#FFFFFF\" stroke=\"#141C48\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M14 34 C32 42 46 54 56 72 M20 66 C34 70 46 78 54 90\" fill=\"none\" stroke=\"#8FA6E8\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g transform=\"translate(204 0) scale(-1 1)\"><path d=\"M74 108 C72 66 48 28 -6 8 C-10 28 -4 44 8 54 C2 55 -1 54 -4 53 C-1 70 9 81 24 85 C18 87 14 87 10 86 C17 101 34 110 56 112 Z\" fill=\"#FFFFFF\" stroke=\"#141C48\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M14 34 C32 42 46 54 56 72 M20 66 C34 70 46 78 54 90\" fill=\"none\" stroke=\"#8FA6E8\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g transform=\"rotate(-6 102 135)\"><rect x=\"18\" y=\"88\" width=\"168\" height=\"94\" rx=\"13\" fill=\"#2FCB8F\" stroke=\"#141C48\" stroke-width=\"9\"/><rect x=\"32\" y=\"102\" width=\"140\" height=\"66\" rx=\"7\" fill=\"none\" stroke=\"#0B5A43\" stroke-width=\"5\"/><circle cx=\"102\" cy=\"135\" r=\"28\" fill=\"#0B5A43\"/><g transform=\"translate(59.5 92) scale(.43)\"><path d=\"M126 76 q-9 -20 -30 -20 q-28 0 -28 24 q0 20 30 26 q30 6 30 28 q0 24 -30 24 q-24 0 -32 -20 M96 40 V160\" fill=\"none\" stroke=\"#FFC83D\" stroke-width=\"19\" stroke-linecap=\"round\"/></g><circle cx=\"51\" cy=\"135\" r=\"7\" fill=\"#0B5A43\"/><circle cx=\"153\" cy=\"135\" r=\"7\" fill=\"#0B5A43\"/></g></g>"}, "fondo": "azul", "titulo": "La dueña de WhatsApp pierde USD 45 millones por día en esto"},
+ "datos": {
+  "nota": "Meta Platforms, Inc.: resultados del trimestre julio-septiembre de 2026 (92 días), en millones de USD, sin auditar. Reality Labs es la división de realidad virtual y aumentada: visores, lentes con inteligencia artificial, programas y contenido.",
+  "reality_labs": {"ventas": 443, "perdida_operativa": 4129, "ventas_un_anio_antes": 470, "perdida_un_anio_antes": 4432},
+  "dias": 92,
+  "ingresos_totales": 64601,
+  "ingresos_publicidad": 63061,
+  "ingresos_por_persona_usd": 17.72,
+  "personas_activas_por_dia_millones": 3640,
+  "calculos": {
+   "perdida_por_dia_millones": "4.129 / 92 = 44,88",
+   "gasto_por_dolar_de_ventas": "(443 + 4.129) / 443 = 10,32",
+   "publicidad_sobre_el_total_pct": "63.061 / 64.601 = 97,62"
+  },
+  "fuentes": {
+   "informe trimestral 10-Q (SEC)": "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm",
+   "comunicado de resultados del 21/10/2026": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "el mismo comunicado, texto completo": "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results"
+  }
+ },
+ "scenes": [
+  {"type": "gancho", "lines": [{"tts": "La dueña de WhatsApp e Instagram pierde casi cuarenta y cinco millones de dólares por día en esto.", "caps": ["La dueña de", "*WhatsApp* e *Instagram*", "pierde casi", ["*45 millones* de dólares", "cuarenta y cinco millones de dólares"], "por día *en esto.*"], "gap": 0.85}]},
+  {"type": "apps", "lines": [{"tts": "No son sus apps: cada usuario le deja casi dieciocho dólares en tres meses.", "caps": ["No son *sus apps:*", "cada usuario le deja", ["casi *18 dólares*", "casi dieciocho dólares"], "en *tres meses.*"], "gap": 0.75}]},
+  {"type": "anuncios", "cta": "like", "ctaCue": 1, "lines": [{"tts": "¿Quién paga? Los anuncios: casi noventa y ocho de cada cien dólares.", "caps": ["*¿Quién* paga?", "Los *anuncios:*", ["casi *98 de cada 100* dólares.", "casi noventa y ocho de cada cien dólares."]], "gap": 0.95}]},
+  {"type": "intriga", "lines": [{"tts": "Este negocio va al revés: por cada dólar que entra, gasta más de diez.", "caps": ["Este negocio", "va *al revés:*", ["por cada dólar *que entra,*", "por cada dólar que entra,"], ["gasta *más de 10.*", "gasta más de diez."]], "gap": 1.2}]},
+  {"type": "revelacion", "lines": [{"tts": "Son los visores de realidad virtual, y los lentes inteligentes.", "caps": ["Son los *visores*", "de *realidad virtual,*", "y los *lentes inteligentes.*"], "gap": 0.8}]},
+  {"type": "puente", "cta": "seguir", "ctaCue": 2, "lines": [{"tts": "Es una apuesta a largo plazo, y la pagan los anuncios que ves.", "caps": ["Es una apuesta", "a *largo plazo,*", "y la pagan", "*los anuncios* que ves."], "gap": 0.6}]},
+  {"type": "outro", "brandLines": ["CIFRA", "CLAVE"], "tagline": "El dinero, explicado con datos.", "pregunta": "¿QUÉ APP ABRES\nAL DESPERTAR?", "comenta": "DÍMELO EN COMENTARIOS", "footnote": "Fuente: Meta, informe 10-Q (SEC), jul.–sep. 2026. Por día y por dólar: cálculo propio. No es recomendación de inversión. Voz generada con IA.", "lines": [{"tts": "¿Qué app abres al despertar? Dímelo en los comentarios, y síguenos en Cifra Clave.", "caps": ["¿Qué app abres", "*al despertar?*", "Dímelo en los *comentarios,*", "y síguenos en *Cifra Clave.*"], "gap": 0.3}]}
+ ]
+}

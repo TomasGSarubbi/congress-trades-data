@@ -676,5 +676,30 @@
   ],
   "spec": "publicados/2026-12-28_dow-jones-quien-pesa-mas.json",
   "escenas": "publicados/2026-12-28_dow-jones-quien-pesa-mas/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "serie": "EMPRESA EN CIFRAS",
+  "tema": "meta-45-millones-por-dia",
+  "titulo": "La dueña de WhatsApp pierde USD 45 millones por día en esto",
+  "cifra": "≈ USD 45 millones por día (pérdida operativa de Reality Labs, la división de visores de realidad virtual y lentes inteligentes de Meta: USD 4.129 millones en los 92 días de jul.–sep. 2026 = 44,88 por día). Gasta USD 10,3 por cada dólar que vende (443 de ventas, 4.572 de gastos); la publicidad es el 97,6% de los ingresos de Meta; cada usuario diario le deja USD 17,72 de ingresos en el trimestre",
+  "miniatura": "LA DUEÑA DE TUS APPS · USD -45 · MILLONES POR DÍA · ¿EN QUÉ? · billete con alas (dibujo propio), sin segundo dibujo · azul",
+  "gancho": "Contradicción: «La dueña de WhatsApp e Instagram pierde casi cuarenta y cinco millones de dólares por día en esto.» Sorpresa en negro: un visor de realidad virtual, que en silueta puede parecer un bolso o un volante",
+  "pregunta_cierre": "¿Qué app abres al despertar?",
+  "fuentes": [
+   "https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066773/meta-20260930.htm",
+   "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results",
+   "Meta Platforms, Inc., formulario 10-Q del trimestre al 30/09/2026, leído en la SEC el 29/12/2026 en dos lecturas independientes. Nota 13, en millones de USD: Reality Labs, ventas 443 (470 un año antes) y pérdida operativa 4.129 (4.432 un año antes); Family of Apps, ventas 64.158 y ganancia operativa 17.117; ingresos totales 64.601; publicidad 63.061",
+   "Comunicado de resultados del 21/10/2026: la tabla por segmento se leyó completa en la copia de Morningstar (PR Newswire) y coincide con el 10-Q; la página de Meta se leyó solo en parte y su PDF no se pudo abrir",
+   "Ingreso por persona: «During the third quarter of 2026, worldwide ARPP was $17.72»; es ingreso de Family of Apps dividido por el promedio de personas activas por día (3.640 millones en septiembre de 2026). Es ingreso, no ganancia: en pantalla dice «Ingreso promedio por usuario diario»",
+   "Qué vende Reality Labs: «consumer hardware products, such as Meta Quest and AI glasses». Largo plazo: «Many of our RL investments are directed toward long-term, cutting-edge research and development for products that may only be fully realized in the next decade»",
+   "Quién lo paga: «Substantially all of our revenue is currently generated from advertising on Facebook and Instagram» y «Our ability to support these investments is dependent on generating sufficient profits from other areas of our business» (10-Q, factores de riesgo)",
+   "Cálculo propio: 4.129 / 92 = 44,88 millones por día; (443 + 4.129) / 443 = 10,32; 63.061 / 64.601 = 97,6%",
+   "Contexto que el video no dice: Meta en conjunto ganó USD 9.860 millones netos en el trimestre y prevé que Reality Labs pierda entre 18.000 y 19.000 millones en 2026 (en 2025 perdió unos 19.190)",
+   "decisiones: martes, serie EMPRESA EN CIFRAS. Se miraron también los últimos resultados de Disney, Costco y Coca-Cola; se eligió Meta porque la contradicción se entiende en una frase y el objeto se puede tapar. Música cyber_grid; remolino en el mar, teléfono en un colectivo, cartel de 100 luces, horno, mundo virtual, puente de monedas y despertador. Revelación al 60% del video. La flecha de like entra al 34%"
+  ],
+  "spec": "publicados/2026-12-29_meta-45-millones-por-dia.json",
+  "escenas": "publicados/2026-12-29_meta-45-millones-por-dia/"
  }
 ]
