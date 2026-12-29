@@ -442,7 +442,7 @@ búsqueda, en Inicio y en Suscripciones. Por eso el primer segundo del video sig
 trabaja en todos los otros lugares. Al ser 9:16 con todo lo importante al centro, en principio también sirve de portada
 en Instagram y TikTok (sus medidas no se comprobaron).
 
-**Desde el 29/12/2026 la miniatura sale del mismo mundo 3D**, con Quique y el objeto del video. En `escenas.js` se exporta `miniatura` y se corre el mismo comando de siempre
+(Este párrafo manda sobre lo que diga la tarea de «una cifra gigante, una pregunta y un dibujo genérico».) **Desde el 29/12/2026 la miniatura sale del mismo mundo 3D**, con Quique y el objeto del video. En `escenas.js` se exporta `miniatura` y se corre el mismo comando de siempre
 (`miniatura.py` la detecta sola; no hace falta el bloque `miniatura` del spec):
 
 ```js
