@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "chamber": "House",
+  "member": "Suzan K. Delbene",
+  "owner": "Joint",
+  "ticker": null,
+  "asset": "Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033 F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New",
+  "asset_type": "GS",
+  "tx_type": "Sale (Full)",
+  "tx_date": "12/14/2026",
+  "filed_date": "12/28/2026",
+  "amount": "$250,001 - $500,000",
+  "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
+  "id": "1846ec6e52ace608"
+ },
+ {
+  "chamber": "House",
+  "member": "Suzan K. Delbene",
+  "owner": "Joint",
+  "ticker": null,
+  "asset": "Texas Mun Gas Acquisition & Supply 5.00% 01/01/2055 Gas Supply REV BDS Ser. 2024 F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New",
+  "asset_type": "GS",
+  "tx_type": "Purchase",
+  "tx_date": "12/14/2026",
+  "filed_date": "12/28/2026",
+  "amount": "$250,001 - $500,000",
+  "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
+  "id": "57d662adfd468bc5"
+ },
+ {
+  "chamber": "House",
+  "member": "David J. Taylor",
+  "owner": "Self",
+  "ticker": "MPC",
+  "asset": "Marathon Petroleum Corporation Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401(k) - Dave",
+  "asset_type": "ST",
+  "tx_type": "Purchase",
+  "tx_date": "12/21/2026",
+  "filed_date": "12/28/2026",
+  "amount": "$1,001 - $15,000",
+  "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+  "id": "a1223793143686d9"
+ }
+]
