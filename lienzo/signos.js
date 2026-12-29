@@ -17,7 +17,7 @@ export const ORDEN=Object.keys(SIGNOS);
 export const GENTE={el:{n:'ÉL',k:'#EDB48C',ropa:'#2F8FE0',k2:'#4A2A1E'},ella:{n:'ELLA',k:'#F6C6A2',ropa:'#FF4F86',k2:'#6B2F1C'},
  // el grupo de amigos: siempre los mismos cuatro. sello = dibujo de la remera
  vos:{n:'VOS',k:'#F0BE96',ropa:'#5B8DEF',k2:'#7A4A2B',sello:'credencial'},manco:{n:'EL MANCO',k:'#F7CDA6',ropa:'#22B573',k2:'#2B2440',sello:'joystick'},
- rata:{n:'EL RATA',k:'#C98A5E',ropa:'#FFB52E',k2:'#1D1520',sello:'plata'},llego:{n:'LA QUE ESTÁ LLEGANDO',k:'#FAD3B4',ropa:'#FF5C7A',k2:'#C4431F',sello:'reloj'}};
+ rata:{n:'EL RATA',k:'#EDB48C',ropa:'#FFB52E',k2:'#1D1520',sello:'plata'},llego:{n:'LA COLO',k:'#FAD3B4',ropa:'#FF5C7A',k2:'#C4431F',sello:'reloj'}};
 const quien=k=>SIGNOS[k]||GENTE[k];
 // símbolos en un cuadro de 100 x 100 (trazo)
 export const GLIFO={aries:'M50 90 V44 C50 14 16 6 16 32 C16 42 22 46 28 46 M50 44 C50 14 84 6 84 32 C84 42 78 46 72 46',tauro:'M22 12 C30 38 70 38 78 12 M50 34 a27 27 0 1 0 .1 0',

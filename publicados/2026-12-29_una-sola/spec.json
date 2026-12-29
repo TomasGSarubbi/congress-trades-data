@@ -29,7 +29,7 @@
       "*¿Jugás?*"
      ],
      "gap": 0.35,
-     "toma": 2
+     "audio": "voces/frases/eeee-jugas.wav"
     }
    ]
   },

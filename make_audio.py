@@ -143,6 +143,8 @@ motor = elegir_motor()
 
 def toma(line, k=0):
     """Una toma de la frase, sin el silencio de las puntas. "voz" y "enfasis" en la frase del spec: la dice un personaje."""
+    if line.get("audio"):                                                     # frase ya grabada en el kit: "audio":"voces/frases/x.wav" (24 kHz)
+        s, q = sf.read(os.path.join(KIT, line["audio"]), dtype="float32"); return s, q
     ex = {"voz": line.get("voz"), "enfasis": line.get("enfasis")} if isinstance(motor, Chatterbox) else {}
     s, sr = motor.decir(line["tts"], k, **ex)
     thr = 0.02 * float(np.abs(s).max()); idx = np.where(np.abs(s) > thr)[0]
@@ -278,7 +280,7 @@ if oido.rec:
             for i, r in escuchar(g).items(): estado[i] = r
         for i in range(len(F)):                                               # otra toma para lo que no se entendio
             k = 0
-            while estado[i][0] and not F[i]["line"].get("toma") and k + 1 < len(motor.TOMAS):
+            while estado[i][0] and not (F[i]["line"].get("toma") or F[i]["line"].get("audio")) and k + 1 < len(motor.TOMAS):
                 k += 1
                 previa = audio[i]; audio[i], _ = toma(F[i]["line"], k)
                 r = escuchar([j for j in (i - 1, i, i + 1) if 0 <= j < len(F)])[i]
