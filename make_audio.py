@@ -278,6 +278,8 @@ if oido.rec:
         if g: grupos.append(g)
         for g in grupos:
             for i, r in escuchar(g).items(): estado[i] = r
+        for i in range(len(F)):                                               # las frases ya grabadas del kit no se corrigen
+            if F[i]["line"].get("audio"): estado[i] = ([], estado[i][1])
         for i in range(len(F)):                                               # otra toma para lo que no se entendio
             k = 0
             while estado[i][0] and not (F[i]["line"].get("toma") or F[i]["line"].get("audio")) and k + 1 < len(motor.TOMAS):
