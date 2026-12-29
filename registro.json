@@ -332,5 +332,23 @@
    "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth",
    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/"
   ]
+ },
+ {
+  "fecha": "2026-12-29",
+  "serie": "¿POR QUÉ?",
+  "tema": "dedos-arrugados",
+  "pregunta": "¿Por qué se arrugan los dedos en el agua?",
+  "origen": "reserva; hecho a mano como modelo del estilo 3D (además del video de ese día)",
+  "titulo": "¿Por qué se arrugan los dedos en el agua?",
+  "cifra": "EL AGUA",
+  "miniatura": "NO ES · EL AGUA · Quique + mano gigante arrugada · celeste",
+  "gancho": "mito · «Esto no te lo hace el agua. Lo hace tu propio cuerpo…» (rueda en negro)",
+  "pregunta_cierre": "¿Eres de ducha corta, o sales hecho una pasa?",
+  "spec": "lienzo/ejemplos/dedos-arrugados.json",
+  "fuentes": [
+   "https://www.nature.com/articles/nature.2013.12175",
+   "https://www.the-scientist.com/the-science-behind-pruney-fingers-71410",
+   "https://edoc.mdc-berlin.de/id/eprint/13817/1/13817oa.pdf"
+  ]
  }
 ]

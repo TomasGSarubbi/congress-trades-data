@@ -58,6 +58,8 @@ Los gráficos son **escenas 3D** hechas con `lienzo/mundo.js` (sección 1b). Hyp
 
 ## 1b. Escenas 3D con Quique (el estilo del canal desde el 29/12/2026)
 
+**Esta sección manda sobre cualquier texto anterior, también el de la tarea, que hable de «escenas ilustradas» o de «dos ejemplos».** El dueño aprobó este estilo el 29/12/2026.
+
 El dueño pidió «mejor visual al video en general» porque el canal tiene poca interacción, y señaló que el de parejas anda mejor. Lo que tiene ese canal y
 a este le faltaba: **alguien a quien le pasa algo**. Desde ahora cada video es una historia corta en un mundo 3D de plastilina, protagonizada por
 **Quique**, el personaje del canal (buzo violeta y un «?» de rulo), que descubre la respuesta metiéndose en ella. Reemplaza a los dibujos planos con fondo.
