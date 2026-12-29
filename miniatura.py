@@ -244,6 +244,11 @@ def pisa(a, b, tol=6):
 
 
 def main():
+    if len(sys.argv) > 3 and sys.argv[1] != "dibujos":       # estilo 3D (29/12/2026): la miniatura se dibuja en escenas.js
+        e = Path(sys.argv[2]) / "escenas.js"
+        if e.exists() and "export const miniatura" in e.read_text(encoding="utf-8"):
+            import subprocess
+            raise SystemExit(subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "lienzo" / "filmar.py"), "miniatura", sys.argv[2], sys.argv[3]]).returncode)
     from playwright.sync_api import sync_playwright
     a = sys.argv[1:]
     if len(a) == 2 and a[0] == "dibujos":

@@ -14,7 +14,7 @@ El nombre del canal es provisorio: si cambia, se cambian `brand`, `brandLines` y
 | `setup.sh` | Prepara una sesión nueva (voz, fuentes, Chrome). Correrlo siempre primero. |
 | `make_audio.py` | Voz (Chatterbox, `AR1`, acento argentino) + control automático de pronunciación + tiempos de cada subtítulo. |
 | `engine.html` | Motor de escenas animadas. No se edita para un video normal. |
-| `lienzo/` | **Escenas ilustradas** (desde el 25/12/2026): fondos, dibujos, textos, música y efectos, control y filmación. Sección 1b. |
+| `lienzo/` | **Escenas 3D con Quique** (`mundo.js`, desde el 29/12/2026), textos, música y efectos, control y filmación. Sección 1b. |
 | `hf/` | Gráficos con HyperFrames: solo respaldo. |
 | `render.py` | Motor anterior (respaldo) y hoja de contactos del video final (`sheet`). |
 | `miniatura.py` | Hace la miniatura vertical (9:16) de cada video y su hoja de control (sección 8). |
@@ -37,12 +37,12 @@ python3 -I kit/make_audio.py $W/spec.json $W              # voz + control: "OIDO
 # escribir $W/escenas.js: los dibujos de cada escena (sección 1b)
 python3 kit/lienzo/filmar.py hoja $W                      # "CONTROL OK"; mirar $W/hoja.jpg y corregir
 python3 kit/lienzo/filmar.py cuadro $W 3.2 12.5 20        # mirar $W/cuadros/ a tamaño completo
-python3 kit/lienzo/filmar.py video $W pregunta-clave_AAAA-MM-DD_tema.mp4    # alrededor de 1 minuto; tiene que terminar en "OK"
+python3 kit/lienzo/filmar.py video $W pregunta-clave_AAAA-MM-DD_tema.mp4    # unos 5 minutos, en segundo plano; tiene que terminar en "OK"
 python3 kit/render.py sheet pregunta-clave_AAAA-MM-DD_tema.mp4 $W/final.jpg     # mirar el archivo final
 python3 kit/miniatura.py $W/spec.json $W pregunta-clave_AAAA-MM-DD_tema_miniatura.jpg   # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg (sección 8)
 ```
 
-Los gráficos son **escenas ilustradas** hechas con `lienzo/` (sección 1b). HyperFrames (`hf/`) y el motor anterior (`engine.html`) quedan solo como respaldo.
+Los gráficos son **escenas 3D** hechas con `lienzo/mundo.js` (sección 1b). HyperFrames (`hf/`) y el motor anterior (`engine.html`) quedan solo como respaldo.
 
 - Si `make_audio.py` deja un `AVISO VOZ`, esa frase no se entendió: reescribirla en `tts` (otra palabra,
   otro orden, o unirla con la frase vecina) y volver a correr. No se filma con avisos pendientes,
@@ -56,60 +56,73 @@ Los gráficos son **escenas ilustradas** hechas con `lienzo/` (sección 1b). Hyp
 
 ---
 
-## 1b. Escenas ilustradas (el estilo del canal desde el 25/12/2026)
+## 1b. Escenas 3D con Quique (el estilo del canal desde el 29/12/2026)
 
-El dueño eligió este estilo: escenas a pantalla completa, con dibujos grandes, colores fuertes que cambian en cada escena,
-cifras gigantes con contorno, cámara y objetos que se mueven, música y efectos. Reemplaza a los gráficos chicos sobre fondo azul.
-Todo está en `kit/lienzo/`. **No se usa HyperFrames** (`hf/`) salvo como respaldo.
+El dueño pidió «mejor visual al video en general» porque el canal tiene poca interacción, y señaló que el de parejas anda mejor. Lo que tiene ese canal y
+a este le faltaba: **alguien a quien le pasa algo**. Desde ahora cada video es una historia corta en un mundo 3D de plastilina, protagonizada por
+**Quique**, el personaje del canal (buzo violeta y un «?» de rulo), que descubre la respuesta metiéndose en ella. Reemplaza a los dibujos planos con fondo.
 
-**Antes de escribir, mirar** `kit/lienzo/ejemplos/`: `petroleo.jpg` y `agujero-negro.jpg` (así se tiene que ver) y sus
-`.js` (así se escribe). Sirven de modelo de nivel, no de plantilla: no se copian sus escenas cambiando el número.
+**Antes de escribir, mirar** `kit/lienzo/ejemplos/dedos-arrugados.jpg` (así se tiene que ver) y leer `dedos-arrugados.js` y `.json` (así se escribe).
+Es modelo de nivel, no plantilla: no se copian sus escenarios ni sus chistes.
 
-**Qué se escribe a mano:** un solo archivo, `$W/escenas.js`, con una escena por cada una del `spec.json`, en el mismo orden:
+**Qué se escribe a mano:** `$W/escenas.js`, con una escena por cada una del `spec.json`, en el mismo orden, y la miniatura:
 
 ```js
-import * as B from '/lienzo/base.js'; import * as A from '/lienzo/arte.js';
-const {c,W,H,T,tag,pie,ez,sp,pop,cuenta,num,lerp,Easing}=B;      // c = contexto 2D de un lienzo de 1080x1920
-export const musica='finance_drive';   // editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive
+import * as B from '/lienzo/base.js'; import * as M from '/lienzo/mundo.js';
+const {c,W,H,T,tag,pie,ez,sp,pop,lerp,clamp,Easing}=B,{X,pon,mat,bola,caja,cilindro,tubo,grupo,escala}=M;     // X = three.js completo
+export const musica='bento_warm';                                 // editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive
+const s1=M.mundo({fondo:['#2FB7C9','#8BE4E0'],piso:'#F7D9A8',centro:1040},e=>{      // 1) se arma una sola vez
+  const k=M.quique();pon(e,k.g,-.4,0,0);const p=pon(e,M.patito(),1.3,0,.6);
+  return (l,q,d,cam)=>{                                            // 2) se mueve en cada cuadro; l = segundos desde que empezó la escena
+    k.pose({l,cara:l<q[1]?'duda':'sorpresa',mira:[1,-.2],izq:'cadera',der:l<q[1]?'menton':'senala',gestoDer:'senala'});
+    M.camara(cam,[lerp(-.5,.5,l/d),2.6,10],[0,1.8,0])}});         //    dónde está la cámara y qué mira
 export const escenas=[
- {entra:'barrido', colorEntra:'#0B2A4A',                           // corte, destello, barrido, circulo, telon
-  efectos:q=>[[q[1],'stamp',.6]],                                  // [segundo, efecto, volumen]
-  dibujo(l,q,d){                                                   // l = segundos desde que empezó la escena, d = cuánto dura
-   B.cielo(['#3B0A2A','#A3122F','#FF5A36']);                       // 1) fondo que llena el cuadro
-   A.barril(c,430,1330,1.1);                                       // 2) dibujo grande
-   T('-6%',540,480,350,{p:pop(l,q[1]),color:'#FFD23F'});           // 3) cifra, cuando la voz la dice
-   pie('Fuente: …',1515)}},                                        // 4) fuente del dato
-];
+ {quieta:true,entra:'circulo',colorEntra:'#2A1166',efectos:q=>[[q[1],'pop',.5]],
+  dibujo(l,q,d){s1.pinta(l,q,d);                                   // 3) el mundo, y encima los textos
+   T('LO HACE',540,240,150,{p:pop(l,0,.7)});T('TU CUERPO',540,440,240,{p:pop(l,q[1]),color:'#FFD23F'});pie('Fuente: …',1515)}}];
+export const miniatura=()=>{…};                                    // 4) la miniatura (sección 8)
 ```
 
-- **Los tiempos salen de `q`**: `q[0]`, `q[1]`… es el segundo en que empieza cada subtítulo de la escena. No escribir segundos fijos:
-  así, si se regraba la voz, todo sigue en su lugar.
-- **Lo pone solo la página** (no se dibuja): la marca, los subtítulos (a 1430 px de alto), los llamados `cta` del spec, los textos del
-  cierre, el zoom lento y la transición. La escena `outro` lleva solo el fondo, con el dibujo entre 890 y 1330 px.
-- **Textos:** `T` (título con contorno), `tag` (cartel de color), `pie` (fuente). `p` es la escala: con `pop(l,q[1])` aparece con rebote.
-  `cuenta(l,desde,dur,fin)` hace correr un número y `num(n,dec)` lo escribe en formato español.
-- **Fondos** (`base.js`): `cielo`, `rayos`, `brillo`, `estrellas`, `ruta`, `mitades`, `focos`, `ciudad`, `piso`.
-- **Dibujos** (`arte.js`): `car`, `carTop`, `coin`, `stack` (pila de monedas), `barril`, `gota`, `bomba` (de petróleo), `avion`, `nube`, `surtidor`,
-  `billete`, `casa`, `banco`, `persona` (sin rasgos), `calendario`, `flecha`, `llama`, `tierra`, `sol`, `agujeroNegro`, `cohete`, `galaxia`,
-  `hills`, `pine`. **Lo que falte se dibuja en `escenas.js`** con formas simples, dos o tres tonos por objeto y sin logos.
-- **Efectos:** whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping, paper_flip, data_tick, glitch, shutter, stamp.
-  De uno a tres por escena, en el momento justo.
+- **Los tiempos salen de `q`**: `q[0]`, `q[1]`… es el segundo en que empieza cada subtítulo de la escena. No escribir segundos fijos.
+- **Lo pone solo la página**: la marca, los subtítulos (a 1430 px de alto), los textos del cierre y la transición (`corte`, `destello`, `barrido`, `circulo`, `telon`).
+  Va siempre `quieta:true`: la cámara 3D ya se mueve. En `outro` va solo el mundo, con `centro:1130` y la cámara a unos 14 de distancia.
+- **Medidas:** Quique mide 3 de alto (3,9 con el rulo) y pisa en y=0. Con la cámara a 10 se ven unas 4,4 unidades de ancho: lo importante va entre x=-1.9 y x=1.9.
 
-**Cómo se arma un buen cuadro**
-- Título de 160 a 700 px de alto, dibujo de 700 a 1330, subtítulo a 1430, fuente a 1515. Debajo de 1590 no va texto: lo tapan las apps.
-- El cuadro 0 ya muestra el gancho completo, con la cifra. Algo cambia o se mueve cada 1 a 2 segundos, siempre cuando la voz lo dice.
-- Un dibujo protagonista por escena, grande (más de 500 px), que muestre la idea y no solo la decore.
-- **Cada escena con otra paleta y otro escenario**, y cada video con otros: mirar el anterior en `publicados/` y no repetir su
-  escenario de apertura, su música ni el orden de sus transiciones. YouTube no monetiza videos que parecen de plantilla.
-- Los números y las posiciones de un gráfico salen de los datos del spec, con su escala; nunca a ojo ni de memoria.
+**Quique** (`k.pose({...})`, todos opcionales menos `l`):
+| Campo | Valores |
+|---|---|
+| `cara` | `feliz`, `risa`, `sorpresa`, `duda`, `enojo`, `asco`, `susto`, `triste`, `dormido`, `orgullo`, `serio`, `genio`; `habla:true` mueve la boca |
+| `izq`, `der` | la mano de cada lado de la pantalla: `abajo`, `arriba`, `cadera`, `pecho`, `frente`, `saludo`, `cabeza`, `menton`, `senala`, `abierta`, o un punto `[x,y,z]` medido desde sus pies (a la izquierda, x negativa) |
+| `gestoIzq`, `gestoDer` | `suelta`, `abierta`, `puno`, `senala`, `pinza` |
+| `mira` | `[x,y]` de -1 a 1: hacia dónde miran los ojos. Siempre a lo que importa en la escena |
+| `giro`, `cabeceo`, `ladeo`, `cuerpo` | giros de la cabeza y del cuerpo, en radianes |
+| `salto`, `aplasta`, `camina`, `sinPies` | altura del salto, aplastarse 0..1, pasos (8 es un trote), ocultar los pies (en agua o detrás de algo) |
 
-**Control.** `filmar.py hoja` saca `$W/hoja.jpg` y avisa textos pisados, cortados o chicos. Tiene que decir «CONTROL OK». Después mirar la hoja
-y tres cuadros a tamaño completo (`filmar.py cuadro $W 3.2 12.5 20`): que se entienda sin sonido, que nada tape un título y que cada
-número sea el de la fuente. `filmar.py video` filma una sola vez, mezcla la voz con la música y los efectos, y termina en «OK».
-El motor de tiempos y el sonido vienen de `doorlessai/explainer-video` (licencia MIT, en `lienzo/motor/`).
+No se cambia su diseño de un video a otro: piel, buzo violeta y rulo «?» son lo que hace reconocible al canal. Sí se le suman cosas (casco, linterna, capa, paraguas):
+se agregan a `k.cab` (cabeza) o a `k.cu` (cuerpo) con `pon`. Nunca se lo parece a una persona real.
 
-**Respaldo.** Si `filmar.py` no arranca después de un reintento, usar el camino anterior: `hf/armar.py`, `hf.sh check`, `hf.sh render`
-(`hf/plantilla.html` y los ejemplos con `escenas.html` en `publicados/` muestran cómo) y avisarlo en las notas.
+**Piezas de `mundo.js`:** `bola`, `caja` (bordes redondos), `pastilla`, `cilindro`, `rosca`, `torno` (perfil que gira), `tubo`, `extruido`, `grupo`, `interrogacion`, `mano` (grande, con
+`userData.arruga` y `userData.gesto`), `jabon`, `patito`, `banera`, `espuma`, `rueda`, `caida` (lluvia, copos, confeti), `azulejos`. `mat(color,{b:brillo,r:rugosidad,metal,luz:true,a:transparencia})`.
+**Lo que falte se arma en `escenas.js`** con tres a diez piezas simples, redondeadas y gordas. `m.xy(obj)` da el pixel de un objeto, para ponerle un texto al lado.
+La sorpresa en negro: `M.enNegro(obj,true)` y un `T('?',…)` encima; `M.enNegro(obj,false)` la revela, con destello blanco.
+
+**Cómo se arma una buena escena**
+1. **Que a Quique le pase algo.** No señala un gráfico: aprieta el botón, se le escapa el jabón, se le mueve el piso. La explicación se ve en lo que le pasa.
+2. **Una idea se vuelve un objeto.** «Los nervios dan la orden» es un botón rojo con un cable; «los vasos se achican» es un piso que baja. Que la comparación sea fiel al dato.
+3. **Un chiste visual por escena**, sin cargar a nadie: cara de susto, algo que rebota, un objeto con ojos. El tono es de dibujo animado, el dato sigue siendo serio.
+4. **La cara cambia al menos una vez por escena**, justo cuando la voz da la novedad.
+5. **Escenario y paleta distintos en cada escena** y respecto del video anterior (mirar `publicados/`): baño, sala de mando, interior del cuerpo, calle con lluvia, espacio, cocina.
+6. Título de 160 a 700 px de alto, acción de 700 a 1330, subtítulo a 1430, fuente a 1515. Debajo de 1590 no va texto. El cuadro 0 ya muestra la situación completa.
+7. Los números salen de los datos del spec, con su escala; nunca a ojo. Una forma suelta puede parecer otra cosa: mirar cada cuadro como si no se supiera el tema, y si se presta a
+   doble sentido, cambiarla (un dedo gigante solo se cambió por un corte de piel).
+8. **Efectos:** whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping, paper_flip, data_tick, glitch, shutter, stamp. De uno a tres por escena.
+
+**Control.** `filmar.py hoja` saca `$W/hoja.jpg` y avisa textos pisados, cortados o chicos: tiene que decir «CONTROL OK». Mirar la hoja y tres cuadros a tamaño completo
+(`filmar.py cuadro $W 3.2 12.5 20`): que se entienda sin sonido, que nada tape la cara de Quique cuando reacciona y que las manos lleguen a lo que agarran.
+`filmar.py video` tarda unos 5 minutos en 4 núcleos (cada cuadro se dibuja con luz y sombras): correrlo en segundo plano y esperar a que termine en «OK».
+
+**Respaldo.** Si el 3D no arranca después de un reintento, hacer las escenas planas del 25/12/2026: fondos de `base.js` y dibujos de `arte.js`, con los ejemplos `petroleo` y
+`agujero-negro` como modelo, y avisarlo en las notas. Motor 3D: three.js 0.188 (MIT, en `lienzo/motor/three/`). Tiempos y sonido: `doorlessai/explainer-video` (MIT, en `lienzo/motor/`).
 
 ---
 
@@ -224,7 +237,7 @@ Formas para alternar:
 (Los ejemplos muestran la forma: cada dato se verifica como siempre.)
 
 **2. La sorpresa en negro.** El dibujo que se va a revelar aparece como silueta con un «?» **desde el cuadro 0**, y crece cuando la voz lo anuncia:
-`B.incognita(g=>A.barril(g,540,1300,1.3),l,{y:1050,size:320})`. El dibujo recibe `g` en lugar de `c`; `rev` de 0 a 1 lo pasa a color. Tiene que ser un dibujo de una
+en las escenas 3D, `M.enNegro(objeto,true)` con un `T('?',…)` encima, y `M.enNegro(objeto,false)` para revelarlo (sección 1b). Tiene que ser un dibujo de una
 sola pieza (no un texto ni un cartel) y no adivinarse a la primera: si la silueta regala la respuesta, elegir otro objeto.
 
 **3. Sostener la intriga.** En las listas, `B.contador(n)` pone 1 · 2 · ? arriba a la derecha en cada escena del medio (`B.contador(3,3,true)` al revelar). Justo antes de la revelación va
@@ -427,7 +440,18 @@ búsqueda, en Inicio y en Suscripciones. Por eso el primer segundo del video sig
 trabaja en todos los otros lugares. Al ser 9:16 con todo lo importante al centro, en principio también sirve de portada
 en Instagram y TikTok (sus medidas no se comprobaron).
 
-**Cómo se hace.** Se agrega un bloque `miniatura` al `spec.json` y se corre `miniatura.py` (paso final de la sección 1):
+**Desde el 29/12/2026 la miniatura sale del mismo mundo 3D**, con Quique y el objeto del video. En `escenas.js` se exporta `miniatura` y se corre el mismo comando de siempre
+(`miniatura.py` la detecta sola; no hace falta el bloque `miniatura` del spec):
+
+```js
+const mm=M.mundo({fondo:[…],piso:'…',centro:1130},e=>{ …Quique con una cara fuerte y el objeto gigante al lado…; return (l,q,d,cam)=>{…} });
+export const miniatura=()=>{mm.pinta(0,[],1);T('NO ES',540,480,200);T('EL AGUA',540,700,270,{color:'#FFD23F'})};
+```
+
+De 3 a 5 palabras, entre 380 y 800 px de alto, en dos renglones, con el segundo en amarillo; Quique y el objeto debajo, hasta 1540 px. Una sola cara, que se lea en chico (susto, sorpresa, duda).
+Valen las reglas y el control de abajo. El bloque `miniatura` del spec y sus dibujos quedan solo como respaldo.
+
+**Respaldo (el camino anterior).** Se agrega un bloque `miniatura` al `spec.json` y se corre `miniatura.py` (paso final de la sección 1):
 
 ```json
 "miniatura": {"etiqueta": "EL CIELO", "arriba": "EL CIELO ES", "cifra": "AZUL",

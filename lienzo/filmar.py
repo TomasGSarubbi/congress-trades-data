@@ -2,7 +2,8 @@
 
   python3 kit/lienzo/filmar.py hoja  <trabajo>              -> <trabajo>/hoja.jpg + control de textos ("CONTROL OK")
   python3 kit/lienzo/filmar.py cuadro <trabajo> 3.2 12.5    -> <trabajo>/cuadros/tNN.NN.jpg a tamaño completo
-  python3 kit/lienzo/filmar.py video <trabajo> <salida.mp4> -> video final (1 a 2 minutos), termina en "OK"
+  python3 kit/lienzo/filmar.py video <trabajo> <salida.mp4> -> video final (con escenas 3D, unos 10 minutos), termina en "OK"
+  python3 kit/lienzo/filmar.py miniatura <trabajo> <salida.jpg> -> la miniatura de escenas.js (export const miniatura), 2160x3840
 
 Lee <trabajo>/spec.timed.json y voz.wav (de make_audio.py) y <trabajo>/escenas.js (escrito a mano, README 1b).
 """
@@ -31,13 +32,13 @@ class Pagina:
         from playwright.sync_api import sync_playwright
         h = type("H2", (H,), {"trabajo": os.path.abspath(W)})
         self.s = http.server.ThreadingHTTPServer(("127.0.0.1", 0), h); threading.Thread(target=self.s.serve_forever, daemon=True).start()
-        self.pw = sync_playwright().start(); a = ["--no-sandbox", "--disable-dev-shm-usage"]
+        self.pw = sync_playwright().start(); a = ["--no-sandbox", "--disable-dev-shm-usage", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]   # dibujo 3D sin placa de video
         try: self.b = self.pw.chromium.launch(channel="chrome", headless=True, args=a)
         except Exception: self.b = self.pw.chromium.launch(headless=True, args=a)
         self.p = self.b.new_page(viewport={"width": 1080, "height": 1920}); self.err = []
         self.p.on("pageerror", lambda e: self.err.append(str(e.stack or e))); self.p.on("console", lambda m: m.type == "error" and self.err.append(m.text))
         self.p.goto(f"http://127.0.0.1:{self.s.server_port}/lienzo/pagina.html")
-        try: self.p.wait_for_function("window.LISTO===true", timeout=20000)
+        try: self.p.wait_for_function("window.LISTO===true", timeout=60000)
         except Exception: raise SystemExit("ERROR: escenas.js no carga:\n" + "\n".join(self.err or ["(sin detalle)"]))
         self.info = self.p.evaluate("INFO")
     def jpg(self, t, k=.95, ancho=0): return base64.b64decode(self.p.evaluate("([t,k,a])=>jpg(t,k,a)", [t, k, ancho]).split(",")[1])
@@ -128,6 +129,24 @@ def video(W, out):
     raise SystemExit(subprocess.run([sys.executable, os.path.join(KIT, "hf", "final.py"), W, out]).returncode)
 
 
+def miniatura(W, out):
+    """Saca la miniatura y revisa la zona segura (60-1020 de ancho, 380-1540 de alto), los tamaños y que nada se pise."""
+    from PIL import Image, ImageDraw
+    P = Pagina(W); r = P.p.evaluate("mini()"); e = list(P.err); P.cerrar()
+    if not r: raise SystemExit("ERROR: escenas.js no tiene «export const miniatura»")
+    im = Image.open(io.BytesIO(base64.b64decode(r[0].split(",")[1]))).convert("RGB"); im.save(out, quality=93, subsampling=0); av = []; tx = r[1]
+    for i, x in enumerate(tx):
+        if x["x0"] < 55 or x["x1"] > 1025 or x["y0"] < 375 or x["y1"] > 1545: av.append(f"«{x['s']}» se sale de la zona segura")
+        if x["px"] < 80: av.append(f"«{x['s']}» es chico ({x['px']:.0f} px; mínimo 80)")
+        for b in tx[i + 1:]:
+            if min(x["x1"], b["x1"]) - max(x["x0"], b["x0"]) > 8 and min(x["y1"], b["y1"]) - max(x["y0"], b["y0"]) > 14: av.append(f"«{x['s']}» y «{b['s']}» se pisan")
+    n = sum(len(re.findall(r"\w+", x["s"])) for x in tx)
+    if n > 7: av.append(f"tiene {n} palabras: dejar 7 o menos")
+    pr = Image.new("RGB", (1150, 860), "#222"); g = im.resize((465, 827)); pr.paste(g, (15, 15)); pr.paste(g.crop((0, 123, 465, 704)), (500, 15)); pr.paste(im.resize((150, 267)), (985, 15)); pr.paste(im.resize((90, 160)), (985, 300)); pr.save(os.path.join(W, "miniatura_prueba.jpg"), quality=90)
+    for a in av + e: print("  AVISO:", a)
+    print("MINIATURA OK" if not av and not e else "MINIATURA: REVISAR"); return not av and not e
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 3: raise SystemExit(__doc__)
     modo, W = sys.argv[1:3]
@@ -137,4 +156,5 @@ if __name__ == "__main__":
         for t in sys.argv[3:]: open(os.path.join(W, "cuadros", f"t{float(t):05.2f}.jpg"), "wb").write(P.jpg(float(t)))
         print(f"{len(sys.argv) - 3} cuadros en {W}/cuadros", *P.err); P.cerrar()
     elif modo == "video": video(W, sys.argv[3])
+    elif modo == "miniatura": raise SystemExit(0 if miniatura(W, sys.argv[3]) else 1)
     else: raise SystemExit(__doc__)

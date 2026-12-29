@@ -1,0 +1,113 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Esto no te lo hace el agua. Lo hace tu propio cuerpo, y se parece a algo que ves en la calle.",
+     "caps": [
+      "Esto *no te lo hace*",
+      "el agua.",
+      "Lo hace *tu propio cuerpo,*",
+      "y *se parece a algo*",
+      "que ves en la calle."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "respuesta",
+   "lines": [
+    {
+     "tts": "¿Por qué se arrugan los dedos en el agua? Porque tus nervios dan la orden.",
+     "caps": [
+      "¿Por qué se arrugan",
+      "los *dedos* en el agua?",
+      "Porque *tus nervios*",
+      "dan la *orden.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "vasos",
+   "lines": [
+    {
+     "tts": "Después de un buen rato en remojo, los vasos sanguíneos de la punta se achican, y la piel, que les queda grande, se pliega.",
+     "caps": [
+      "Después de un buen rato",
+      "*en remojo,*",
+      "los vasos sanguíneos",
+      "de la punta *se achican,*",
+      "y la piel,",
+      "que les *queda grande,*",
+      "*se pliega.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "intriga",
+   "lines": [
+    {
+     "tts": "¿Y para qué sirve? Prueba agarrar un jabón mojado con los dedos lisos.",
+     "caps": [
+      "¿Y *para qué* sirve?",
+      "Prueba agarrar",
+      "un *jabón mojado*",
+      "con los dedos *lisos.*"
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "revelacion",
+   "lines": [
+    {
+     "tts": "En un experimento, los dedos arrugados agarraron más rápido lo mojado. Serían como las ruedas de un auto en la lluvia.",
+     "caps": [
+      "En un experimento,",
+      "los dedos *arrugados*",
+      "agarraron *más rápido*",
+      "lo mojado.",
+      "Serían como *las ruedas*",
+      "de un auto *en la lluvia.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "brandLines": [
+    "PREGUNTA",
+    "CLAVE"
+   ],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "pregunta": "¿DUCHA CORTA\nO HECHO PASA?",
+   "comenta": "¿Y TÚ? DÉJALO EN COMENTARIOS",
+   "footnote": "Fuentes: Nature News (2013) y The Scientist. La función todavía se discute. Voz generada con IA.",
+   "lines": [
+    {
+     "tts": "¿Eres de ducha corta, o sales hecho una pasa? Déjalo en los comentarios y síguenos en Pregunta Clave.",
+     "caps": [
+      "¿Eres de *ducha corta,*",
+      "o sales *hecho una pasa?*",
+      "Déjalo en los *comentarios*",
+      "y síguenos en *Pregunta Clave.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ]
+}

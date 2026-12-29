@@ -17,6 +17,9 @@ Hipótesis a comprobar con los primeros 20 videos:
 - **26/12/2026 · gancho con sorpresa en negro y cierre que pide un comentario** (README, «Gancho y cierre»). Comparar el porcentaje que eligió ver, la retención en los
   segundos 3 y 7 y los comentarios por cada mil vistas con los videos hasta el 26/12/2026.
 
+- **29/12/2026 · escenas 3D con Quique.** El dueño notó muy poca interacción en este canal y mejor respuesta en el de parejas, que tiene personajes. Comparar
+  comentarios por cada mil vistas, porcentaje que eligió ver y retención con los videos hasta el 29/12/2026.
+
 ## Registro de aprendizajes
 
 _(vacío: completar con el primer corte de métricas)_
