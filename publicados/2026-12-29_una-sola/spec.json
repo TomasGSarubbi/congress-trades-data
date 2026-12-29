@@ -1,0 +1,223 @@
+{
+ "series": "SITUACIÓN",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Llegás de laburar, destruido, y el manco de tu amigo ya te está esperando.",
+     "caps": [
+      "Llegás de *laburar,*",
+      "*destruido,*",
+      "y *el manco* de tu amigo",
+      "ya te está esperando."
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "Eeeeeeh, ¿jugás?",
+     "voz": "AR2",
+     "enfasis": 0.8,
+     "caps": [
+      [
+       "¡Eeeeee!",
+       "¡Eeeeeeeeeeeeeeeeeee!"
+      ],
+      "*¿Jugás?*"
+     ],
+     "gap": 0.35,
+     "toma": 2
+    }
+   ]
+  },
+  {
+   "type": "charla",
+   "lines": [
+    {
+     "tts": "Le decís que no, que estás muerto.",
+     "caps": [
+      "Le decís que *no,*",
+      "que estás *muerto.*"
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Dale, una sola y me voy a dormir.",
+     "voz": "AR2",
+     "enfasis": 0.8,
+     "caps": [
+      "Dale, *una sola*",
+      "y me voy a dormir."
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "reloj",
+   "lines": [
+    {
+     "tts": "Son las tres de la mañana, y ya van catorce.",
+     "caps": [
+      "Son *las tres*",
+      "de la mañana,",
+      "y ya van *catorce.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "juego",
+   "cta": "like",
+   "ctaCue": 2,
+   "ctaText": "ES ÉL",
+   "ctaY": 1235,
+   "lines": [
+    {
+     "tts": "Perdieron todas por él, que encima es el que da las órdenes.",
+     "caps": [
+      "Perdieron *todas*",
+      "*por él,*",
+      "que encima es el que",
+      "*da las órdenes.*"
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "¡Vayan, vayan, que yo los cubro!",
+     "voz": "AR2",
+     "enfasis": 0.9,
+     "caps": [
+      "¡Vayan, vayan,",
+      "que yo *los cubro!*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "excusas",
+   "lines": [
+    {
+     "tts": "Y nunca es culpa suya. Es el lag, es el joystick, es el sol que le da en la pantalla.",
+     "caps": [
+      "Y *nunca*",
+      "es culpa suya.",
+      "Es *el lag,*",
+      "es *el joystick,*",
+      [
+       "es *el sol*",
+       "es el sol"
+      ],
+      "que le da en la pantalla."
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "remate",
+   "lines": [
+    {
+     "tts": "A las tres de la mañana.",
+     "caps": [
+      "A las *tres*",
+      "de la mañana."
+     ],
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "type": "tabla",
+   "lines": [
+    {
+     "tts": "¿Y cómo terminó tu amigo? Cero bajas, y veintidós muertes.",
+     "caps": [
+      "¿Y cómo terminó",
+      "*tu amigo?*",
+      "*Cero* bajas,",
+      [
+       "y *22* muertes.",
+       "y veintidós muertes."
+      ]
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "Mañana a la misma hora, ¿no?",
+     "voz": "AR2",
+     "enfasis": 0.8,
+     "caps": [
+      "Mañana a la",
+      "*misma hora,* ¿no?"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "vuelta",
+   "lines": [
+    {
+     "tts": "Y vos, obvio, vas a estar.",
+     "caps": [
+      "Y vos, *obvio,*",
+      "vas a estar."
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "pregunta": "¿QUIÉN ES EL\nMANCO DEL GRUPO?",
+   "comenta": "ETIQUETALO ACÁ ABAJO",
+   "footnote": "Contenido de humor. Voces generadas con IA.",
+   "lines": [
+    {
+     "tts": "Mandáselo a ese amigo, y contanos en los comentarios, ¿quién es el manco del grupo?",
+     "caps": [
+      "Mandáselo a *ese amigo,*",
+      "y contanos",
+      "en los comentarios,",
+      "¿quién es *el manco*",
+      "del grupo?"
+     ],
+     "gap": 0.3
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "MANDÁSELO",
+  "arriba": "LLEGÁS DE LABURAR",
+  "grande": "¿JUGÁS?",
+  "pregunta": "¿LO CONOCÉS?",
+  "fondo": "verde",
+  "signos": [
+   {
+    "k": "vos",
+    "cara": "aburrido",
+    "brazos": [
+     "abajo",
+     "abajo"
+    ],
+    "mira": 0.6
+   },
+   {
+    "k": "manco",
+    "cara": "risa",
+    "brazos": [
+     "arriba",
+     "arriba"
+    ]
+   }
+  ],
+  "titulo": "El manco de tu amigo cuando llegás de laburar"
+ }
+}

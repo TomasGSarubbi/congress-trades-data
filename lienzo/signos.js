@@ -14,7 +14,10 @@ export const SIGNOS={
  acuario:{n:'ACUARIO',k:'#36C5EA',k2:'#1C6FD0',f:'20 ene – 18 feb'}, piscis:{n:'PISCIS',k:'#2FCDB2',k2:'#FF9F6B',f:'19 feb – 20 mar'}};
 export const ORDEN=Object.keys(SIGNOS);
 // la pareja de los videos: se dibuja igual que un signo, con signo(c,x,y,s,'el',{…}) y 'ella'. k = piel, ropa, k2 = pelo
-export const GENTE={el:{n:'ÉL',k:'#EDB48C',ropa:'#2F8FE0',k2:'#4A2A1E'},ella:{n:'ELLA',k:'#F6C6A2',ropa:'#FF4F86',k2:'#6B2F1C'}};
+export const GENTE={el:{n:'ÉL',k:'#EDB48C',ropa:'#2F8FE0',k2:'#4A2A1E'},ella:{n:'ELLA',k:'#F6C6A2',ropa:'#FF4F86',k2:'#6B2F1C'},
+ // el grupo de amigos: siempre los mismos cuatro. sello = dibujo de la remera
+ vos:{n:'VOS',k:'#F0BE96',ropa:'#5B8DEF',k2:'#7A4A2B',sello:'credencial'},manco:{n:'EL MANCO',k:'#F7CDA6',ropa:'#22B573',k2:'#2B2440',sello:'joystick'},
+ rata:{n:'EL RATA',k:'#C98A5E',ropa:'#FFB52E',k2:'#1D1520',sello:'plata'},llego:{n:'LA QUE ESTÁ LLEGANDO',k:'#FAD3B4',ropa:'#FF5C7A',k2:'#C4431F',sello:'reloj'}};
 const quien=k=>SIGNOS[k]||GENTE[k];
 // símbolos en un cuadro de 100 x 100 (trazo)
 export const GLIFO={aries:'M50 90 V44 C50 14 16 6 16 32 C16 42 22 46 28 46 M50 44 C50 14 84 6 84 32 C84 42 78 46 72 46',tauro:'M22 12 C30 38 70 38 78 12 M50 34 a27 27 0 1 0 .1 0',
@@ -35,7 +38,11 @@ const esp=(c,f)=>{for(const z of [-1,1]){c.save();c.scale(z,1);f(z);c.restore()}
 const R=172, CY=-392;                                       // cabeza
 
 // ---- lo que va detrás del cuerpo ----
+const orejas=(c,q)=>esp(c,()=>elip(c,170,CY+8,30,38,os(q.k,.08)));
 const ATRAS={
+ vos:orejas,rata:orejas,
+ manco(c,q){forma(c,`M-120 -262 C-176 -262 -168 -190 -110 -182 H110 C168 -190 176 -262 120 -262 Z`,os(q.ropa,.25))},
+ llego(c,q){elip(c,20,CY-222,74,66,q.k2);orejas(c,q);for(const z of [-1,1])elip(c,z*176,CY+62,13,13,'#FFE05C',TINTA,7)},
  ella(c,q,o){const m=Math.sin((o.l||0)*2)*8;forma(c,`M-160 ${CY-70} C-226 ${CY+30} ${-214+m} ${CY+130} ${-190+m} ${CY+212} C${-150+m} ${CY+244} ${-110+m} ${CY+226} -96 ${CY+196} H96 C${110+m} ${CY+226} ${150+m} ${CY+244} ${190+m} ${CY+212} C${214+m} ${CY+130} 226 ${CY+30} 160 ${CY-70} Z`,q.k2)},
  el(c,q){esp(c,()=>elip(c,170,CY+8,30,38,os(q.k,.08)))},
  aries(c,q){esp(c,()=>{forma(c,`M108 ${CY-96} C190 ${CY-190} 318 ${CY-120} 290 ${CY+6} C272 ${CY+84} 186 ${CY+70} 192 ${CY+4} C196 ${CY-34} 236 ${CY-34} 240 ${CY-8}`,'#E9C48F');c.strokeStyle='#B98B52';c.lineWidth=8;for(const [a,b,d,e] of [[176,-150,196,-104],[236,-142,230,-92],[284,-88,244,-62]]){c.beginPath();c.moveTo(a,CY+b);c.lineTo(d,CY+e);c.stroke()}})},
@@ -52,6 +59,10 @@ const ATRAS={
 };
 // ---- lo que va sobre la cabeza ----
 const ADELANTE={
+ vos(c,q){forma(c,`M-172 ${CY-24} C-204 ${CY-140} -140 ${CY-226} -30 ${CY-222} C20 ${CY-262} 140 ${CY-250} 150 ${CY-186} C186 ${CY-150} 188 ${CY-80} 172 ${CY-24} C160 ${CY-60} 152 ${CY-84} 138 ${CY-104} C60 ${CY-96} -50 ${CY-116} -96 ${CY-150} C-104 ${CY-110} -132 ${CY-84} -150 ${CY-76} Z`,q.k2);c.strokeStyle=os(q.k2,.4);c.lineWidth=8;c.beginPath();c.moveTo(-40,CY-190);c.quadraticCurveTo(40,CY-150,120,CY-160);c.stroke()},
+ manco(c,q,o){const m=Math.sin((o.l||0)*3)*4;forma(c,`M-176 ${CY-10} L-206 ${CY-62} L-178 ${CY-84} L-206 ${CY-146} L-146 ${CY-150} L-150 ${CY-216} L-84 ${CY-196} L${-50+m} ${CY-262} L0 ${CY-206} L${56+m} ${CY-258} L82 ${CY-194} L150 ${CY-212} L146 ${CY-148} L206 ${CY-140} L178 ${CY-82} L204 ${CY-58} L176 ${CY-10} L148 ${CY-78} L112 ${CY-62} L84 ${CY-112} L36 ${CY-84} L6 ${CY-124} L-40 ${CY-82} L-76 ${CY-116} L-112 ${CY-66} L-146 ${CY-84} Z`,q.k2)},
+ rata(c,q){for(const [x,y,r] of [[-150,-70,40],[-138,-128,48],[-84,-172,54],[-14,-194,58],[60,-182,56],[122,-138,50],[150,-74,40]])elip(c,x,CY+y,r,r,q.k2);c.fillStyle=q.k2;c.beginPath();c.ellipse(0,CY-136,120,44,0,0,TAU);c.fill();forma(c,`M0 ${CY+44} C-30 ${CY+30} -60 ${CY+40} -74 ${CY+64} C-44 ${CY+66} -20 ${CY+66} 0 ${CY+58} C20 ${CY+66} 44 ${CY+66} 74 ${CY+64} C60 ${CY+40} 30 ${CY+30} 0 ${CY+44} Z`,q.k2,null)},
+ llego(c,q){forma(c,`M-174 ${CY+10} C-200 ${CY-140} -120 ${CY-214} 10 ${CY-212} C130 ${CY-212} 196 ${CY-130} 174 ${CY+10} C160 ${CY-50} 140 ${CY-96} 96 ${CY-126} C60 ${CY-84} -20 ${CY-76} -60 ${CY-84} C-40 ${CY-100} -30 ${CY-116} -28 ${CY-130} C-70 ${CY-84} -120 ${CY-70} -146 ${CY-60} C-160 ${CY-40} -168 ${CY-10} -174 ${CY+10} Z`,q.k2)},
  el(c,q){forma(c,`M-170 ${CY-34} C-196 ${CY-150} -120 ${CY-226} -20 ${CY-210} C10 ${CY-250} 70 ${CY-246} 84 ${CY-214} C160 ${CY-196} 190 ${CY-110} 170 ${CY-34} C156 ${CY-70} 150 ${CY-96} 128 ${CY-116} C70 ${CY-92} -10 ${CY-104} -50 ${CY-140} C-70 ${CY-110} -110 ${CY-96} -140 ${CY-94} C-156 ${CY-80} -160 ${CY-60} -170 ${CY-34} Z`,q.k2)},
  ella(c,q){forma(c,`M-172 ${CY-10} C-200 ${CY-150} -110 ${CY-216} 0 ${CY-212} C110 ${CY-216} 200 ${CY-150} 172 ${CY-10} C160 ${CY-70} 120 ${CY-120} 40 ${CY-150} C0 ${CY-110} -90 ${CY-80} -140 ${CY-76} C-160 ${CY-56} -164 ${CY-34} -172 ${CY-10} Z`,q.k2);c.save();c.translate(112,CY-150);c.rotate(.5);for(const z of [-1,1])forma(c,`M0 0 C${z*20} -44 ${z*70} -46 ${z*66} 0 C${z*70} 46 ${z*20} 44 0 0 Z`,'#FFE05C',TINTA,9);elip(c,0,0,15,15,'#FFB53D',TINTA,8);c.restore()},
  aries(c,q){for(const [x,y,r] of [[-78,-150,44],[-28,-180,52],[34,-182,52],[84,-150,44],[0,-140,50]])elip(c,x,CY+y,r,r*.9,'#FFF1DE');c.fillStyle='#FFF1DE';c.beginPath();c.ellipse(0,CY-144,92,32,0,0,TAU);c.fill()},
@@ -99,6 +110,16 @@ function brazo(c,z,nom,q,k,o){const [hx,hy,ex,ey]=BRAZO[nom]||BRAZO.abajo,l=o.l|
  if(k==='cancer'||k==='escorpio'){const t=k==='cancer'?1:.74,ab=.16+.14*Math.abs(Math.sin(l*5));c.save();c.translate(X,Y);c.rotate(nom==='abajo'?z*-2.6+Math.PI*0:Math.atan2(Y-ey,X-z*ex)+Math.PI/2);c.scale(t,t);for(const s of [-1,1]){c.save();c.rotate(s*ab);forma(c,`M0 18 C${s*66} 10 ${s*74} -64 ${s*22} -104 C${s*30} -66 ${s*10} -44 0 -30 Z`,k==='cancer'?'#FF5468':q.k2);c.restore()}c.restore()}
  else elip(c,X,Y,34,34,os(q.k,.02))}
 export function celular(c,x,y,s,o={}){c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(s,s);rr(c,-46,-84,92,168,18,'#1B1030',TINTA,9);rr(c,-36,-70,72,140,8,o.pantalla||'#BFF3FF');if(o.dibujo)o.dibujo(c);else corazon(c,0,0,24);c.restore()}
+// ---- cosas de amigos ----
+export function joystick(c,x,y,s,o={}){c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(s,s);const k=o.color||'#F4F1FF';forma(c,'M-70 -50 C-120 -56 -150 10 -146 62 C-142 100 -104 98 -84 66 L-62 40 H62 L84 66 C104 98 142 100 146 62 C150 10 120 -56 70 -50 Z',k,TINTA,o.g||11);c.strokeStyle=TINTA;c.lineWidth=14;c.lineCap='round';c.beginPath();c.moveTo(-98,0);c.lineTo(-54,0);c.moveTo(-76,-22);c.lineTo(-76,22);c.stroke();[['#FF3B57',76,-22],['#FFC933',98,0],['#36C5EA',54,0],['#22B573',76,22]].forEach(([q,a,b])=>{c.fillStyle=q;c.beginPath();c.arc(a,b,11,0,TAU);c.fill()});c.restore()}
+// auriculares con micrófono; col = color
+function auris(c,col){const k=typeof col==='string'?col:'#FF3D8B';for(const [g,z] of [[44,TINTA],[24,k]]){c.strokeStyle=z;c.lineWidth=g;c.lineCap='round';c.beginPath();c.arc(0,CY-6,R+24,Math.PI*1.04,Math.PI*1.96);c.stroke()}
+ forma(c,`M-184 ${CY+44} C-180 ${CY+120} -130 ${CY+128} -84 ${CY+118}`,null,TINTA,22);forma(c,`M-184 ${CY+44} C-180 ${CY+120} -130 ${CY+128} -84 ${CY+118}`,null,'#5B5470',8);elip(c,-78,CY+116,20,15,'#3A3350',TINTA,8);
+ for(const z of [-1,1]){rr(c,z*188-34,CY-50,68,112,30,k,TINTA,G);rr(c,z*188-15,CY-22,30,56,14,cl(k,.45))}}
+const SELLO={joystick(c,q){c.strokeStyle='#fff';c.lineWidth=7;c.lineCap='round';for(const z of [-1,1]){c.beginPath();c.moveTo(z*30,-214);c.lineTo(z*34,-160);c.stroke()}joystick(c,0,-96,.5,{color:'#fff',g:14})},
+ credencial(c,q){c.strokeStyle='#FF4F6A';c.lineWidth=13;c.lineJoin='round';c.beginPath();c.moveTo(-58,-230);c.lineTo(0,-138);c.lineTo(58,-230);c.stroke();rr(c,-36,-140,72,88,10,'#fff',TINTA,8);c.fillStyle='#F0BE96';c.beginPath();c.arc(0,-110,14,0,TAU);c.fill();c.fillStyle='#9AA6C4';c.fillRect(-22,-86,44,8);c.fillRect(-22,-72,30,8)},
+ plata(c,q){elip(c,0,-108,48,48,'#fff',TINTA,8);c.font=`400 66px ${F}`;c.textAlign='center';c.fillStyle=TINTA;c.fillText('$',0,-84);c.strokeStyle='#FF2D55';c.lineWidth=12;c.beginPath();c.moveTo(-34,-74);c.lineTo(34,-142);c.stroke()},
+ reloj(c,q,o){elip(c,0,-108,48,48,'#fff',TINTA,8);const l=o.l||0;c.strokeStyle=TINTA;c.lineWidth=9;c.lineCap='round';for(const [a,r] of [[l*3,32],[l*.25,20]]){c.beginPath();c.moveTo(0,-108);c.lineTo(Math.sin(a)*r,-108-Math.cos(a)*r);c.stroke()}}};
 // ---- personaje completo ----
 function uno(c,k,o){const q=quien(k),l=o.l||0,resp=Math.sin(l*2.6)*5,piel=q.k,br=o.brazos||['abajo','abajo'],detras=[],delante=[];
  // pies
@@ -110,14 +131,14 @@ function uno(c,k,o){const q=quien(k),l=o.l||0,resp=Math.sin(l*2.6)*5,piel=q.k,br
  // cuerpo
  const ropa=k==='virgo'?q.k2:q.ropa||q.k;forma(c,'M-104 -236 C-150 -150 -152 -70 -116 -34 C-70 -10 70 -10 116 -34 C152 -70 150 -150 104 -236 Z',grad(c,-140,0,150,0,[cl(ropa,.16),ropa,os(ropa,.16)]));
  if(k==='virgo'||q.ropa){}else{c.fillStyle=k==='geminis'?q.k2:['aries','tauro','cancer','capricornio'].includes(k)?q.k2:cl(q.k,.5);c.globalAlpha*=.92;c.beginPath();c.ellipse(0,-112,82,72,0,0,TAU);c.fill();c.globalAlpha/=.92}
- if(q.ropa)corazon(c,0,-104,34,'#fff',{borde:false});else glifo(c,k,0,-108,74,k==='virgo'?'#fff':os(k==='geminis'?'#C24A10':q.k,.35),12);
+ if(q.sello)SELLO[q.sello](c,q,o);else if(q.ropa)corazon(c,0,-104,34,'#fff',{borde:false});else glifo(c,k,0,-108,74,k==='virgo'?'#fff':os(k==='geminis'?'#C24A10':q.k,.35),12);
  // cabeza
  c.save();c.translate(0,CY);c.rotate((o.giro||0)+Math.sin(l*1.7)*.018);c.translate(0,-CY+resp*.6);
  c.beginPath();c.ellipse(0,CY,R,R*.93,0,0,TAU);const g=c.createRadialGradient(-60,CY-80,20,0,CY,R*1.15);g.addColorStop(0,cl(piel,.34));g.addColorStop(.55,piel);g.addColorStop(1,os(piel,.2));c.fillStyle=g;c.fill();c.strokeStyle=TINTA;c.lineWidth=G;c.stroke();
  if(k==='tauro'||k==='capricornio'){elip(c,0,CY+82,88,56,q.k2,TINTA,9);if(k==='tauro'){c.fillStyle=os('#F0A98A',.25);for(const z of [-1,1]){c.beginPath();c.ellipse(z*34,CY+58,11,8,0,0,TAU);c.fill()}}else{c.fillStyle=TINTA;c.beginPath();c.ellipse(0,CY+44,20,12,0,0,TAU);c.fill();forma(c,`M-34 ${CY+132} Q0 ${CY+150} 34 ${CY+132} Q20 ${CY+206} 0 ${CY+214} Q-20 ${CY+206} -34 ${CY+132} Z`,q.k2,TINTA,9)}}
  if(k==='cancer'){for(const z of [-1,1]){c.fillStyle=cl(q.k,.45);for(const [x,y,r] of [[96,-104,14],[126,-74,9],[70,-128,9]]){c.beginPath();c.arc(z*x,CY+y,r,0,TAU);c.fill()}}}
  if(k==='piscis'){c.strokeStyle='rgba(20,90,90,.35)';c.lineWidth=7;for(const [x,y] of [[-110,-96],[-76,-116],[108,-92],[74,-116]]){c.beginPath();c.arc(x,CY+y,16,.2,Math.PI-.2);c.stroke()}}
- cara(c,o.cara||'feliz',o,k,piel);if(ADELANTE[k])ADELANTE[k](c,q,o);c.restore();
+ cara(c,o.cara||'feliz',o,k,piel);if(ADELANTE[k])ADELANTE[k](c,q,o);if(o.auris??(k==='manco'))auris(c,o.auris);c.restore();
  for(const [z,b] of delante)brazo(c,z,b,q,k,o);
  if(br.includes('celular')){const z=br[0]==='celular'?-1:1,[mx,my]=manoDe('celular',z);celular(c,mx-z*16,my-26,.86,{a:-z*.12,...(o.celular||{})})}
  c.restore()}

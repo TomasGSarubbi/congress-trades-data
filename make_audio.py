@@ -103,11 +103,14 @@ class Chatterbox:
         ses = lambda n: ort.InferenceSession(f"{CHATTERBOX_DIR}/onnx/{n}.onnx", o, providers=["CPUExecutionProvider"])
         self.emb, self.lm, self.dec = ses("embed_tokens"), ses("language_model"), ses("conditional_decoder")
         self.tok = Tokenizer.from_file(CHATTERBOX_DIR + "/tokenizer.json")
-        self.ref = dict(np.load(f"{KIT}/voces/{v['name']}.npz"))
+        self.ref = dict(np.load(f"{KIT}/voces/{v['name']}.npz")); self.refs = {None: self.ref}
         self.enfasis, self.temp = float(v.get("enfasis", 0.55)), float(v.get("temp", 0.6))
 
-    def decir(self, texto, toma=0):
-        azar, e = np.random.default_rng(self.TOMAS[toma]), np.array([self.enfasis], dtype=np.float32)
+    def decir(self, texto, toma=0, voz=None, enfasis=None):
+        # voz: otra voz de voces/ para una sola frase (lo que dice un personaje); enfasis: 0.5 normal, 0.9 muy actuado
+        if voz not in self.refs: self.refs[voz] = dict(np.load(f"{KIT}/voces/{voz}.npz"))
+        self.ref = self.refs[voz]
+        azar, e = np.random.default_rng(self.TOMAS[toma]), np.array([enfasis or self.enfasis], dtype=np.float32)
         ids = np.array([self.tok.encode("[es]" + texto).ids], dtype=np.int64)
         pos = np.where(ids >= self.INI, 0, np.arange(ids.shape[1])[None] - 1).astype(np.int64)
         x = np.concatenate((self.ref["cond"], self.emb.run(None, {"input_ids": ids, "position_ids": pos, "exaggeration": e})[0]), 1)
@@ -138,9 +141,10 @@ def elegir_motor():
 motor = elegir_motor()
 
 
-def toma(texto, k=0):
-    """Una toma de la frase, sin el silencio de las puntas."""
-    s, sr = motor.decir(texto, k)
+def toma(line, k=0):
+    """Una toma de la frase, sin el silencio de las puntas. "voz" y "enfasis" en la frase del spec: la dice un personaje."""
+    ex = {"voz": line.get("voz"), "enfasis": line.get("enfasis")} if isinstance(motor, Chatterbox) else {}
+    s, sr = motor.decir(line["tts"], k, **ex)
     thr = 0.02 * float(np.abs(s).max()); idx = np.where(np.abs(s) > thr)[0]
     return s[max(0, idx[0] - int(0.03 * sr)): min(len(s), idx[-1] + int(0.06 * sr))], sr
 
@@ -235,7 +239,8 @@ for si, sc in enumerate(spec["scenes"]):
 
 audio, tomas, sr = [], [0] * len(F), None
 for f in F:
-    s, sr = toma(f["line"]["tts"]); audio.append(s)
+    k0 = int(f["line"].get("toma", 1)) - 1                                    # "toma": N fija una toma ya escuchada (gritos y sonidos que el oído no sabe leer)
+    s, sr = toma(f["line"], k0); audio.append(s); tomas[len(audio) - 1] = k0
 estado = [None] * len(F)                                                      # (lista de diferencias, lo que se oyo)
 oido = Oido()
 
@@ -273,9 +278,9 @@ if oido.rec:
             for i, r in escuchar(g).items(): estado[i] = r
         for i in range(len(F)):                                               # otra toma para lo que no se entendio
             k = 0
-            while estado[i][0] and k + 1 < len(motor.TOMAS):
+            while estado[i][0] and not F[i]["line"].get("toma") and k + 1 < len(motor.TOMAS):
                 k += 1
-                previa = audio[i]; audio[i], _ = toma(F[i]["line"]["tts"], k)
+                previa = audio[i]; audio[i], _ = toma(F[i]["line"], k)
                 r = escuchar([j for j in (i - 1, i, i + 1) if 0 <= j < len(F)])[i]
                 if len(r[0]) < len(estado[i][0]): estado[i], tomas[i] = r, k
                 else: audio[i] = previa
@@ -297,6 +302,11 @@ def loudness(path):
     return float(re.search(r"I:\s+(-?[\d.]+) LUFS", summ).group(1)), float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", summ).group(1))
 
 
+# lo que dice un personaje sale parejo con el narrador (o un poco más fuerte)
+_rms = lambda x: float(np.sqrt((x ** 2).mean()))
+_nar = [_rms(a) for a, f in zip(audio, F) if not f["line"].get("voz")]
+for n, f in enumerate(F):
+    if f["line"].get("voz") and _nar: audio[n] = audio[n] * min(1.15 * float(np.median(_nar)) / _rms(audio[n]), 0.97 / float(np.abs(audio[n]).max()))
 parts = [np.zeros(int(LEAD * sr), dtype=np.float32)]
 t, informe = LEAD, []
 for n, f in enumerate(F):
