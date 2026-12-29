@@ -6,7 +6,14 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>3 congressional trades disclosed on 28 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>3 trades disclosed by 2 members (2 buys, 1 sells). Largest: Suzan K. Delbene — Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033, SELL, $250,001 – $500,000.</description>
+    </item>
     <item>
       <title>1 congressional trades disclosed on 23 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-13</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <description>20 trades disclosed by 4 members (12 buys, 8 sells). Largest: Scott H. Peters — U.S. Treasury Bill, SELL, $500,001 – $1,000,000.</description>
-    </item>
-    <item>
-      <title>19 congressional trades disclosed on 12 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>19 trades disclosed by 1 member (9 buys, 10 sells). Largest: David J. Taylor — Eaton Corporation, PLC Ordinary Shares (ETN), BUY, $1,001 – $15,000.</description>
     </item>
   </channel>
 </rss>
