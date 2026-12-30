@@ -1,0 +1,34 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿CÓMO FUNCIONA?",
+ "voice": {"name": "AR1"},
+ "scenes": [
+  {"type": "gancho", "lines": [
+   {"tts": "El wifi tiene un pariente escondido en tu cocina, y casi nadie lo sabe.",
+    "caps": ["El *wifi* tiene un pariente", "*escondido en tu cocina,*", "y casi nadie lo sabe."], "gap": 0.3}]},
+  {"type": "respuesta", "lines": [
+   {"tts": "¿Cómo funciona el wifi? Tu router convierte internet en ondas de radio.",
+    "caps": ["¿Cómo funciona el *wifi?*", "Tu router convierte internet", "en *ondas de radio.*"], "gap": 0.35}]},
+  {"type": "binario", "lines": [
+   {"tts": "Tus fotos y tus videos viajan como ceros y unos, dentro de esa onda.",
+    "caps": ["Tus fotos y tus videos", "viajan como *ceros y unos,*", "dentro de esa onda."], "gap": 0.35}]},
+  {"type": "antena", "lines": [
+   {"tts": "La onda vibra dos mil cuatrocientos millones de veces por segundo, y tu celular la atrapa con su antena.",
+    "caps": ["La onda vibra", ["*2.400 millones* de veces", "dos mil cuatrocientos millones de veces"], "por segundo,", "y tu celular la atrapa", "con su *antena.*"], "gap": 0.4}]},
+  {"type": "intriga", "lines": [
+   {"tts": "¿Y el pariente de la cocina? Una pista: también hace vibrar cosas.",
+    "caps": ["¿Y el pariente de la cocina?", "Una pista:", "también *hace vibrar* cosas."], "gap": 0.5}]},
+  {"type": "revelacion", "lines": [
+   {"tts": "¡Es el microondas! Usa casi la misma onda, y por eso a veces te frena el wifi.",
+    "caps": ["¡Es el *microondas!*", "Usa casi *la misma onda,*", "y por eso a veces", "te *frena el wifi.*"], "gap": 0.4}]},
+  {"type": "outro",
+   "brandLines": ["PREGUNTA", "CLAVE"],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "pregunta": "¿TU WIFI ES\nRÁPIDO O LENTO?",
+   "comenta": "¿Y EL TUYO? DÉJALO ABAJO",
+   "footnote": "Fuentes: Cosmos, The Conversation, HyperPhysics (GSU) y Ofcom (2020). Voz generada con IA.",
+   "lines": [
+   {"tts": "¿Tu wifi anda rápido o lento? Déjalo en los comentarios y síguenos en Pregunta Clave.",
+    "caps": ["¿Tu wifi anda *rápido o lento?*", "Déjalo en los *comentarios*", "y síguenos en *Pregunta Clave.*"], "gap": 0.3}]}
+ ]
+}

@@ -350,5 +350,25 @@
    "https://www.the-scientist.com/the-science-behind-pruney-fingers-71410",
    "https://edoc.mdc-berlin.de/id/eprint/13817/1/13817oa.pdf"
   ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "serie": "¿CÓMO FUNCIONA?",
+  "tema": "como-funciona-wifi",
+  "pregunta": "¿Cómo funciona el wifi?",
+  "origen": "reserva (¿CÓMO FUNCIONA?, miércoles). RSS de Google Trends bloqueado desde la sesión (403 desde la consola; la lectura web pidió un permiso que nadie respondió); las listas del Año en Búsquedas 2026 ya se habían revisado sin preguntas aptas (15/12, 26/12, 28/12 y 29/12)",
+  "titulo": "¿Cómo funciona el wifi? Explicado en 30 segundos",
+  "cifra": "2.400 MILLONES",
+  "miniatura": "MISMA ONDA · ¿EL MICROONDAS? · Quique + microondas + router · violeta a coral",
+  "gancho": "algo guardado · «El wifi tiene un pariente escondido en tu cocina, y casi nadie lo sabe.» (microondas en negro)",
+  "pregunta_cierre": "¿Tu wifi anda rápido o lento?",
+  "spec": "publicados/2026-12-30_como-funciona-wifi.json",
+  "fuentes": [
+   "https://cosmosmagazine.com/technology/how-do-wi-fi-and-hotspots-work/",
+   "https://theconversation.com/how-does-wi-fi-work-an-electrical-engineer-explains-148156",
+   "https://hyperphysics.gsu.edu/hbase/waves/mwoven.html",
+   "https://www.iflscience.com/technology/this-is-why-ofcom-is-recommending-you-give-the-microwave-a-rest-during-lockdown/",
+   "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
+  ]
  }
 ]
