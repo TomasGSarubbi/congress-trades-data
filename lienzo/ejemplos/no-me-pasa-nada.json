@@ -125,30 +125,38 @@
   }
  ],
  "miniatura": {
-  "etiqueta": "PAREJAS Y SIGNOS",
   "arriba": "DICE QUE NO LE PASA",
   "grande": "NADA",
+  "fondo": "azul",
   "pregunta": "¿SEGURO?",
-  "fondo": "violeta",
-  "signos": [
-   {
-    "k": "ella",
-    "cara": "celoso",
-    "brazos": [
-     "cruzado",
-     "cruzado"
-    ],
-    "mira": 0.8
-   },
-   {
-    "k": "el",
-    "cara": "neutro",
-    "brazos": [
-     "abajo",
-     "abajo"
-    ]
-   }
-  ],
+  "antes": {
+   "texto": "ÉL",
+   "es": "joya",
+   "signos": [
+    {
+     "k": "el",
+     "cara": "feliz",
+     "brazos": [
+      "cintura",
+      "cintura"
+     ]
+    }
+   ]
+  },
+  "despues": {
+   "texto": "ELLA",
+   "es": "desastre",
+   "signos": [
+    {
+     "k": "ella",
+     "cara": "furioso",
+     "brazos": [
+      "cabeza",
+      "cabeza"
+     ]
+    }
+   ]
+  },
   "titulo": "Si tu hombre dice que no le pasa nada…"
  }
 }

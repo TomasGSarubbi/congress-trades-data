@@ -130,37 +130,38 @@
   }
  ],
  "miniatura": {
-  "etiqueta": "RANKING",
   "arriba": "¿QUIÉN VUELVE",
   "grande": "CON SU EX?",
-  "pregunta": "¿ES EL TUYO?",
   "fondo": "rosa",
-  "signos": [
-   {
-    "k": "piscis",
-    "cara": "enamorado",
-    "brazos": [
-     "pecho",
-     "pecho"
-    ]
-   },
-   {
-    "k": "cancer",
-    "cara": "llora",
-    "brazos": [
-     "celular",
-     "abajo"
-    ]
-   },
-   {
-    "k": "libra",
-    "cara": "duda",
-    "brazos": [
-     "abajo",
-     "abajo"
-    ]
-   }
-  ],
+  "pregunta": "¿ES EL TUYO?",
+  "antes": {
+   "texto": "LO BORRÓ",
+   "es": "joya",
+   "signos": [
+    {
+     "k": "piscis",
+     "cara": "orgullo",
+     "brazos": [
+      "cintura",
+      "cintura"
+     ]
+    }
+   ]
+  },
+  "despues": {
+   "texto": "3 DÍAS DESPUÉS",
+   "es": "desastre",
+   "signos": [
+    {
+     "k": "piscis",
+     "cara": "llora",
+     "brazos": [
+      "cabeza",
+      "celular"
+     ]
+    }
+   ]
+  },
   "titulo": "¿Qué signo vuelve siempre con su ex?"
  }
 }

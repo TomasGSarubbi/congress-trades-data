@@ -145,12 +145,19 @@ Hoja y al menos tres cuadros a tamaño completo: se entiende sin sonido, cada si
 tildes y signos bien. 25 a 45 segundos. Corregir antes de filmar.
 
 ## 6. Miniatura
+Siempre **antes y después** (pedido del dueño, 30/12/2026): el cuadro partido en dos, un lado hecho una joya y el otro un desastre, o al revés. En chico se entiende por el contraste.
 ```json
-"miniatura":{"etiqueta":"RANKING","arriba":"¿QUIÉN VUELVE","grande":"CON SU EX?","pregunta":"¿ES EL TUYO?","fondo":"rosa",
- "signos":[{"k":"piscis","cara":"enamorado","brazos":["pecho","pecho"]},{"k":"cancer","cara":"llora"}],"titulo":"…"}
+"miniatura":{"arriba":"CUANDO DICE","grande":"«HABLEMOS»","pregunta":"¿QUÉ HICE?","fondo":"violeta",
+ "antes":{"texto":"ANTES DEL CHAT","es":"joya","signos":[{"k":"el","cara":"feliz","brazos":["cintura","saludo"]}]},
+ "despues":{"texto":"DESPUÉS","es":"desastre","signos":[{"k":"el","cara":"nervioso","brazos":["cabeza","celular"]}]}}
 ```
-De 1 a 3 personajes (signos, `el`, `ella`) con caras exageradas (`"silueta":true` si es la respuesta; `"roto":true` parte el corazón cuando son dos). `arriba` + `grande`: hasta 6 palabras. Fondos: rosa,
-violeta, azul, verde, rojo, noche; distinto al del video anterior. Si `series` es `PAREJA`, el fondo lleva corazones en vez de la rueda del zodiaco. Es honesta: no promete ni revela la respuesta.
+- `es`: un lado `joya` (moño, brillos, flores) y el otro `desastre` (despeinado, ojeras, manchas, tormenta). La facha y el fondo se ponen solos. Lo mejor es el **mismo personaje** en los dos lados.
+- `texto`: hasta 3 palabras por lado, con el contraste del video de hoy («PRIMERA CITA» / «3 AÑOS DESPUÉS», «LO BORRÓ» / «3 DÍAS DESPUÉS»). Si no se pone, dice ANTES y DESPUÉS.
+- 1 o 2 personajes por lado, con caras opuestas y exageradas (`"silueta":true` si es la respuesta). `arriba` + `grande`: hasta 6 palabras. `pregunta`: hasta 4.
+- `fondo` es el color del lado joya: rosa, violeta, azul, verde, rojo, noche; distinto al del video anterior. Alternar también de qué lado queda el desastre.
+- «Fondo y armado distintos» (texto de la tarea) quiere decir otro color, otros personajes o caras y otro lado del desastre: el antes y después va siempre.
+- Es honesta: el contraste pasa de verdad en el video, y no revela la respuesta. En `PAREJA` no van signos.
+- La misma facha sirve en las escenas: `S.signo(…,{facha:'desastre'})` o `'joya'`; los fondos y objetos (`fondo`, `tormenta`, `corte`, `pizza`, `media`, `flores`) están en `lienzo/antes.js`.
 
 ## 7. Entrega y registro
 Título de hasta 60 letras; descripción de 2 renglones + «Contenido de entretenimiento, según la astrología popular. Animación hecha con código. Voz generada con IA.» (en `PAREJA`, «Contenido de humor.» en lugar de la primera frase);

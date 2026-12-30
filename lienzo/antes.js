@@ -1,0 +1,20 @@
+// Antes y después: un lado es una joya y el otro un desastre. Lo usan la miniatura, la foto de perfil y el banner.
+import * as S from './signos.js'; import {grad,rr,mix} from './arte.js';
+const TAU=Math.PI*2;
+export const JOYAS={rosa:['#FF4F8B','#FF9A6B','#FFE27A'],violeta:['#8B3FE0','#FF6FC3','#FFD3A1'],azul:['#1E86F0','#4FD5F2','#D8FBE0'],verde:['#0FA57C','#7ADf7A','#FFF08A'],rojo:['#F0304A','#FF7A4A','#FFD75A'],noche:['#4B2FC0','#C455D8','#FFB3C8']};
+export const DESASTRE=['#1F2433','#46506A','#7C8478'];
+function nube(c,x,y,s,k){c.fillStyle=S.TINTA;for(const g of [11,0]){c.fillStyle=g?S.TINTA:k;for(const [i,j,r] of [[-92,6,54],[-28,-34,76],[56,-22,66],[112,12,46]]){c.beginPath();c.arc(x+i*s,y+j*s,r*s+g,0,TAU);c.fill()}rr(c,x-(146*s+g),y+6*s-g,304*s+2*g,54*s+2*g,28*s+g,g?S.TINTA:k)}}
+// pinta un lado dentro de un rectángulo. u = unidad (1 en un cuadro de 1080 de ancho)
+export function fondo(c,tipo,x,y,w,h,u=1,o={}){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();const cx=o.cx??x+w/2,cy=o.cy??y+h*.6;
+ if(tipo==='joya'){c.fillStyle=grad(c,0,y,0,y+h,JOYAS[o.color]||JOYAS.rosa);c.fillRect(x,y,w,h);c.save();c.translate(cx,cy);c.fillStyle='rgba(255,255,255,.2)';for(let i=0;i<18;i++){c.rotate(TAU/18);c.beginPath();c.moveTo(0,0);c.lineTo(3000*u,-260*u);c.lineTo(3000*u,260*u);c.fill()}c.restore();
+  const n=o.n||13;for(let i=0;i<n;i++){const X=x+w*((i*.618034+.1)%1),Y=y+h*((i*.754878+.05)%1);i%3?S.corazon(c,X,Y,(20+(i*11)%22)*u,'#ffffff',{borde:false,a:(i%5-2)*.2}):S.chispa(c,X,Y,(20+(i*7)%16)*u)}}
+ else{c.fillStyle=grad(c,0,y,0,y+h,DESASTRE);c.fillRect(x,y,w,h);c.strokeStyle='rgba(170,205,255,.42)';c.lineWidth=6*u;c.lineCap='round';const n=o.gotas||46;for(let i=0;i<n;i++){const X=x+w*((i*.618034)%1),Y=y+h*((i*.754878)%1);c.beginPath();c.moveTo(X,Y);c.lineTo(X-16*u,Y+58*u);c.stroke()}}
+ c.restore()}
+// nube con rayo, para encima del desastre
+export function tormenta(c,x,y,s){c.save();c.translate(x,y);c.scale(s,s);c.fillStyle='#FFD23F';c.strokeStyle=S.TINTA;c.lineWidth=11;c.lineJoin='round';const p=new Path2D('M22 40 L-34 132 H2 L-22 214 L66 104 H26 L58 40 Z');c.stroke(p);c.fill(p);c.restore();nube(c,x,y,s,'#8B93AB')}
+// el corte del medio: zigzag blanco con borde
+export function corte(c,x,y0,y1,u=1){const n=Math.round((y1-y0)/(150*u)),p=new Path2D();for(let i=0;i<=n;i++)p[i?'lineTo':'moveTo'](x+(i%2?18:-18)*u,y0+(y1-y0)*i/n);c.lineJoin='round';for(const [k,g] of [[S.TINTA,34],['#fff',18]]){c.strokeStyle=k;c.lineWidth=g*u;c.stroke(p)}}
+// cosas tiradas en el piso del lado del desastre / flores del lado de la joya
+export function pizza(c,x,y,s){c.save();c.translate(x,y);c.scale(s,s);c.lineJoin='round';c.strokeStyle=S.TINTA;c.lineWidth=9;let p=new Path2D('M-120 0 L-92 -62 H104 L132 0 Z');c.fillStyle='#C99A63';c.fill(p);c.stroke(p);p=new Path2D('M-46 -12 L18 -56 L66 -12 Z');c.fillStyle='#FFC94A';c.fill(p);c.stroke(p);c.fillStyle='#D9402F';for(const [a,b] of [[2,-24],[30,-28]]){c.beginPath();c.ellipse(a,b,10,7,0,0,TAU);c.fill()}c.restore()}
+export function media(c,x,y,s,k='#E8E4F2'){c.save();c.translate(x,y);c.scale(s,s);const p=new Path2D('M-50 -78 L-2 -88 L12 -40 C30 -30 74 -34 76 -10 C76 8 20 6 -14 4 C-40 0 -40 -30 -50 -78 Z');c.strokeStyle=S.TINTA;c.lineWidth=9;c.lineJoin='round';c.fillStyle=k;c.fill(p);c.stroke(p);c.fillStyle='#FF5A7A';c.beginPath();c.moveTo(-50,-78);c.lineTo(-2,-88);c.lineTo(2,-72);c.lineTo(-46,-62);c.fill();c.restore()}
+export function flores(c,x,y,s){c.save();c.translate(x,y);c.scale(s,s);c.strokeStyle=S.TINTA;c.lineWidth=9;c.lineJoin='round';for(const [a,b,k] of [[-44,-128,'#FF2D6B'],[44,-128,'#FF8FC0'],[0,-160,'#FF4F6B']]){c.fillStyle=k;c.beginPath();c.arc(a,b,36,0,TAU);c.fill();c.stroke();c.beginPath();c.lineWidth=6;c.arc(a,b,15,.5,5);c.stroke();c.lineWidth=9}for(const z of [-1,1]){const h=new Path2D(`M${z*30} -96 Q${z*120} -130 ${z*112} -66 Q${z*70} -58 ${z*30} -96 Z`);c.fillStyle='#3FB56B';c.fill(h);c.stroke(h)}const p=new Path2D('M-66 -100 L0 -72 L66 -100 L20 14 H-20 Z');c.fillStyle='#FFF3E0';c.fill(p);c.stroke(p);c.fillStyle='#FF2D6B';c.beginPath();c.roundRect(-40,-44,80,20,8);c.fill();c.stroke();c.restore()}

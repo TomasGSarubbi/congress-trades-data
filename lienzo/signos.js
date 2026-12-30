@@ -99,6 +99,17 @@ function brazo(c,z,nom,q,k,o){const [hx,hy,ex,ey]=BRAZO[nom]||BRAZO.abajo,l=o.l|
  if(k==='cancer'||k==='escorpio'){const t=k==='cancer'?1:.74,ab=.16+.14*Math.abs(Math.sin(l*5));c.save();c.translate(X,Y);c.rotate(nom==='abajo'?z*-2.6+Math.PI*0:Math.atan2(Y-ey,X-z*ex)+Math.PI/2);c.scale(t,t);for(const s of [-1,1]){c.save();c.rotate(s*ab);forma(c,`M0 18 C${s*66} 10 ${s*74} -64 ${s*22} -104 C${s*30} -66 ${s*10} -44 0 -30 Z`,k==='cancer'?'#FF5468':q.k2);c.restore()}c.restore()}
  else elip(c,X,Y,34,34,os(q.k,.02))}
 export function celular(c,x,y,s,o={}){c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(s,s);rr(c,-46,-84,92,168,18,'#1B1030',TINTA,9);rr(c,-36,-70,72,140,8,o.pantalla||'#BFF3FF');if(o.dibujo)o.dibujo(c);else corazon(c,0,0,24);c.restore()}
+// ---- facha: el mismo personaje hecho una joya o un desastre (para el antes y después). signo(…,{facha:'desastre'}) ----
+const PELO={el:'#4A2A1E',ella:'#6B2F1C'};
+const FACHA={
+ desastre(c,k,q){const Y=CY-6,p=PELO[k]||os(q.k,.45);
+  for(const z of [-1,1]){c.strokeStyle='rgba(80,30,110,.6)';c.lineWidth=11;c.lineCap='round';c.beginPath();c.arc(z*70,Y+30,34,.35,Math.PI-.35);c.stroke();c.fillStyle='rgba(110,60,140,.28)';c.beginPath();c.ellipse(z*70,Y+48,40,17,0,0,TAU);c.fill()}
+  for(const [x,y,dx,dy] of [[-112,-128,-66,-74],[-66,-158,-34,-92],[-8,-172,10,-100],[58,-164,52,-88],[112,-128,84,-58]])forma(c,`M${x-24} ${CY+y+16} Q${x+dx*.3-14} ${CY+y+dy*.6} ${x+dx} ${CY+y+dy} Q${x+dx*.5+22} ${CY+y+dy*.35} ${x+24} ${CY+y+16} Z`,p,TINTA,9);
+  c.save();c.translate(-104,CY+72);c.rotate(-.5);rr(c,-38,-13,76,26,13,'#FFD9A8',TINTA,7);rr(c,-12,-13,24,26,3,'#F2B478');c.restore()},
+ desastreRopa(c){for(const [x,y,a,b,f] of [[-66,-160,24,20,'#9A6A3A'],[-88,-122,10,9,'#9A6A3A'],[60,-74,26,18,'#C8D44A'],[76,-150,17,13,'#D9402F']]){c.fillStyle=f;c.beginPath();c.ellipse(x,y,a,b,.4,0,TAU);c.fill()}},
+ joya(c,k){for(const [x,y,t] of [[-196,-150,34],[196,-96,26],[-176,96,20]])chispa(c,x,CY+y,t)},
+ joyaRopa(c){for(const z of [-1,1])forma(c,`M0 -214 L${z*62} -246 Q${z*74} -214 ${z*62} -182 Z`,'#FFD23F',TINTA,9);elip(c,0,-214,17,19,'#FF9F1C',TINTA,8)}};
+export function chispa(c,x,y,t,k='#FFF6C9'){forma(c,`M${x} ${y-t} Q${x+t*.16} ${y-t*.16} ${x+t} ${y} Q${x+t*.16} ${y+t*.16} ${x} ${y+t} Q${x-t*.16} ${y+t*.16} ${x-t} ${y} Q${x-t*.16} ${y-t*.16} ${x} ${y-t} Z`,k,TINTA,6)}
 // ---- personaje completo ----
 function uno(c,k,o){const q=quien(k),l=o.l||0,resp=Math.sin(l*2.6)*5,piel=q.k,br=o.brazos||['abajo','abajo'],detras=[],delante=[];
  // pies
@@ -117,7 +128,7 @@ function uno(c,k,o){const q=quien(k),l=o.l||0,resp=Math.sin(l*2.6)*5,piel=q.k,br
  if(k==='tauro'||k==='capricornio'){elip(c,0,CY+82,88,56,q.k2,TINTA,9);if(k==='tauro'){c.fillStyle=os('#F0A98A',.25);for(const z of [-1,1]){c.beginPath();c.ellipse(z*34,CY+58,11,8,0,0,TAU);c.fill()}}else{c.fillStyle=TINTA;c.beginPath();c.ellipse(0,CY+44,20,12,0,0,TAU);c.fill();forma(c,`M-34 ${CY+132} Q0 ${CY+150} 34 ${CY+132} Q20 ${CY+206} 0 ${CY+214} Q-20 ${CY+206} -34 ${CY+132} Z`,q.k2,TINTA,9)}}
  if(k==='cancer'){for(const z of [-1,1]){c.fillStyle=cl(q.k,.45);for(const [x,y,r] of [[96,-104,14],[126,-74,9],[70,-128,9]]){c.beginPath();c.arc(z*x,CY+y,r,0,TAU);c.fill()}}}
  if(k==='piscis'){c.strokeStyle='rgba(20,90,90,.35)';c.lineWidth=7;for(const [x,y] of [[-110,-96],[-76,-116],[108,-92],[74,-116]]){c.beginPath();c.arc(x,CY+y,16,.2,Math.PI-.2);c.stroke()}}
- cara(c,o.cara||'feliz',o,k,piel);if(ADELANTE[k])ADELANTE[k](c,q,o);c.restore();
+ cara(c,o.cara||'feliz',o,k,piel);if(ADELANTE[k])ADELANTE[k](c,q,o);if(FACHA[o.facha])FACHA[o.facha](c,k,q,o);c.restore();if(FACHA[o.facha+'Ropa'])FACHA[o.facha+'Ropa'](c,k,q,o);
  for(const [z,b] of delante)brazo(c,z,b,q,k,o);
  if(br.includes('celular')){const z=br[0]==='celular'?-1:1,[mx,my]=manoDe('celular',z);celular(c,mx-z*16,my-26,.86,{a:-z*.12,...(o.celular||{})})}
  c.restore()}

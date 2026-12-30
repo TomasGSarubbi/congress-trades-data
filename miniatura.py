@@ -9,7 +9,9 @@ from PIL import Image, ImageDraw
 from playwright.sync_api import sync_playwright
 if len(sys.argv) != 3: raise SystemExit(__doc__)
 W, out = sys.argv[1:]; m = json.load(open(W + "/spec.json", encoding="utf-8")).get("miniatura") or {}
-if not m.get("grande") or not m.get("signos"): raise SystemExit("MINIATURA: REVISAR: al bloque le falta 'grande' o 'signos'")
+L = [m.get("antes") or {}, m.get("despues") or {}]
+if not m.get("grande") or not all(x.get("signos") for x in L): raise SystemExit("MINIATURA: REVISAR: faltan 'grande', 'antes' o 'despues' (con sus 'signos')")
+if sorted(x.get("es", "") for x in L) != ["desastre", "joya"]: raise SystemExit("MINIATURA: REVISAR: un lado va con \"es\":\"joya\" y el otro con \"es\":\"desastre\"")
 sv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), type("H3", (H,), {"trabajo": os.path.abspath(W)})); threading.Thread(target=sv.serve_forever, daemon=True).start()
 with sync_playwright() as pw:
     a = ["--no-sandbox", "--disable-dev-shm-usage"]
@@ -28,6 +30,8 @@ for x in cajas:
     if x["px"] < 50: R.append(f"«{x['s']}» queda chico: acortarlo")
 n = len(re.findall(r"\w+", " ".join([m.get("arriba", ""), m["grande"]])))
 if n > 6: R.append(f"{n} palabras en el título: hasta 6")
+if any(len(x["signos"]) > 2 for x in L): R.append("hasta 2 personajes por lado")
+if any(len(re.findall(r"\w+", x.get("texto", ""))) > 3 for x in L): R.append("el cartel de cada lado, hasta 3 palabras")
 if len(re.findall(r"\w+", m.get("pregunta", ""))) > 4: R.append("'pregunta' de hasta 4 palabras")
 im = Image.open(out).convert("RGB"); hoja = Image.new("RGB", (1180, 1000), "#ddd"); z = im.resize((540, 960)); d = ImageDraw.Draw(z)
 d.rectangle((1, 142, 538, 817), outline="#ffd400", width=3); hoja.paste(z, (20, 20)); r = im.crop((0, 570, 2160, 3270)); hoja.paste(r.resize((320, 400)), (590, 20)); hoja.paste(im.resize((150, 267)), (940, 20)); hoja.paste(r.resize((120, 150)), (940, 320))
