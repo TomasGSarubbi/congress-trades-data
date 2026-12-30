@@ -92,7 +92,10 @@ export const escenas=[
  {quieta:true,entra:'circulo',colorEntra:'#2A1166',efectos:q=>[[.05,'whoosh',.4],[q[1],'pop',.5],[q[2],'pop',.5]],dibujo(l,q,d){s6.pinta(l,q,d)}}
 ];
 
-// miniatura (filmar.py miniatura)
-const mm=M.mundo({fondo:['#0FA3BF','#7FE6E0'],piso:'#F7D9A8',centro:1130,area:6},e=>{bano(e,'#33BCD0','#D9F8F6');const k=M.quique();pon(e,k.g,-.75,0,-.3);const m=M.mano();pon(e,m,1.12,.75,1.5,-.05,-.15,-.05);m.scale.setScalar(2.0);m.userData.gesto('abierta');m.userData.arruga(1);
- return (l,q,d,cam)=>{k.pose({l:.6,cara:'susto',mira:[1,.1],giro:.35,izq:'cabeza',der:'abajo'});M.camara(cam,[0,2.4,10.3],[0,1.9,0])}});
-export const miniatura=()=>{mm.pinta(0,[],1);T('NO ES',540,480,200);T('EL AGUA',540,700,270,{color:'#FFD23F'})};
+// miniatura: antes y después (filmar.py miniatura)
+const CM=[[0,2.5,12.6],[0,1.95,0]];
+const mA=M.mundo({fondo:['#6B5A52','#A88D78'],piso:'#7D6A5E',centro:1130,area:6,vineta:.5,fuerza:1.6},e=>{pon(e,M.azulejos('#8A7768','#5E5048'),0,5,-3.2);const k=M.quiqueDesastre();pon(e,k.g,0,0,0);const j=M.jabon('#C86A92');pon(e,j,.1,.72,2.0,.6,.3,-.6);pon(e,M.espuma([[-1.2,.1,1,.26],[-.8,.08,1.4,.16],[1.1,.1,1,.3],[.7,.08,1.5,.18]],'#D8CFC4'),0,0,0);
+ return (l,q,d,cam)=>{k.pose({l:.6,cara:'susto',mira:[.1,-1],giro:.1,cabeceo:.1,izq:[-.95,1.55,1.3],der:[1.0,1.5,1.3],gestoIzq:'abierta',gestoDer:'abierta',cuerpo:[0,0,.1]});M.camara(cam,...CM)}});
+const mB=M.mundo({fondo:['#00A6D6','#7BF0E0'],piso:'#FFD98A',centro:1130,area:6,vineta:.35,fuerza:2.3,contra:'#FFF0A8',contraluz:2.2},e=>{pon(e,M.rayos3('#FFF07A',.6),0,2.6,-3);const k=M.quiqueJoya();pon(e,k.g,0,0,0);k.manos.forEach(m=>m.userData.arruga(1));const j=M.jabon('#FF4F9E');pon(e,j,0,2.0,1.75,.45,0,0);j.scale.setScalar(1);[[-1.2,3.7,.32],[1.25,3.4,.4],[1.35,.9,.26]].forEach(([x,y,r])=>pon(e,M.brillo3(r,'#FFFFFF'),x,y,1));
+ return (l,q,d,cam)=>{k.pose({l:.6,cara:'genio',mira:[0,.1],izq:[-.62,1.12,1.25],der:[1.12,2.5,1.0],gestoIzq:'pinza',gestoDer:'abierta',manoDer:1.7});j.position.set(-.1,1.12,1.6);M.camara(cam,...CM)}});
+export const miniatura=()=>{M.dosMundos(mA,mB);T('RESBALA',282,480,170,{max:420});T('AGARRA',812,480,170,{max:400,color:'#FFD23F'})};

@@ -430,7 +430,6 @@ por video y compartidos.
 
 Cada Short se entrega con su miniatura vertical: `pregunta-clave_AAAA-MM-DD_tema_miniatura.jpg` (9:16, 2160×3840 px, JPG:
 la medida que recomienda la ayuda de YouTube para Shorts; acepta JPG o PNG de hasta 50 MB y de 640 px de alto como mínimo).
-Tiene el mismo estilo que las miniaturas de Cifra Clave: una cifra o palabra gigante, una pregunta, un dibujo y mucho contraste.
 
 **Dónde se ve y cómo se sube.** Desde el 23/11/2026, según anunció YouTube, se puede subir una miniatura propia a los
 Shorts de cualquier canal con la cuenta verificada (antes, solo a los del Programa de socios). La ayuda oficial
@@ -442,15 +441,24 @@ búsqueda, en Inicio y en Suscripciones. Por eso el primer segundo del video sig
 trabaja en todos los otros lugares. Al ser 9:16 con todo lo importante al centro, en principio también sirve de portada
 en Instagram y TikTok (sus medidas no se comprobaron).
 
-(Este párrafo manda sobre lo que diga la tarea de «una cifra gigante, una pregunta y un dibujo genérico».) **Desde el 29/12/2026 la miniatura sale del mismo mundo 3D**, con Quique y el objeto del video. En `escenas.js` se exporta `miniatura` y se corre el mismo comando de siempre
-(`miniatura.py` la detecta sola; no hace falta el bloque `miniatura` del spec):
+(Este párrafo manda sobre lo que diga la tarea de «una cifra gigante, una pregunta y un dibujo genérico».) **Desde el 30/12/2026 la miniatura es siempre un antes y después**, pedido por Laco: el cuadro partido al medio, de un lado
+un desastre y del otro una joya (o al revés, si el tema lo pide). Sale del mismo mundo 3D. En `escenas.js` se exporta `miniatura` y se corre el mismo comando de siempre (`miniatura.py` la detecta sola; no hace falta el bloque `miniatura` del spec).
+Modelos: `lienzo/ejemplos/miniatura-antes-despues.jpg`, y el código al final de `lienzo/ejemplos/dedos-arrugados.js` y de `publicados/2026-12-30_como-funciona-wifi/escenas.js`.
 
 ```js
-const mm=M.mundo({fondo:[…],piso:'…',centro:1130},e=>{ …Quique con una cara fuerte y el objeto gigante al lado…; return (l,q,d,cam)=>{…} });
-export const miniatura=()=>{mm.pinta(0,[],1);T('NO ES',540,480,200);T('EL AGUA',540,700,270,{color:'#FFD23F'})};
+const CM=[[0,2.5,12.6],[0,1.95,0]];                       // la misma cámara de los dos lados
+const mA=M.mundo({fondo:[apagados],piso:'…',centro:1130,area:6,vineta:.5,fuerza:1.6},e=>{const k=M.quiqueDesastre();pon(e,k.g,0,0,0); …el objeto roto, sucio o fallando…; return (l,q,d,cam)=>{k.pose({l:.6,cara:'susto',…});M.camara(cam,...CM)}});
+const mB=M.mundo({fondo:[vivos],piso:'…',centro:1130,area:6,vineta:.35,fuerza:2.3},e=>{pon(e,M.rayos3('#FFF07A',.6),0,2.6,-3);const k=M.quiqueJoya();pon(e,k.g,0,0,0); …el mismo objeto, impecable…; return (l,q,d,cam)=>{k.pose({l:.6,cara:'genio',…});M.camara(cam,...CM)}});
+export const miniatura=()=>{M.dosMundos(mA,mB);T('LENTO',282,480,175,{max:420});T('RÁPIDO',812,480,175,{max:400,color:'#FFD23F'})};
 ```
 
-De 3 a 5 palabras, entre 380 y 800 px de alto, en dos renglones, con el segundo en amarillo; Quique y el objeto debajo, hasta 1540 px. Una sola cara, que se lea en chico (susto, sorpresa, duda).
+- **Una palabra por lado**, opuestas y del mismo largo (LENTO / RÁPIDO, RESBALA / AGARRA), de hasta 7 letras. La de la joya, en amarillo.
+- **El mismo objeto de los dos lados**, para que se compare de un vistazo. Cada mitad muestra unas 5,8 unidades de ancho: Quique va en x=0 y nada importante pasa de ±2.
+- El lado desastre va apagado y marrón o gris; el lado joya, con colores vivos, rayos y `M.brillo3`. Otras piezas: `M.nube` (humo).
+- Los dos lados tienen que ser algo que el video dice. Si el tema no tiene un bien y un mal, sirve «lo que creías» contra «lo que es» (MITO / VERDAD), o antes y ahora.
+- La cara de Quique y el objeto se ven enteros, entre 700 y 1540 px de alto, sin que nada tape los ojos.
+
+La foto de perfil y el banner del canal siguen la misma idea: `python3 kit/lienzo/marca.py <carpeta>` los vuelve a dibujar (`lienzo/marca.js`).
 Valen las reglas y el control de abajo. El bloque `miniatura` del spec y sus dibujos quedan solo como respaldo.
 
 **Respaldo (el camino anterior).** Se agrega un bloque `miniatura` al `spec.json` y se corre `miniatura.py` (paso final de la sección 1):
@@ -479,7 +487,7 @@ Los textos salen siempre en mayúsculas: escribirlos con sus tildes. `python3 ki
 **Reglas.** Salen de la guía oficial de YouTube sobre miniaturas y títulos, de los análisis de miniaturas publicados en
 2026 (vidIQ y otros; son orientativos, no datos oficiales) y de las reglas del canal:
 
-1. **Una sola idea**: una cifra gigante, pocas palabras y un dibujo. Con 3 a 5 palabras rinde mejor; con 6 o más, los
+1. **Una sola idea**: un contraste entre dos lados, pocas palabras y un objeto. Con 3 a 5 palabras rinde mejor; con 6 o más, los
    análisis muestran menos clics.
 2. **Se tiene que leer en chico**: en el celular la miniatura mide lo que una estampilla. Letra gruesa y nada de texto fino.
 3. **Mucho contraste**: cifra clara sobre fondo oscuro y saturado (el script exige 7:1 o más).

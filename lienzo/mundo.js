@@ -139,3 +139,21 @@ export function caida(e,n,pieza,o={}){const L=[];for(let i=0;i<n;i++){const p=pi
 // pared de azulejos detrás
 export function azulejos(k1,k2,o={}){const cv=document.createElement('canvas');cv.width=cv.height=256;const g=cv.getContext('2d');g.fillStyle=k2;g.fillRect(0,0,256,256);g.fillStyle=k1;g.beginPath();g.roundRect(7,7,242,242,20);g.fill();const gr=g.createLinearGradient(0,0,256,256);gr.addColorStop(0,'rgba(255,255,255,.28)');gr.addColorStop(.5,'rgba(255,255,255,0)');g.fillStyle=gr;g.fill();const t=new X.CanvasTexture(cv);t.colorSpace=X.SRGBColorSpace;t.wrapS=t.wrapT=X.RepeatWrapping;t.repeat.set(o.nx||16,o.ny||12);t.anisotropy=8;
  const p=new X.Mesh(new X.PlaneGeometry(o.an||16,o.al||12),new X.MeshStandardMaterial({map:t,roughness:.35,envMapIntensity:.4}));p.receiveShadow=true;return p}
+
+// ================= ANTES Y DESPUÉS (miniaturas, foto y banner del canal) =================
+// Quique hecho un desastre y Quique hecho una joya: mismos huesos, se posan igual que siempre
+export const DESASTRE={piel:'#C58A52',ropa:'#6E6678',bolsillo:'#575063',rulo:'#2B2530',puno:'#A79E8E',zapatos:'#8E8678'};
+export const JOYA={ropa:'#FFB800',bolsillo:'#F09A00',rulo:'#FFC400',puno:'#FFFFFF',zapatos:'#FFFFFF'};
+export function quiqueDesastre(o={}){const k=quique({...DESASTRE,...o}),hol=mat('#3A2E2C',{b:0,r:1}),ven=mat('#FFF1DC',{b:.1,r:.8});
+ for(const [x,y,r] of [[-.62,.42,.17],[-.44,.55,.1],[.66,.3,.13],[-.68,-.12,.1],[.44,-.5,.15],[.62,-.36,.08],[-.36,-.62,.1]]){const p=bola(r,hol,1,.8,.16);p.castShadow=false;p.position.set(...enCara(x,y,.03));p.lookAt(p.position.clone().multiplyScalar(2));k.cab.add(p)}
+ for(const a of [.7,-.7]){const p=caja(.42,.12,.05,ven,.05);p.castShadow=false;p.position.set(...enCara(.4,.66,.07));p.lookAt(p.position.clone().multiplyScalar(2));p.rotateZ(a);k.cab.add(p)}
+ for(const [x,y] of [[-.32,.95],[.1,.8],[.42,1.0]]){const p=bola(.13,hol,1.1,.8,.2);p.castShadow=false;p.position.set(x,y,.68);k.cu.add(p)}
+ return k}
+export function quiqueJoya(o={}){return quique({...JOYA,...o})}
+// humo o nubarrón encima de algo · brillos: estrellas de cuatro puntas
+export const nube=(k='#4B4452',s=1)=>{const g=grupo();[[0,0,.42],[-.45,-.06,.3],[.45,-.04,.33],[-.2,.24,.3],[.24,.25,.33]].forEach(([x,y,r])=>{const b=bola(r,mat(k,{b:0,r:1}));b.position.set(x,y,0);g.add(b)});g.scale.setScalar(s);return g};
+export const brillo3=(r=.3,k='#FFF6C8')=>{const s=new X.Shape();for(let i=0;i<8;i++){const a=i/8*TAU,q=i%2?r*.24:r;s[i?'lineTo':'moveTo'](Math.sin(a)*q,Math.cos(a)*q)}return new X.Mesh(new X.ShapeGeometry(s),plano(k))};
+export function rayos3(k='#FFF2A8',a=.45,n=14){const g=new X.Group();for(let i=0;i<n;i++){const p=new X.Mesh(new X.CircleGeometry(12,3,0,Math.PI/n),plano(k,{a}));p.rotation.z=i/n*TAU;g.add(p)}return g}
+// dosMundos(A,B): A a la izquierda y B a la derecha, cada uno centrado en su mitad, con un corte inclinado
+export function dosMundos(A,B,o={}){const s=o.corte??60,m=W/2,t=o.t||0;[[A,-1],[B,1]].forEach(([w,z])=>{c.save();c.beginPath();c.moveTo(z<0?-60:W+60,-60);c.lineTo(m+s,-60);c.lineTo(m-s,H+60);c.lineTo(z<0?-60:W+60,H+60);c.closePath();c.clip();c.translate(z*W/4,0);w.pinta(t,[],1);c.restore()});
+ c.save();c.strokeStyle='#1A0E1E';c.lineWidth=34;c.beginPath();c.moveTo(m+s,-60);c.lineTo(m-s,H+60);c.stroke();c.strokeStyle='#fff';c.lineWidth=18;c.stroke();c.restore()}

@@ -20,5 +20,6 @@ window.cuadro=t=>{textos.length=0;let i=S.findIndex(s=>t<s.end);if(i<0)i=S.lengt
 window.jpg=(t,k=.95,an=0)=>{cuadro(t);if(!an)return lienzo.toDataURL('image/jpeg',k);const m=document.createElement('canvas');m.width=an;m.height=an*16/9;const x=m.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(lienzo,0,0,m.width,m.height);return m.toDataURL('image/jpeg',k)};
 window.leer=t=>{window.SIN3D=1;try{cuadro(t)}finally{window.SIN3D=0}return textos.slice()};
 window.mini=()=>{textos.length=0;if(!V.miniatura)return null;lienzo.width=W*2;lienzo.height=H*2;if(window.CALIDAD)CALIDAD(2);c.setTransform(2,0,0,2,0,0);V.miniatura();return [lienzo.toDataURL('image/jpeg',.93),textos.map(x=>({...x,x0:x.x0/2,x1:x.x1/2,y0:x.y0/2,y1:x.y1/2,px:x.px/2}))]};
+window.lamina=(n,w,h,q=2)=>{lienzo.width=w;lienzo.height=h;CALIDAD(q);c.setTransform(1,0,0,1,0,0);V[n](c,w,h);return lienzo.toDataURL('image/png')};
 window.LISTO=true;const pr=new URLSearchParams(location.search).get('t');if(pr!==null)cuadro(+pr);
 </script>

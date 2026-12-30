@@ -126,9 +126,10 @@ export const escenas=[
  {quieta:true,entra:'circulo',colorEntra:'#3A1C8C',efectos:q=>[[.05,'whoosh',.4],[q[1],'pop',.5],[q[2],'pop',.5]],dibujo(l,q,d){s7.pinta(l,q,d)}}
 ];
 
-// ---------- miniatura ----------
-const mm=M.mundo({fondo:['#5B1FA8','#FF7A59'],piso:'#E0558A',centro:1130,area:6},e=>{
- const k=M.quique();pon(e,k.g,-.9,0,.2);const mo=microondas();pon(e,mo,1.15,0,.2,0,-.35,0);mo.scale.setScalar(1.05);mo.userData.luz.visible=true;const r=router();pon(e,r,1.1,1.25,.25,0,-.3,0);r.scale.setScalar(.8);
- const R=anillos(e,3,'#7CF3FF');
- return (l,q,d,cam)=>{k.pose({l:.6,cara:'sorpresa',mira:[1,0],giro:.35,izq:'cabeza',der:'senala',gestoDer:'senala'});anillosMover(R,[1.1,2.2,.2],.4,1,1.6);M.camara(cam,[0,2.4,10.3],[0,1.9,0])}});
-export const miniatura=()=>{mm.pinta(0,[],1);T('MISMA ONDA',540,480,190);T('¿EL MICROONDAS?',540,700,150,{color:AM})};
+// ---------- miniatura: antes y después ----------
+const CM=[[0,2.5,12.6],[0,1.95,0]];
+const mA=M.mundo({fondo:['#4A2A2E','#A6553A'],piso:'#6B3A34',centro:1130,area:6,vineta:.5,fuerza:1.6,contra:'#FF8A1F',contraluz:2},e=>{const k=M.quiqueDesastre();pon(e,k.g,-.25,0,-.4);const mo=microondas();pon(e,mo,.75,0,1.1,0,-.3,0);mo.scale.setScalar(.8);mo.userData.luz.visible=true;const r=router('#8A8290');pon(e,r,-1.0,0,1.3,0,.3,0);r.scale.setScalar(.85);const R=anillos(e,3,'#FF8A1F');
+ return (l,q,d,cam)=>{k.pose({l:.6,cara:'enojo',mira:[.4,-.5],giro:.12,izq:'cabeza',der:'cabeza'});anillosMover(R,[.75,1.1,.9],.4,1,1.5);M.camara(cam,...CM)}});
+const mB=M.mundo({fondo:['#2B1FC4','#00C2FF'],piso:'#3FD0F5',centro:1130,area:6,vineta:.35,fuerza:2.3,contra:'#BFF4FF',contraluz:2.2},e=>{pon(e,M.rayos3('#6FE9FF',.5),0,2.6,-3);const k=M.quiqueJoya();pon(e,k.g,0,0,-.2);const r=router();pon(e,r,0,0,1.5);r.scale.setScalar(1.15);const R=anillos(e,3,'#FFFFFF');[[-1.3,3.6,.32],[1.3,2.2,.36]].forEach(([x,y,z])=>pon(e,M.brillo3(z,'#FFFFFF'),x,y,1));
+ return (l,q,d,cam)=>{k.pose({l:.6,cara:'genio',mira:[0,.1],izq:[-1.2,2.75,.6],der:[1.2,2.75,.6],gestoIzq:'abierta',gestoDer:'abierta'});anillosMover(R,[0,1.1,1.2],.4,1,1.5);M.camara(cam,...CM)}});
+export const miniatura=()=>{M.dosMundos(mA,mB);T('LENTO',282,480,175,{max:420});T('RÁPIDO',812,480,175,{max:400,color:AM})};
