@@ -1,21 +1,20 @@
 # Ese Amigo · kit de Shorts
 
-Shorts verticales (1080×1920, 25 a 45 s) de humor de amigos: situaciones que todo grupo vivió, contadas para que se las mandes al que es así.
-Reemplaza a «Cifra Clave» (elegido por el dueño el 29/12/2026). Su pedido: «cosas como de amigos (…) así se pueden mandar y hacer viral, tipo llegás de laburar y
-está el manco de tu amigo eeee ¿jugás?». Sin servicios pagos. El nombre, el lema y el prefijo de archivos salen de `lienzo/marca.json`.
-Esta rama (`amigos-kit`) es independiente: no toca `main` ni los kits de los otros canales.
+Shorts verticales (1080×1920, 25 a 45 s) de humor ácido entre amigos, **para adultos y bien argentinos**, con estética de videojuego de los 2000: cada amigo insoportable es una **misión**.
+Lo pidió el dueño: «más argentino, para grandes y con un humor un poco más ácido» (29/12/2026), y eligió este estilo y este humor el 30/12/2026. Lo que parece para nenes está mal.
+Lema: «Todos tenemos uno. Y es un garca.» Sin servicios pagos. Esta rama (`amigos-kit`) es independiente: no toca `main` ni los kits de los otros canales.
 
 | Archivo | Para qué |
 |---|---|
 | `setup.sh` | Prepara la sesión. Siempre primero; termina en `LISTO`. |
 | `make_audio.py` | Voces, control de pronunciación y tiempos de los subtítulos. |
-| `lienzo/signos.js` | Los personajes, sus caras, brazos y objetos (el nombre del archivo viene del canal de signos). |
-| `lienzo/grupo.jpg` | Cómo se ven los cuatro amigos. Mirarlo antes de escribir. |
-| `lienzo/base.js`, `arte.js` | Textos, fondos, subtítulos, transiciones y dibujos generales. |
-| `lienzo/filmar.py`, `miniatura.py` | Hoja de control y video final; miniatura 2160×3840. |
-| `publicados/2026-12-29_una-sola/` | **El modelo**: guion, código y hoja de cuadros del Short que el dueño aprobó. Marca tono y nivel. |
-| `lienzo/marca.py`, `marca/` | Foto de perfil y banner. |
+| `juego/mundo.js` | **Todo lo que ya está hecho**: personajes, lugares, cosas, luces, cámara y carteles. Leerlo antes de escribir `escenas.js`. |
+| `juego/elenco.jpg` | Cómo se ven los personajes con cada ropa y los diez lugares. |
+| `juego/filmar.py` | Hoja de control, cuadros, video, miniatura y revisión del final. |
+| `juego/sonido.py` | Música y efectos (sintetizados; la lista está al final del archivo). |
+| `publicados/2026-12-29_le-prestaste-50-lucas/` | **El modelo**: guion, código y hoja del Short que el dueño aprobó. Marca tono y nivel. |
 | `registro.json`, `publicados/` | Qué se hizo, para no repetir. |
+| `juego/marca.py`, `marca/` | Foto de perfil y banner. |
 
 ## 1. Producir un video
 ```bash
@@ -24,92 +23,99 @@ bash kit/setup.sh                                        # "LISTO"; límite de 1
 W=$PWD/trabajo; mkdir -p $W                              # escribir $W/spec.json (secciones 2 a 4)
 python3 -I kit/make_audio.py $W/spec.json $W             # en segundo plano, 5 a 10 minutos; "OIDO: N de N", sin "AVISO VOZ"
                                                          # mientras tanto, escribir $W/escenas.js (sección 5)
-python3 kit/lienzo/filmar.py hoja $W                     # "CONTROL OK"; mirar $W/hoja.jpg y corregir
-python3 kit/lienzo/filmar.py cuadro $W 3.2 12.5 20       # mirar $W/cuadros/ a tamaño completo
-python3 kit/lienzo/filmar.py video $W ese-amigo_AAAA-MM-DD_tema.mp4      # una sola vez; termina en "OK"
-python3 kit/render.py sheet ese-amigo_AAAA-MM-DD_tema.mp4 $W/final.jpg   # mirar el archivo final
-python3 kit/miniatura.py $W ese-amigo_AAAA-MM-DD_tema_miniatura.jpg      # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg
+python3 kit/juego/filmar.py hoja $W                      # menos de 1 minuto; "CONTROL OK"; mirar $W/hoja.jpg y corregir
+python3 kit/juego/filmar.py cuadro $W 3.2 12.5 20        # mirar $W/cuadros/ a tamaño completo
+python3 kit/juego/filmar.py video $W ese-amigo_AAAA-MM-DD_tema.mp4                # 2 a 4 minutos, una sola vez; termina en "OK"
+python3 kit/juego/filmar.py mirar ese-amigo_AAAA-MM-DD_tema.mp4 $W/final.jpg      # mirar el archivo final
+python3 kit/juego/filmar.py miniatura $W ese-amigo_AAAA-MM-DD_tema_miniatura.jpg  # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg
 ```
-`AVISO VOZ`: reescribir esa frase en `tts` y volver a correr. `AVISO MOTOR`: salió con la voz de reserva; seguir y decirlo en las notas.
+`AVISO VOZ`: reescribir esa frase en `tts` (otra palabra u otro orden) y volver a correr. `AVISO MOTOR`: salió con la voz de reserva; seguir y decirlo en las notas.
 
 ## 2. Qué se cuenta
-**La vara:** al verlo tenés que pensar en un amigo con nombre y apellido. Si la situación es genérica («los amigos son lo más»), se cambia.
+**La vara:** al verlo tenés que pensar en un amigo con nombre y apellido y querer mandárselo con un «sos vos, pelotudo». Si la situación es genérica, se cambia.
 
-| Día | Serie | Forma |
-|---|---|---|
-| Lunes | `ESE AMIGO` | Un amigo y su manía, en una escena que va empeorando (el modelo) |
-| Martes | `EL GRUPO` | El chat del grupo: globos, audios, el visto, el que contesta tres días después |
-| Miércoles | `ESE AMIGO` | Otro amigo que el del lunes |
-| Jueves | `TIPOS DE AMIGO` | Tres que hay en todo grupo, con el tercero guardado en negro |
-| Viernes | `LA JUNTADA` | El grupo entero: el asado, el fútbol, el viaje, la previa |
+**La forma:** una misión de videojuego sobre algo que le pasa a un adulto con sus amigos: plata, laburo, mudanza, asado, ex, viaje, casamiento, chicos, dormir poco. Tiene nombre («COBRARLE AL RATA»), objetivo,
+una decisión mal tomada, un jefe final y casi siempre termina en MISIÓN FALLIDA.
 
-Ideas de arranque (no hace falta seguirlas; las nuevas tienen que pasar la vara):
-la que dice «estoy llegando» y se está metiendo en la ducha · «después te paso», el que nunca paga su parte · el que manda audios de ocho minutos para decir que sí ·
-el que organiza el asado y no sabe prender el fuego · el que se pone de novio y desaparece · el viaje que el grupo planea hace cinco años · «el último gol gana» cuando ya no hay luz ·
-el que te pidió algo prestado y ahora es de él · el que contesta «jaja» tres días después · el que se duerme en la previa · el que propone juntarse y no va · el que elige la película una hora.
+| Día | Misión del día |
+|---|---|
+| Lunes | Un amigo y su manía, que va empeorando (el modelo) |
+| Martes | El grupo: `hud.chat` con globos, audios de ocho minutos, el visto |
+| Miércoles | Otro amigo que el del lunes |
+| Jueves | Elegí tu personaje: tres tipos que hay en todo grupo, el tercero en negro |
+| Viernes | La juntada: el asado, el fútbol, el viaje, la previa |
 
-- **Tono:** segunda persona («llegás de laburar»), rioplatense con voseo, como se habla entre amigos. Es distinto de los otros canales, que van en español neutro.
-- **Estructura:** escena reconocible en el primer segundo; dos o tres vueltas que la empeoran, cada una más absurda pero posible; un remate seco; un final con cariño (igual vas a estar).
-  El mejor chiste sale de una contradicción concreta: le echa la culpa al sol, y son las tres de la mañana. Un detalle exacto («partida 14», «0 a 22») da más risa que «un montón».
-- **No repetir** (mirar `registro.json`): tema en 60 días, protagonista del video anterior, armado ni remate.
-- Las bromas son propias: no se copian de cuentas ni de memes con autor.
+Ideas de arranque (no hace falta seguirlas): dividir la cuenta y uno tomó agua · la que «está llegando» y se está metiendo en la ducha · el que te pide ayuda para mudarse y no embaló nada · el que volvió con la ex por cuarta vez ·
+el que te invita a su emprendimiento · el viaje que el grupo planea hace cinco años · el que hace el asado y no sabe prender el fuego · «una sola y me voy» un martes a las tres · el que se puso de novio y desapareció ·
+el que te devuelve el auto sin nafta · el testigo del casamiento que perdió los anillos · el que contesta «jaja» tres días después · el que se bajó del fútbol a las 20:55.
 
-**No va:** marcas, juegos, equipos ni famosos reales; insultos y malas palabras (sí «manco», «rata», «colgado»); alcohol o drogas como gracia; burlas por el cuerpo, la salud, el origen, la plata que
-gana alguien o con quién sale; apuestas; política; nada sexual. Al amigo se lo carga, no se lo humilla. Apto para todo público.
+- **Tono:** segunda persona, voseo, como habla un grupo de treinta y pico. Seco y con mala leche, nunca simpático ni de propaganda. El narrador no consuela: te dice «cagón».
+- **El chiste** sale de una contradicción concreta y se **ve** además de oírse: «Viernes, dijo. No dijo de qué año», y el almanaque llega al 37. Un detalle exacto («dos kilos de vacío», «18 cuotas») da más risa que «un montón».
+- **Estructura:** gancho, promesa o trampa, dos o tres vueltas cada una peor, la humillación final, y el que queda como un boludo sos **vos**, que fuiste igual.
+- **Puteadas:** sí, son parte del canal (boludo, pelotudo, cagón, forro, garca, la puta madre), donde pegan más: entre 1 y 3 fuertes por video, las fuertes después del segundo 7. En la mayoría de las frases no, y
+  **ninguna en el título ni en la miniatura**: YouTube le baja o le quita los anuncios (support.google.com/youtube/answer/6162278, leído el 30/12/2026).
+- **No repetir** (mirar `registro.json`): tema en 60 días, protagonista del video anterior, música, primer lugar ni remate. Las bromas son propias.
+
+**No va:** marcas, juegos, equipos, famosos ni personas reales; nada sexual; insultos por el cuerpo, la salud, el origen, la religión, la orientación ni la pobreza (nada de «puto», «mogólico», «villero», «gorda»); chicos en escena;
+drogas; apuestas; política; festejar la violencia o manejar tomado. Al amigo se lo destroza por lo que **hace**, no por lo que es.
 
 ## 3. Personajes y voces
-Los cuatro son fijos y no se rediseñan:
+Son fijos y no se rediseñan. Cambian de ropa: `'rata:playa'`.
 
-| Quién | `signo(c,x,y,s,…)` | Voz | Cómo es |
+| Quién | Nombre en el código y ropa | Voz | Cómo es |
 |---|---|---|---|
-| Vos | `'vos'` | (lo cuenta el narrador) | Vuelve cansado, dice que no y termina yendo |
-| El manco | `'manco'` | `AR2` | Siempre conectado, malísimo, nunca es su culpa |
-| El rata | `'rata'` | `AR3` | «Después te paso» |
-| La Colo | `'llego'` | `AR4` | Siempre «está llegando» |
+| Vos | `vos` casa, laburo, calle, playa | `AR5` | Treinta y pico, cansado, siempre dice «no pasa nada» |
+| El Rata | `rata` casa, playa, fiesta | `AR3` | «Justo estoy sin un mango». Bigote, cadena, remera NO TENGO |
+| El Manco | `manco` casa, calle, cancha | `AR2` | Malísimo a todo y nunca es su culpa. Auriculares, remera UNA MÁS |
+| La Colo | `colo` casa, fiesta, calle | `AR4` | «Estoy llegando» desde su cama. Aros, remera YA LLEGO |
 
-- El narrador es `AR1`. Lo que dice un amigo va en su propia frase: `{"tts":"Dale, una sola y me voy a dormir.","voz":"AR2","enfasis":0.8,"caps":[…]}`. De 2 a 4 frases de amigos por video.
-- **Gritos y sonidos largos («¡Eeeeh!», «jajaja») salen cortados o deformados, y el control los puede dar por buenos.** No escribirlos: usar los de `voces/frases/` con `"audio"`. Hay uno, la marca del manco:
-  `{"tts":"Eeeeeeh, ¿jugás?","voz":"AR2","audio":"voces/frases/eeee-jugas.wav","caps":[["¡Eeeeee!","¡Eeeeeeeeeeeeeeeeeee!"],"*¿Jugás?*"]}`.
-- **Errores del kit (30/12/2026).** Las tildes: el motor lee mal algunas y el control no lo nota porque las ignora («refrescó» sonó «refresco»; «mandáselo», «mandéselo»). Se arregla escribiendo el `tts` con las tildes descompuestas: `unicodedata.normalize('NFKD', frase)`. Y `voces/frases/eeee-jugas.wav` no está en la rama (`.gitignore` deja afuera los `.wav`): hasta que se suba, no usar `"audio"`.
-- `auris:'#36C5EA'` le pone auriculares a cualquiera (el manco siempre los tiene). `joystick(c,x,y,s,{a,color})` dibuja el control.
-- Hace falta otro (un primo, el nuevo del grupo): se suma a `signos.js` con el mismo estilo y se anota acá. El que queda mal parado va rotando y no se elige por su aspecto.
+- El narrador es `AR1` y lleva el relato. Lo que dice alguien va en su propia frase: `{"tts":"Uh, boludo, justo estoy sin un mango.","voz":"AR3","enfasis":0.8,"caps":[…]}`. De 4 a 7 frases de personajes por video. La boca se mueve sola.
+- **Gritos y sonidos largos («¡Eeeeh!», «jajaja») salen mal y el control los puede dar por buenos:** no escribirlos. Hay uno grabado, del Manco: `{"tts":"Eeeeeeh, ¿jugás?","voz":"AR2","audio":"voces/frases/eeee-jugas.wav","caps":[["¡Eeeeee!","¡Eeeeeeeeeeeeeeeeeee!"],"*¿Jugás?*"]}`.
+- Hace falta otro (el suegro, el mozo): `M.crear('mozo', {hair:'bald', skin:'#c98f68', age:55, moustache:true, hairColor:'#333'}, {casa:{top:'shirt', topColor:'#eee'}}, 'AR3')`. Pelo: short, messy, spiky, side, slick, long, bob, bun, pony, afro, grey, bald. Ropa: tee, shirt, suit, hoodie, vest, cardigan, stripes, dress. Si usa una voz que ya tiene dueño, en la frase va además `"quien":"mozo"`.
 
 ## 4. Gancho, cierre y `spec.json`
-**Gancho** (primera escena, hasta 7 s y 24 palabras): la situación, ya empezada, sin saludo ni «¿alguna vez te pasó?». Algo queda en negro con un «?» desde el cuadro 0 y se revela después: el amigo en
-silueta (`S.silueta`), el resultado, el tercero de la lista (`B.incognita`, `B.contador`). Se promete solo lo que se cumple.
+**Gancho** (primera escena, hasta 7 s y 24 palabras): la situación ya empezada, sin saludo, y algo en negro con un «?» que se revela después. «Le prestaste cincuenta lucas al Rata. Esperá a ver qué se compró con tu guita.»
+El nombre de la misión aparece en el primer segundo. Se promete solo lo que se cumple.
 
-**Cierre** (siempre): la voz dice «mandáselo a ese amigo» o una variante, y pregunta algo que se contesta etiquetando: «¿Quién es el manco del grupo?». La escena `outro` lleva `"pregunta"` (hasta 2 renglones de
-16 letras, con `\n`), `"comenta"` (hasta 26 letras, por ejemplo «ETIQUETALO ACÁ ABAJO») y `"footnote":"Contenido de humor. Voces generadas con IA."`. Variar la frase y la pregunta.
+**Cierre** (última escena, siempre): la voz pide etiquetar, mandar o comentar, con mala leche: «Etiquetá al Rata de tu grupo, que hace meses se hace el boludo». Variar la frase.
 
-`spec.json`: copiar la forma del modelo. `series`, `"voice":{"name":"AR1"}`, 75 a 105 palabras, 6 a 9 escenas, la última `outro`. `tts` es lo que se dice, con los números en letras; `caps`, los subtítulos de
-hasta 26 letras con `*lo destacado*`, y `["lo que se ve","lo que se dice"]` si difieren. Los tramos sumados dan la frase. `gap` 0.2 a 0.5. `cta`: `"like"` una vez, a la mitad (`ctaCue`, `ctaText` de hasta 8 letras, `ctaY`).
+`spec.json`: copiar la forma del modelo (`series`, `mision`, `"voice":{"name":"AR1"}`, `scenes`). De 75 a 105 palabras y de 9 a 11 escenas, de 2 a 5 segundos cada una. `tts` es lo que se dice, con los números en letras; `caps`, los subtítulos de
+hasta 20 letras con `*lo destacado*`, y `["lo que se ve","lo que se dice"]` si difieren. Los tramos sumados dan la frase. `gap` 0.12 a 0.35; más largo antes de un remate seco.
 
 ## 5. `escenas.js`
-Una escena por cada una del spec, en orden. `dibujo(l,q,d)`: `l` = segundos de la escena; `q[i]` = cuándo empieza el subtítulo `i` (cuenta los de todas las frases de la escena). No usar segundos fijos.
+Una entrada por escena del spec, en orden. El modelo muestra casi todo: copiar de ahí.
 ```js
-import * as B from '/lienzo/base.js'; import * as A from '/lienzo/arte.js'; import * as S from '/lienzo/signos.js';
-const {c,W,H,T,tag,ez,sp,pop,lerp,Easing}=B;
-S.signo(c,540,1375,1,'manco',{l,cara:'risa',brazos:['cintura','saludo'],mira:1});   // x = centro, y = piso; s = 1 mide 620 px de alto
+import * as M from '/juego/mundo.js'
+const { hud, lugar, actor, cosa, cartel, cara, entre, camara, enMano, enPantalla, enNegro, entra, ease, lerp, clamp } = M
+export const musica = { base: 'cumbia', bpm: 94, tono: 2 }              // barrio, cumbia, previa, suspenso, perreo; tono de -5 a 5
+export default [
+  { sonidos: (s) => [['sel', .1], ['golpe', s.f[1].a]],                   // [efecto, segundo de la escena, …opciones]
+    dibujo(s) {                                                           // u = segundos desde que empezó · d = cuánto dura · k = de 0 a 1 · f[i] = frase {a, b} · q[i] = cuándo empieza cada subtítulo
+      lugar('pieza')                                                      // siempre primero; segundo argumento, otra luz
+      const m = actor('manco', { x: 0, z: -1, do: 'hold', mood: 'laughing' }); enMano(m, 'dos', cosa('joystick'))
+      cara(m, { ang: -.2 + s.k * .15, ancho: .45 }); hud.mision('UNA SOLA', entra(s.u, .1)) } },
+]
+export const miniatura = { dibujo() { … } }                               // sección 6
 ```
-- **Caras:** neutro, feliz, risa, enamorado, triste, llora, enojado, furioso, celoso, duda, sorpresa, picaro, dormido, aburrido, nervioso, orgullo, frio.
-- **Brazos** `[izquierdo, derecho]`: abajo, arriba, saludo, cintura, pecho, celular, ofrecer, cara, cabeza, cruzado, senalar, regalo (sostiene la caja con las dos manos). Otros: `mira` (-1 a 1), `salto`, `giro`, `espejo`, `auris`.
-- **En `signos.js`:** `silueta`, `cabeza` (redonda, para chats y tablas), `globo` (mensaje; `lado` 1 lo mando yo, -1 lo recibo), `escribiendo`, `celular`, `joystick`, `regalo` (caja con moño: `papel`, `cinta`, `estampa`, `texto`, `negro` para la sorpresa, `tapa` para abrirla, `asoma`), `gotita`, `lluvia`, `podio`. No usar `rueda`, `medalla` ni los 12 signos: son de otro canal.
-- **Fondos** en `base.js`: `cielo`, `rayos`, `brillo`, `estrellas`, `focos`, `ciudad`, `mitades`, `ruta`. En el modelo hay silla, reloj, ventana, puerta, muro y celular que suena, para copiar.
-- **Música:** editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive. **Efectos** (1 a 3 por escena): whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping,
-  paper_flip, glitch, shutter, stamp. **Entradas:** corte, destello, barrido, circulo, telon. El remate seco va con `corte` y `quieta:true`.
-- **El cuadro:** título de 160 a 700 px de alto, personaje de 700 a 1375, subtítulo a 1430 (lo pone la página). Nada de texto debajo de 1590.
-- **El personaje actúa lo que dice la voz** y algo cambia cada 1 a 2 segundos. Cada escena con otra paleta y otro lugar; cada video con otra apertura, otra música y otro armado: YouTube no monetiza lo que parece de plantilla.
+- **Lugares** (fondo en z negativo, la cámara entra desde z positivo): barrio (vereda en z de -6 a -3.6), casa, living (del Rata), sala, pieza (del Manco), patio (asado, de noche), cancha, bar, oficina, playa. **Luces:** tarde, dia, noche, casa, tele, monitor, local, fuego.
+- **`actor(quien, {x, z, giro, …})`** · `do`: idle, talk, point, phone, armsUp, hips, crossed, headGrab, hold, show, think, shrug · `mood`: calm, happy, smug, worried, angry, shocked, sad, tired, scared, laughing · `look:[x,y]`, `turn`, `nod`, `tilt`, `lean`, `hop`,
+  `walk: s.u*3` (pasos), `sit: .5` (altura del asiento), `L`/`R: [x,y,z]` (manos: x + es su izquierda; y 0 cadera, .47 hombro, .66 mentón; z hacia adelante), `phone:1`.
+- **Cosas:** `cosa('nombre', {x,y,z,giro,s}, 'id si hay más de una', …opciones)`. Las hay de casa, asado, juego, plata, mudanza, cumpleaños y playa: lista en `COSAS`. `cartel(['HOY NO','SE FÍA'], {x,y,z}, {bg,fg,w,h})` y `pantalla(id, ancho, alto, (g,X,Y)=>…, {x,y,z})` para lo que haga falta. Los carteles del fondo son chistes gratis.
+- **Cámara:** `cara(p,{ang,ancho,X,Y})` primer plano (ancho .3 lejos, .45 normal, .55 encima); `entre(a,b)` los dos, con .5 a .7 m entre ellos; `camara([pos],[mira],fov)` general. Que siempre se mueva un poco: usar `s.k`.
+- **Carteles (`hud`):** mision, objetivo (`'OBJETIVO:|*texto'`), banner, opciones (hasta 3; sube el subtítulo solo), barra, plata, reloj, incognita, chat, texto. Arriba entra uno por vez. Lo del medio para abajo es del subtítulo (y 1330).
+- **Ritmo:** cada escena en otro lugar, otra ropa u otro encuadre que la anterior; dentro de la escena, un cambio cada 1 a 2 segundos (corte, cartel, gesto). El remate seco corta la música: `['silencio', s.f[1].a - .35, .9]`.
+- **Que no parezca plantilla:** YouTube no monetiza lo repetitivo. Cambiar de un video a otro el primer lugar, la música, qué chistes de videojuego se usan (dignidad, jefe final, opciones, plata, mapa…) y cómo termina.
+- Una cosa, ropa o lugar nuevo que sirva para otros días se suma a `mundo.js` con el mismo estilo.
 
-**Control:** ¿se entiende sin sonido?, ¿el cuadro 0 ya muestra la situación?, ¿el remate se ve además de oírse?, ¿nada pisado ni cortado, tildes bien? Corregir antes de filmar.
+**Control:** ¿se entiende sin sonido?, ¿el cuadro 0 ya muestra la situación?, ¿el remate se ve?, ¿alguna cara cortada o tapada?, ¿tildes bien? Corregir antes de filmar.
 
 ## 6. Miniatura
-```json
-"miniatura":{"etiqueta":"MANDÁSELO","arriba":"LLEGÁS DE LABURAR","grande":"¿JUGÁS?","pregunta":"¿LO CONOCÉS?","fondo":"verde",
- "signos":[{"k":"vos","cara":"aburrido","brazos":["abajo","abajo"],"mira":0.6},{"k":"manco","cara":"risa","brazos":["arriba","arriba"]}],"titulo":"…"}
-```
-De 1 a 3 personajes con caras exageradas (`"silueta":true` si es la sorpresa). `arriba` + `grande`: hasta 6 palabras, la frase típica de ese amigo. Fondos: rosa, violeta, azul, verde, rojo, noche; distinto al del video anterior.
+`export const miniatura = { dibujo() {…} }` en el mismo `escenas.js`: un cuadro armado para eso, con una o dos caras exageradas (`entre(a, b, {Y:.5, ancho:.235})`, o `cara(p, {ancho:.4, Y:.5})`) y `hud.titular('50 LUCAS', y, {px, color, ancho})`.
+Hasta 6 palabras, una de 150 px o más, todo entre y 290 y 1575, sin tapar caras y sin puteadas. Otro lugar y otros colores que los del video anterior.
 
 ## 7. Entrega y registro
-Título de hasta 60 letras, como se lo dirías a un amigo; descripción de 2 renglones + «Contenido de humor. Animación hecha con código. Voces generadas con IA.»; 3 a 5 hashtags (`#Shorts #amigos #humor` y el tema).
-Un texto corto para Instagram y TikTok que pida mandárselo a alguien.
-Entrada en `registro.json` con los campos del modelo. Se guardan `spec.json` y `escenas.js` en `publicados/AAAA-MM-DD_tema/`.
+Título de hasta 60 letras, como se lo dirías a un amigo y sin puteadas; descripción de 2 renglones + «Humor para grandes. Animación hecha con código. Voces generadas con IA.»; 3 a 5 hashtags (`#Shorts #humorargentino #amigos` y el tema).
+Un texto corto para Instagram y TikTok que pida etiquetar o mandárselo a alguien.
+Entrada en `registro.json` con los campos del modelo («COBRARLE AL RATA»). Se guardan `spec.json` y `escenas.js` en `publicados/AAAA-MM-DD_tema/`.
+
+`juego/ps2.js` sale de *free-claude-cartoon-skills* (yar-malik, MIT) y `three.module.min.js` de three.js 0.170 (MIT): las licencias están al lado.

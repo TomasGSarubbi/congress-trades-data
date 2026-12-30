@@ -111,7 +111,8 @@ class Chatterbox:
         if voz not in self.refs: self.refs[voz] = dict(np.load(f"{KIT}/voces/{voz}.npz"))
         self.ref = self.refs[voz]
         azar, e = np.random.default_rng(self.TOMAS[toma]), np.array([enfasis or self.enfasis], dtype=np.float32)
-        ids = np.array([self.tok.encode("[es]" + texto).ids], dtype=np.int64)
+        limpio = unicodedata.normalize("NFKD", texto.lower())                      # como el original: con la tilde pegada a la letra lee «refresco» por «refrescó»
+        ids = np.array([self.tok.encode("[es]" + limpio).ids], dtype=np.int64)
         pos = np.where(ids >= self.INI, 0, np.arange(ids.shape[1])[None] - 1).astype(np.int64)
         x = np.concatenate((self.ref["cond"], self.emb.run(None, {"input_ids": ids, "position_ids": pos, "exaggeration": e})[0]), 1)
         n, sale = x.shape[1], [self.INI]

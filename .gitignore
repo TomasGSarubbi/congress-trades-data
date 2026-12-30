@@ -1,5 +1,6 @@
 trabajo/
 *.mp4
 *.wav
+!voces/frases/*.wav
 __pycache__/
 *.pyc

@@ -30,5 +30,23 @@
   "apertura": "vos con gorrito, la torta y el rata en la puerta con una caja en negro",
   "miniatura": "EL RATA TRAJO ¿REGALO? · vos, rata con el regalo y la Colo · azul",
   "nota": "Remate: la vuelve a pedir prestada (28 grados) y el año que viene te la regala otra vez. En escenas.js hay campera (suelta y puesta), gorrito, torta, guirnalda, globos, llaves, cerradura y foto instantánea, para copiar"
+ },
+ {
+  "fecha": "2026-12-29",
+  "serie": "MISIÓN",
+  "mision": "COBRARLE AL RATA",
+  "tema": "le prestaste cincuenta lucas al Rata y se compró una tele",
+  "protagonistas": [
+   "rata",
+   "vos"
+  ],
+  "titulo": "Le prestaste 50 lucas al Rata 💸",
+  "gancho": "la plata que baja a cero y algo enorme en negro en el living del Rata · Le prestaste cincuenta lucas al Rata…",
+  "pregunta_cierre": "Etiquetá al Rata de tu grupo, que hace meses se hace el boludo",
+  "musica": "barrio 92",
+  "apertura": "vos en la puerta del kiosco",
+  "remate": "terminás llevándole vos la carne al asado: MISIÓN FALLIDA",
+  "miniatura": "TE DEBE 50 LUCAS · vos y el Rata · living",
+  "nota": "EL MODELO. Primer Short con estética de videojuego: el dueño eligió este estilo y este humor el 30/12/2026"
  }
 ]

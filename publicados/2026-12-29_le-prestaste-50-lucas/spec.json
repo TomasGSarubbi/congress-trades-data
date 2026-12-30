@@ -1,0 +1,208 @@
+{
+ "series": "MISIÓN", "mision": "COBRARLE AL RATA",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Le prestaste cincuenta lucas al Rata.",
+     "caps": [
+      "Le prestaste",
+      "*cincuenta lucas*",
+      "*al Rata.*"
+     ],
+     "gap": 0.12
+    },
+    {
+     "tts": "Esperá a ver qué se compró con tu guita.",
+     "caps": [
+      "Esperá a ver",
+      "*qué se compró*",
+      "con *tu guita.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "juramento",
+   "lines": [
+    {
+     "tts": "El viernes te las doy, hermano. Te lo juro por mi vieja.",
+     "caps": [
+      "El *viernes* te las doy,",
+      "hermano.",
+      "Te lo juro",
+      "*por mi vieja.*"
+     ],
+     "gap": 0.2,
+     "voz": "AR3",
+     "enfasis": 0.8
+    }
+   ]
+  },
+  {
+   "type": "viernes",
+   "lines": [
+    {
+     "tts": "Viernes, dijo. No dijo de qué año.",
+     "caps": [
+      "*Viernes,* dijo.",
+      "No dijo",
+      "*de qué año.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "pedir",
+   "lines": [
+    {
+     "tts": "Che, Rata, ¿y lo de la guita?",
+     "caps": [
+      "Che, *Rata,*",
+      "¿y lo de *la guita?*"
+     ],
+     "gap": 0.3,
+     "voz": "AR5",
+     "enfasis": 0.7
+    }
+   ]
+  },
+  {
+   "type": "playa",
+   "lines": [
+    {
+     "tts": "Uh, boludo, justo estoy sin un mango.",
+     "caps": [
+      "Uh, *boludo,*",
+      "justo estoy",
+      "*sin un mango.*"
+     ],
+     "gap": 0.25,
+     "voz": "AR3",
+     "enfasis": 0.8
+    },
+    {
+     "tts": "Te lo dijo desde Brasil.",
+     "caps": [
+      "Te lo dijo",
+      "*desde Brasil.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "cagon",
+   "lines": [
+    {
+     "tts": "No, tranqui, no pasa nada.",
+     "caps": [
+      "No, *tranqui,*",
+      "no pasa nada."
+     ],
+     "gap": 0.35,
+     "voz": "AR5",
+     "enfasis": 0.5
+    },
+    {
+     "tts": "Cagón.",
+     "caps": [
+      "*Cagón.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "puerta",
+   "lines": [
+    {
+     "tts": "¡Hermano! Justo te estaba por llamar.",
+     "caps": [
+      "*¡Hermano!*",
+      "Justo te estaba",
+      "*por llamar.*"
+     ],
+     "gap": 0.25,
+     "voz": "AR3",
+     "enfasis": 0.9
+    }
+   ]
+  },
+  {
+   "type": "tele",
+   "lines": [
+    {
+     "tts": "Mirá la nave que me compré.",
+     "caps": [
+      "Mirá *la nave*",
+      "que me compré."
+     ],
+     "gap": 0.3,
+     "voz": "AR3",
+     "enfasis": 0.9
+    },
+    {
+     "tts": "Ochenta y cinco pulgadas de tu plata.",
+     "caps": [
+      "*85 pulgadas*",
+      "*de tu plata.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "asado",
+   "lines": [
+    {
+     "tts": "El domingo vemos el partido acá. Vos traé la carne.",
+     "caps": [
+      "El domingo vemos",
+      "*el partido* acá.",
+      "Vos traé *la carne.*"
+     ],
+     "gap": 0.2,
+     "voz": "AR3",
+     "enfasis": 0.8
+    }
+   ]
+  },
+  {
+   "type": "fuiste",
+   "lines": [
+    {
+     "tts": "Y fuiste. Con la carne. Y el carbón, pelotudo.",
+     "caps": [
+      "Y *fuiste.*",
+      "Con *la carne.*",
+      "Y *el carbón,*",
+      "*pelotudo.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "cierre",
+   "lines": [
+    {
+     "tts": "Etiquetá al Rata de tu grupo, que hace meses se hace el boludo.",
+     "caps": [
+      "*Etiquetá* al Rata",
+      "de *tu grupo,*",
+      "que hace meses",
+      "*se hace el boludo.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  }
+ ]
+}

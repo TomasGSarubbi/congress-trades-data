@@ -1,5 +1,5 @@
-"""Revisa el .mp4 que sale de HyperFrames: 1080x1920, con audio, 25 a 45 s y del largo de la voz.
-Uso:  python3 kit/hf/final.py <carpeta_trabajo> <video.mp4>      -> tiene que terminar en "OK"
+"""Revisa el .mp4 final: 1080x1920, con audio, 25 a 45 s y del largo de la voz.
+Uso:  python3 kit/juego/final.py <carpeta_trabajo> <video.mp4>      -> tiene que terminar en "OK"
 """
 import json, subprocess, sys
 W, out = sys.argv[1:3]
