@@ -1,8 +1,9 @@
-# Ese Amigo · kit de Shorts
+# Todos Tenemos Uno · kit de Shorts
+(Hasta el 30/12/2026 se llamó «Ese Amigo»: lo cambió el dueño.)
 
 Shorts verticales (1080×1920, 25 a 45 s) de humor ácido entre amigos, **para adultos y bien argentinos**, con estética de videojuego de los 2000: cada amigo insoportable es una **misión**.
 Lo pidió el dueño: «más argentino, para grandes y con un humor un poco más ácido» (29/12/2026), y eligió este estilo y este humor el 30/12/2026. Lo que parece para nenes está mal.
-Lema: «Todos tenemos uno. Y es un garca.» Sin servicios pagos. Esta rama (`amigos-kit`) es independiente: no toca `main` ni los kits de los otros canales.
+Lema: «Amistades que empezaron bien.» Sin servicios pagos. Esta rama (`amigos-kit`) es independiente: no toca `main` ni los kits de los otros canales.
 
 | Archivo | Para qué |
 |---|---|
@@ -25,9 +26,9 @@ python3 -I kit/make_audio.py $W/spec.json $W             # en segundo plano, 5 a
                                                          # mientras tanto, escribir $W/escenas.js (sección 5)
 python3 kit/juego/filmar.py hoja $W                      # menos de 1 minuto; "CONTROL OK"; mirar $W/hoja.jpg y corregir
 python3 kit/juego/filmar.py cuadro $W 3.2 12.5 20        # mirar $W/cuadros/ a tamaño completo
-python3 kit/juego/filmar.py video $W ese-amigo_AAAA-MM-DD_tema.mp4                # 2 a 4 minutos, una sola vez; termina en "OK"
-python3 kit/juego/filmar.py mirar ese-amigo_AAAA-MM-DD_tema.mp4 $W/final.jpg      # mirar el archivo final
-python3 kit/juego/filmar.py miniatura $W ese-amigo_AAAA-MM-DD_tema_miniatura.jpg  # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg
+python3 kit/juego/filmar.py video $W todos-tenemos-uno_AAAA-MM-DD_tema.mp4                # 2 a 4 minutos, una sola vez; termina en "OK"
+python3 kit/juego/filmar.py mirar todos-tenemos-uno_AAAA-MM-DD_tema.mp4 $W/final.jpg      # mirar el archivo final
+python3 kit/juego/filmar.py miniatura $W todos-tenemos-uno_AAAA-MM-DD_tema_miniatura.jpg  # "MINIATURA OK"; mirar $W/miniatura_prueba.jpg
 ```
 `AVISO VOZ`: reescribir esa frase en `tts` (otra palabra u otro orden) y volver a correr. `AVISO MOTOR`: salió con la voz de reserva; seguir y decirlo en las notas.
 
@@ -86,7 +87,7 @@ hasta 20 letras con `*lo destacado*`, y `["lo que se ve","lo que se dice"]` si d
 Una entrada por escena del spec, en orden. El modelo muestra casi todo: copiar de ahí.
 ```js
 import * as M from '/juego/mundo.js'
-const { hud, lugar, actor, cosa, cartel, cara, entre, camara, enMano, enPantalla, enNegro, entra, ease, lerp, clamp } = M
+const { hud, lugar, actor, cosa, cartel, cara, entre, antesDespues, camara, enMano, enPantalla, enNegro, entra, ease, lerp, clamp } = M
 export const musica = { base: 'cumbia', bpm: 94, tono: 2 }              // barrio, cumbia, previa, suspenso, perreo; tono de -5 a 5
 export default [
   { sonidos: (s) => [['sel', .1], ['golpe', s.f[1].a]],                   // [efecto, segundo de la escena, …opciones]
@@ -109,12 +110,18 @@ export const miniatura = { dibujo() { … } }                               // s
 
 **Control:** ¿se entiende sin sonido?, ¿el cuadro 0 ya muestra la situación?, ¿el remate se ve?, ¿alguna cara cortada o tapada?, ¿tildes bien? Corregir antes de filmar.
 
-## 6. Miniatura
-`export const miniatura = { dibujo() {…} }` en el mismo `escenas.js`: un cuadro armado para eso, con una o dos caras exageradas (`entre(a, b, {Y:.5, ancho:.235})`, o `cara(p, {ancho:.4, Y:.5})`) y `hud.titular('50 LUCAS', y, {px, color, ancho})`.
-Hasta 6 palabras, una de 150 px o más, todo entre y 290 y 1575, sin tapar caras y sin puteadas. Otro lugar y otros colores que los del video anterior.
+## 6. Miniatura: siempre antes y después
+Pedido del dueño (30/12/2026): el antes es una joya y el después un desastre, o al revés. La diferencia se entiende sin leer: otra ropa, otra cara, otra luz, otra cosa en la mano.
+```js
+export const miniatura = { dibujo() { antesDespues(() => { lugar(…); cara(actor(…), {ancho:.3, Y:.27}) }, () => { lugar(…); cara(actor(…), {ancho:.3, Y:.66}) })
+  hud.titular('21:00', …); hud.titular('00:05', …) } }          // los carteles, después de antesDespues
+```
+Arriba el antes, con luz de día o linda; abajo el después, de noche o en rojo. Un cartel corto en cada mitad que haga el contraste con datos («21:00» / «00:05», «TE PAGO EL VIERNES» / «CUATRO MESES»); si no se entiende solo, «ANTES» y «DESPUÉS».
+Ejemplo: `publicados/2026-12-30_esperar-a-la-colo/escenas.js` (la miniatura de «50 LUCAS» es anterior a este pedido).
+Hasta 6 palabras en total, una de 150 px o más, todo entre y 290 y 1575, sin tapar caras y sin insultos. Otro lugar y otros colores que los del video anterior.
 
 ## 7. Entrega y registro
-Título de hasta 60 letras, como se lo dirías a un amigo y sin puteadas; descripción de 2 renglones + «Humor para grandes. Animación hecha con código. Voces generadas con IA.»; 3 a 5 hashtags (`#Shorts #humorargentino #amigos` y el tema).
+Título de hasta 60 letras, como se lo dirías a un amigo y sin insultos; descripción de 2 renglones, también sin insultos, + «Humor para grandes. Animación hecha con código. Voces generadas con IA.»; 3 a 5 hashtags (`#Shorts #humorargentino #amigos` y el tema).
 Un texto corto para Instagram y TikTok que pida etiquetar o mandárselo a alguien.
 Entrada en `registro.json` con los campos del modelo («COBRARLE AL RATA»). Se guardan `spec.json` y `escenas.js` en `publicados/AAAA-MM-DD_tema/`.
 

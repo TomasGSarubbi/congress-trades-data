@@ -1,0 +1,12 @@
+{"series":"MISIÓN","mision":"ESPERAR A LA COLO","voice":{"name":"AR1"},"scenes":[
+{"type":"gancho","lines":[{"tts":"Quedaron a las nueve.","caps":["Quedaron","*a las nueve.*"],"gap":0.12},{"tts":"Mirá dónde estaba la Colo cuando dijo que estaba llegando.","caps":["Mirá dónde estaba","*la Colo*","cuando dijo que","*estaba llegando.*"],"gap":0.2}]},
+{"type":"chat","lines":[{"tts":"Colo, ¿por dónde andás?","voz":"AR5","enfasis":0.6,"caps":["Colo, *¿por dónde*","*andás?*"],"gap":0.15},{"tts":"Estoy llegando, estoy a cinco.","voz":"AR4","enfasis":0.7,"caps":["*Estoy llegando,*","estoy *a cinco.*"],"gap":0.2}]},
+{"type":"esquina","lines":[{"tts":"Una hora en la puerta. El kiosquero ya te saluda por tu nombre.","caps":["*Una hora*","en la puerta.","El kiosquero ya","te saluda","*por tu nombre.*"],"gap":0.25}]},
+{"type":"excusa","lines":[{"tts":"No sabés el tránsito de mierda que hay.","voz":"AR4","enfasis":0.8,"caps":["No sabés","*el tránsito de mierda*","que hay."],"gap":0.2}]},
+{"type":"verdad","lines":[{"tts":"El tránsito era del sillón a la heladera.","caps":["El tránsito era","*del sillón*","*a la heladera.*"],"gap":0.3}]},
+{"type":"decision","lines":[{"tts":"Podías irte. Te quedaste, pelotudo.","caps":["Podías *irte.*","Te quedaste,","*pelotudo.*"],"gap":0.25}]},
+{"type":"llega","lines":[{"tts":"¡Ay, perdón! ¿Hace mucho que esperás?","voz":"AR4","enfasis":0.9,"caps":["*¡Ay, perdón!*","¿Hace mucho","*que esperás?*"],"gap":0.25}]},
+{"type":"mentira","lines":[{"tts":"No, tranqui, yo también recién llego.","voz":"AR5","enfasis":0.5,"caps":["No, tranqui,","yo también","*recién llego.*"],"gap":0.2},{"tts":"Tres horas, boludo.","caps":["*Tres horas,* boludo."],"gap":0.25}]},
+{"type":"bar","lines":[{"tts":"Bueno, pidamos rápido, que me quiero ir temprano.","voz":"AR4","enfasis":0.7,"caps":["Bueno, pidamos","rápido, que","*me quiero ir*","*temprano.*"],"gap":0.3}]},
+{"type":"cierre","lines":[{"tts":"Mandáselo a la que siempre está llegando. Total, lo va a ver mañana.","caps":["*Mandáselo* a la que","siempre está","*llegando.*","Total, lo va a ver","*mañana.*"],"gap":0.2}]}
+]}

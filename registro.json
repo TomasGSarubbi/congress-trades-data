@@ -48,5 +48,23 @@
   "remate": "terminás llevándole vos la carne al asado: MISIÓN FALLIDA",
   "miniatura": "TE DEBE 50 LUCAS · vos y el Rata · living",
   "nota": "EL MODELO. Primer Short con estética de videojuego: el dueño eligió este estilo y este humor el 30/12/2026"
+ },
+ {
+  "fecha": "2026-12-30",
+  "serie": "MISIÓN",
+  "mision": "ESPERAR A LA COLO",
+  "tema": "la amiga que dice «estoy llegando» desde el sillón y te deja tres horas en la puerta",
+  "protagonistas": [
+   "colo",
+   "vos"
+  ],
+  "titulo": "Tu amiga dijo «estoy llegando» hace 3 horas ⏰",
+  "gancho": "vos esperando a las 21:00 y la Colo en negro en su sillón · Quedaron a las nueve. Mirá dónde estaba la Colo…",
+  "pregunta_cierre": "Mandáselo a la que siempre está llegando. Total, lo va a ver mañana",
+  "musica": "cumbia 96 (tono -2)",
+  "apertura": "vos en la puerta del kiosco de noche",
+  "remate": "le decís «yo también recién llego» y se va a la media hora: MISIÓN FALLIDA",
+  "miniatura": "ANTES Y DESPUÉS · 21:00 de día y 00:05 de noche, la misma cara · kiosco",
+  "nota": "Ejemplo de miniatura antes y después. Extra: el kiosquero (en su escenas.js)"
  }
 ]

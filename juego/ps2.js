@@ -1,5 +1,5 @@
 // ps2.js: early-2000s console look for Three.js Shorts (free-claude-cartoon-skills). Everything is drawn in code, no downloads.
-// Kit «Ese Amigo»: copia de skills/ps2-style-short (yar-malik/free-claude-cartoon-skills, MIT) con carteles en castellano, ropa más nítida y color de cejas aparte (brow).
+// Kit «Todos Tenemos Uno»: copia de skills/ps2-style-short (yar-malik/free-claude-cartoon-skills, MIT) con carteles en castellano, ropa más nítida y color de cejas aparte (brow).
 //   import * as G from './ps2.js'
 //   const game = G.game({ mood: 'sunset' })                     // renderer + soft low-res picture + glow + HUD canvas
 //   const P = G.person({ name: 'DEV', hair: 'short', top: 'hoodie' }); game.scene.add(P.root)
