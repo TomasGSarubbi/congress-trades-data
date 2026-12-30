@@ -6,7 +6,14 @@
     <description>Congressional stock trades, tracked daily.</description>
     <language>en</language>
     <atom:link href="https://tomasgsarubbi.github.io/congress-trades-data/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>17 congressional trades disclosed on 30 Dec 2026</title>
+      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
+      <guid isPermaLink="false">capitol-radar-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>17 trades disclosed by 1 member (6 buys, 11 sells). Largest: Richard Blumenthal — MH Four Winds LLCCompany:MH Four Winds LLC (New York, NY)Description:Partnership, SELL · partial, $250,001 – $500,000.</description>
+    </item>
     <item>
       <title>3 congressional trades disclosed on 28 Dec 2026</title>
       <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">capitol-radar-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
       <description>8 trades disclosed by 1 member (2 buys, 6 sells). Largest: Byron Donalds — Autodesk, Inc. - Common Stock (ADSK), SELL, $1,001 – $15,000.</description>
-    </item>
-    <item>
-      <title>20 congressional trades disclosed on 13 Nov 2026</title>
-      <link>https://tomasgsarubbi.github.io/congress-trades-data/</link>
-      <guid isPermaLink="false">capitol-radar-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description>20 trades disclosed by 4 members (12 buys, 8 sells). Largest: Scott H. Peters — U.S. Treasury Bill, SELL, $500,001 – $1,000,000.</description>
     </item>
   </channel>
 </rss>
