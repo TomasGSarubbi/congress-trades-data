@@ -108,7 +108,8 @@ class Chatterbox:
 
     def decir(self, texto, toma=0):
         azar, e = np.random.default_rng(self.TOMAS[toma]), np.array([self.enfasis], dtype=np.float32)
-        ids = np.array([self.tok.encode("[es]" + texto).ids], dtype=np.int64)
+        # el modelo se entrenó con minúsculas y las tildes separadas (NFKD): sin esto lee mal algunas («refrescó» suena «refresco»)
+        ids = np.array([self.tok.encode("[es]" + unicodedata.normalize("NFKD", texto.lower())).ids], dtype=np.int64)
         pos = np.where(ids >= self.INI, 0, np.arange(ids.shape[1])[None] - 1).astype(np.int64)
         x = np.concatenate((self.ref["cond"], self.emb.run(None, {"input_ids": ids, "position_ids": pos, "exaggeration": e})[0]), 1)
         n, sale = x.shape[1], [self.INI]
