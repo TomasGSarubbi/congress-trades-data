@@ -150,7 +150,7 @@ tildes y signos bien. 25 a 45 segundos. Corregir antes de filmar.
  "signos":[{"k":"piscis","cara":"enamorado","brazos":["pecho","pecho"]},{"k":"cancer","cara":"llora"}],"titulo":"…"}
 ```
 De 1 a 3 personajes (signos, `el`, `ella`) con caras exageradas (`"silueta":true` si es la respuesta; `"roto":true` parte el corazón cuando son dos). `arriba` + `grande`: hasta 6 palabras. Fondos: rosa,
-violeta, azul, verde, rojo, noche; distinto al del video anterior. Es honesta: no promete ni revela la respuesta.
+violeta, azul, verde, rojo, noche; distinto al del video anterior. Si `series` es `PAREJA`, el fondo lleva corazones en vez de la rueda del zodiaco. Es honesta: no promete ni revela la respuesta.
 
 ## 7. Entrega y registro
 Título de hasta 60 letras; descripción de 2 renglones + «Contenido de entretenimiento, según la astrología popular. Animación hecha con código. Voz generada con IA.» (en `PAREJA`, «Contenido de humor.» en lugar de la primera frase);

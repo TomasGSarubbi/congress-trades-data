@@ -108,7 +108,8 @@ class Chatterbox:
 
     def decir(self, texto, toma=0):
         azar, e = np.random.default_rng(self.TOMAS[toma]), np.array([self.enfasis], dtype=np.float32)
-        ids = np.array([self.tok.encode("[es]" + texto).ids], dtype=np.int64)
+        # El modelo aprendio con minusculas y con la tilde como signo aparte; sin esto se come tildes (refrescó -> refresco)
+        ids = np.array([self.tok.encode("[es]" + unicodedata.normalize("NFKD", texto.lower())).ids], dtype=np.int64)
         pos = np.where(ids >= self.INI, 0, np.arange(ids.shape[1])[None] - 1).astype(np.int64)
         x = np.concatenate((self.ref["cond"], self.emb.run(None, {"input_ids": ids, "position_ids": pos, "exaggeration": e})[0]), 1)
         n, sale = x.shape[1], [self.INI]
@@ -169,6 +170,7 @@ def palabras(t):
 
 def clave(w):
     """Clave fonetica aproximada (b=v, s=z=ce, k=c=qu, y=ll=i, sin h): 'Discóveri' y 'Discovery' coinciden."""
+    w = re.sub(r"^s(?=[cptk])", "es", w)                                      # 'Scorpio' y 'Escorpio' suenan igual
     w = re.sub(r"qu(?=[ei])", "k", w); w = re.sub(r"gu(?=[ei])", "g", w)
     w = re.sub(r"c(?=[ei])", "s", w); w = re.sub(r"g(?=[ei])", "j", w)
     w = w.replace("ch", "#").replace("ll", "y").replace("h", "").replace("#", "ch")
