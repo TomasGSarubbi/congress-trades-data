@@ -102,7 +102,7 @@ function cara(c,nom,o,k,piel){const [oj,[cy,inc],bo]=CARAS[nom]||CARAS.neutro,l=
 export function corazon(c,x,y,t,k='#FF2D6B',o={}){c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(t/50,t/50);const p=new Path2D('M0 42 C-46 8 -50 -12 -44 -26 C-36 -46 -10 -44 0 -22 C10 -44 36 -46 44 -26 C50 -12 46 8 0 42 Z');if(o.borde!==false&&t>50){c.strokeStyle=o.borde||TINTA;c.lineWidth=o.g||9*50/t+3;c.lineJoin='round';c.stroke(p)}c.fillStyle=k;c.fill(p);c.fillStyle='rgba(255,255,255,.5)';c.beginPath();c.ellipse(-25,-20,7,11,.6,0,TAU);c.fill();if(o.roto){c.strokeStyle=o.borde||TINTA;c.lineWidth=6;c.beginPath();c.moveTo(2,-24);c.lineTo(-9,-8);c.lineTo(9,6);c.lineTo(-5,20);c.lineTo(0,40);c.stroke()}c.restore()}
 export function gotita(c,x,y,r,k='#5CC3FF'){c.fillStyle=k;c.beginPath();c.moveTo(x,y-r*1.7);c.quadraticCurveTo(x+r*1.1,y-r*.3,x+r,y);c.arc(x,y,r,0,Math.PI);c.quadraticCurveTo(x-r*1.1,y-r*.3,x,y-r*1.7);c.fill()}
 // ---- brazos: posición de la mano (lado derecho; el izquierdo es espejo) y codo ----
-const BRAZO={abajo:[172,-104,176,-180],arriba:[236,-520,232,-330],saludo:[262,-440,236,-270],cintura:[112,-128,226,-176],pecho:[34,-168,176,-128],celular:[92,-206,190,-120],ofrecer:[226,-206,190,-140],cara:[118,-300,218,-176],cabeza:[150,-478,262,-330],cruzado:[-54,-166,166,-120],senalar:[272,-262,190,-190]};
+const BRAZO={abajo:[172,-104,176,-180],arriba:[236,-520,232,-330],saludo:[262,-440,236,-270],cintura:[112,-128,226,-176],pecho:[34,-168,176,-128],celular:[92,-206,190,-120],ofrecer:[226,-206,190,-140],cara:[118,-300,218,-176],cabeza:[150,-478,262,-330],cruzado:[-54,-166,166,-120],senalar:[272,-262,190,-190],regalo:[120,-104,214,-146]};
 export const BRAZOS_NOMBRES=Object.keys(BRAZO);
 export const manoDe=(nom,z)=>{const b=BRAZO[nom]||BRAZO.abajo;return [z*b[0],b[1]]};
 function brazo(c,z,nom,q,k,o){const [hx,hy,ex,ey]=BRAZO[nom]||BRAZO.abajo,l=o.l||0,m=nom==='saludo'?Math.sin(l*9)*26:nom==='arriba'?Math.sin(l*7+z)*12:0,X=z*(hx+m),Y=hy,p=`M${z*96} -214 Q${z*ex} ${ey} ${X} ${Y}`;
@@ -112,6 +112,13 @@ function brazo(c,z,nom,q,k,o){const [hx,hy,ex,ey]=BRAZO[nom]||BRAZO.abajo,l=o.l|
 export function celular(c,x,y,s,o={}){c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(s,s);rr(c,-46,-84,92,168,18,'#1B1030',TINTA,9);rr(c,-36,-70,72,140,8,o.pantalla||'#BFF3FF');if(o.dibujo)o.dibujo(c);else corazon(c,0,0,24);c.restore()}
 // ---- cosas de amigos ----
 export function joystick(c,x,y,s,o={}){c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(s,s);const k=o.color||'#F4F1FF';forma(c,'M-70 -50 C-120 -56 -150 10 -146 62 C-142 100 -104 98 -84 66 L-62 40 H62 L84 66 C104 98 142 100 146 62 C150 10 120 -56 70 -50 Z',k,TINTA,o.g||11);c.strokeStyle=TINTA;c.lineWidth=14;c.lineCap='round';c.beginPath();c.moveTo(-98,0);c.lineTo(-54,0);c.moveTo(-76,-22);c.lineTo(-76,22);c.stroke();[['#FF3B57',76,-22],['#FFC933',98,0],['#36C5EA',54,0],['#22B573',76,22]].forEach(([q,a,b])=>{c.fillStyle=q;c.beginPath();c.arc(a,b,11,0,TAU);c.fill()});c.restore()}
+// regalo con moño; x centro, y piso, 240 de ancho. papel y cinta (null = sin cinta), estampa (función que dibuja el papel), texto (va en una etiqueta: «?»),
+// negro:'#0B0614' (la sorpresa en sombra, con borde claro), tapa:[dx,dy,giro] para abrirlo (null = sin tapa), asoma (función: lo que sale entre caja y tapa). En las manos: brazos:['regalo','regalo'], regalo:{…}
+export function regalo(c,x,y,s,o={}){if(s<=.01)return;c.save();c.translate(x,y);c.rotate(o.a||0);c.scale(s,s);const N=o.negro,k=N||o.papel||'#FF4F6A',z=N||o.cinta||'#FFE05C',b=N?o.borde||'#FFE14D':TINTA,g=N?7:G;
+ const parte=(X,Y,w,h,t)=>{rr(c,X,Y,w,h,12,k);if(!N){c.save();c.beginPath();c.roundRect(X,Y,w,h,12);c.clip();if(o.estampa)o.estampa(c,t);if(o.cinta!==null){c.fillStyle=z;c.fillRect(-21,Y,42,h);c.fillStyle=TINTA;c.fillRect(-25,Y,8,h);c.fillRect(17,Y,8,h)}c.fillStyle='rgba(20,5,30,.16)';c.fillRect(X,t?Y+h-12:Y,w,t?12:18);c.restore()}rr(c,X,Y,w,h,12,null,b,g)};
+ parte(-120,-180,240,180,false);if(o.asoma)o.asoma(c);
+ if(o.tapa!==null){const [dx,dy,a]=o.tapa||[0,0,0];c.save();c.translate(dx,-176+dy);c.rotate(a);esp(c,()=>forma(c,'M4 -54 C20 -128 112 -124 96 -72 C86 -44 40 -44 4 -54 Z',z,b,g*.8));parte(-138,-52,276,58,true);elip(c,0,-58,22,19,z,b,g*.8);c.restore()}
+ if(o.texto){if(!N)elip(c,0,-86,58,58,'#fff',TINTA,8);c.font=`400 ${N?150:92}px ${F}`;c.textAlign='center';c.fillStyle=o.tinta||(N?'#FFE14D':TINTA);c.fillText(o.texto,0,-86+(N?54:33))}c.restore()}
 // auriculares con micrófono; col = color
 function auris(c,col){const k=typeof col==='string'?col:'#FF3D8B';for(const [g,z] of [[44,TINTA],[24,k]]){c.strokeStyle=z;c.lineWidth=g;c.lineCap='round';c.beginPath();c.arc(0,CY-6,R+24,Math.PI*1.04,Math.PI*1.96);c.stroke()}
  forma(c,`M-184 ${CY+44} C-180 ${CY+120} -130 ${CY+128} -84 ${CY+118}`,null,TINTA,22);forma(c,`M-184 ${CY+44} C-180 ${CY+120} -130 ${CY+128} -84 ${CY+118}`,null,'#5B5470',8);elip(c,-78,CY+116,20,15,'#3A3350',TINTA,8);
@@ -139,6 +146,7 @@ function uno(c,k,o){const q=quien(k),l=o.l||0,resp=Math.sin(l*2.6)*5,piel=q.k,br
  if(k==='cancer'){for(const z of [-1,1]){c.fillStyle=cl(q.k,.45);for(const [x,y,r] of [[96,-104,14],[126,-74,9],[70,-128,9]]){c.beginPath();c.arc(z*x,CY+y,r,0,TAU);c.fill()}}}
  if(k==='piscis'){c.strokeStyle='rgba(20,90,90,.35)';c.lineWidth=7;for(const [x,y] of [[-110,-96],[-76,-116],[108,-92],[74,-116]]){c.beginPath();c.arc(x,CY+y,16,.2,Math.PI-.2);c.stroke()}}
  cara(c,o.cara||'feliz',o,k,piel);if(ADELANTE[k])ADELANTE[k](c,q,o);if(o.auris??(k==='manco'))auris(c,o.auris);c.restore();
+ if(br.includes('regalo'))regalo(c,0,-18,.92,{texto:'?',...(o.regalo||{})});
  for(const [z,b] of delante)brazo(c,z,b,q,k,o);
  if(br.includes('celular')){const z=br[0]==='celular'?-1:1,[mx,my]=manoDe('celular',z);celular(c,mx-z*16,my-26,.86,{a:-z*.12,...(o.celular||{})})}
  c.restore()}

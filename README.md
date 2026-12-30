@@ -70,6 +70,7 @@ Los cuatro son fijos y no se rediseñan:
 - El narrador es `AR1`. Lo que dice un amigo va en su propia frase: `{"tts":"Dale, una sola y me voy a dormir.","voz":"AR2","enfasis":0.8,"caps":[…]}`. De 2 a 4 frases de amigos por video.
 - **Gritos y sonidos largos («¡Eeeeh!», «jajaja») salen cortados o deformados, y el control los puede dar por buenos.** No escribirlos: usar los de `voces/frases/` con `"audio"`. Hay uno, la marca del manco:
   `{"tts":"Eeeeeeh, ¿jugás?","voz":"AR2","audio":"voces/frases/eeee-jugas.wav","caps":[["¡Eeeeee!","¡Eeeeeeeeeeeeeeeeeee!"],"*¿Jugás?*"]}`.
+- **Errores del kit (30/12/2026).** Las tildes: el motor lee mal algunas y el control no lo nota porque las ignora («refrescó» sonó «refresco»; «mandáselo», «mandéselo»). Se arregla escribiendo el `tts` con las tildes descompuestas: `unicodedata.normalize('NFKD', frase)`. Y `voces/frases/eeee-jugas.wav` no está en la rama (`.gitignore` deja afuera los `.wav`): hasta que se suba, no usar `"audio"`.
 - `auris:'#36C5EA'` le pone auriculares a cualquiera (el manco siempre los tiene). `joystick(c,x,y,s,{a,color})` dibuja el control.
 - Hace falta otro (un primo, el nuevo del grupo): se suma a `signos.js` con el mismo estilo y se anota acá. El que queda mal parado va rotando y no se elige por su aspecto.
 
@@ -91,8 +92,8 @@ const {c,W,H,T,tag,ez,sp,pop,lerp,Easing}=B;
 S.signo(c,540,1375,1,'manco',{l,cara:'risa',brazos:['cintura','saludo'],mira:1});   // x = centro, y = piso; s = 1 mide 620 px de alto
 ```
 - **Caras:** neutro, feliz, risa, enamorado, triste, llora, enojado, furioso, celoso, duda, sorpresa, picaro, dormido, aburrido, nervioso, orgullo, frio.
-- **Brazos** `[izquierdo, derecho]`: abajo, arriba, saludo, cintura, pecho, celular, ofrecer, cara, cabeza, cruzado, senalar. Otros: `mira` (-1 a 1), `salto`, `giro`, `espejo`, `auris`.
-- **En `signos.js`:** `silueta`, `cabeza` (redonda, para chats y tablas), `globo` (mensaje; `lado` 1 lo mando yo, -1 lo recibo), `escribiendo`, `celular`, `joystick`, `gotita`, `lluvia`, `podio`. No usar `rueda`, `medalla` ni los 12 signos: son de otro canal.
+- **Brazos** `[izquierdo, derecho]`: abajo, arriba, saludo, cintura, pecho, celular, ofrecer, cara, cabeza, cruzado, senalar, regalo (sostiene la caja con las dos manos). Otros: `mira` (-1 a 1), `salto`, `giro`, `espejo`, `auris`.
+- **En `signos.js`:** `silueta`, `cabeza` (redonda, para chats y tablas), `globo` (mensaje; `lado` 1 lo mando yo, -1 lo recibo), `escribiendo`, `celular`, `joystick`, `regalo` (caja con moño: `papel`, `cinta`, `estampa`, `texto`, `negro` para la sorpresa, `tapa` para abrirla, `asoma`), `gotita`, `lluvia`, `podio`. No usar `rueda`, `medalla` ni los 12 signos: son de otro canal.
 - **Fondos** en `base.js`: `cielo`, `rayos`, `brillo`, `estrellas`, `focos`, `ciudad`, `mitades`, `ruta`. En el modelo hay silla, reloj, ventana, puerta, muro y celular que suena, para copiar.
 - **Música:** editorial_pulse, minimal_pad, cyber_grid, docu_drone, bento_warm, finance_drive. **Efectos** (1 a 3 por escena): whoosh, pop, click, keystroke, marker, riser, sub_drop, chime, radar_ping,
   paper_flip, glitch, shutter, stamp. **Entradas:** corte, destello, barrido, circulo, telon. El remate seco va con `corte` y `quieta:true`.

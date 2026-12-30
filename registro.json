@@ -14,5 +14,21 @@
   "apertura": "vos en la puerta y el celular sonando",
   "miniatura": "LLEGÁS DE LABURAR ¿JUGÁS? · vos y manco · verde",
   "nota": "Short de prueba con el que el dueño aprobó el canal"
+ },
+ {
+  "fecha": "2026-12-30",
+  "serie": "ESE AMIGO",
+  "tema": "el rata que por primera vez te hace un regalo de cumpleaños, y es la campera que vos le prestaste en mayo",
+  "protagonistas": [
+   "rata",
+   "vos"
+  ],
+  "titulo": "El día que el rata de tu amigo trajo regalo 🎁",
+  "gancho": "escena del cumpleaños con el rata en la puerta y el regalo en negro · Es tu cumpleaños, y el rata de tu amigo, por primera vez, trajo regalo…",
+  "pregunta_cierre": "¿Quién tiene tu campera?",
+  "musica": "bento_warm",
+  "apertura": "vos con gorrito, la torta y el rata en la puerta con una caja en negro",
+  "miniatura": "EL RATA TRAJO ¿REGALO? · vos, rata con el regalo y la Colo · azul",
+  "nota": "Remate: la vuelve a pedir prestada (28 grados) y el año que viene te la regala otra vez. En escenas.js hay campera (suelta y puesta), gorrito, torta, guirnalda, globos, llaves, cerradura y foto instantánea, para copiar"
  }
 ]

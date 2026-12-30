@@ -1,0 +1,226 @@
+{
+ "series": "ESE AMIGO",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Es tu cumpleaños, y el rata de tu amigo, por primera vez, trajo regalo.",
+     "caps": [
+      "Es *tu cumpleaños,*",
+      "y *el rata* de tu amigo,",
+      "por *primera vez,*",
+      "*trajo regalo.*"
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "Es una pavada, no es nada.",
+     "voz": "AR3",
+     "enfasis": 0.8,
+     "caps": [
+      "Es *una pavada,*",
+      "no es nada."
+     ],
+     "gap": 0.35,
+     "toma": 3
+    }
+   ]
+  },
+  {
+   "type": "papel",
+   "lines": [
+    {
+     "tts": "El papel dice: feliz día, mamá.",
+     "caps": [
+      "El papel dice:",
+      "*feliz día, mamá.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "abre",
+   "lines": [
+    {
+     "tts": "Lo abrís, y es una campera. Justo tu talle, justo tu color.",
+     "caps": [
+      "Lo abrís,",
+      "y es *una campera.*",
+      "Justo *tu talle,*",
+      "justo *tu color.*"
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "remate",
+   "lines": [
+    {
+     "tts": "Justo tu campera.",
+     "enfasis": 0.4,
+     "caps": [
+      "Justo *tu campera.*"
+     ],
+     "gap": 0.45,
+     "toma": 3
+    },
+    {
+     "tts": "La que le prestaste en mayo.",
+     "caps": [
+      "La que le prestaste",
+      "*en mayo.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "descaro",
+   "lines": [
+    {
+     "tts": "La vi y pensé en vos.",
+     "voz": "AR3",
+     "enfasis": 0.8,
+     "caps": [
+      "La vi",
+      "y *pensé en vos.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "bolsillo",
+   "cta": "like",
+   "ctaCue": 1,
+   "ctaText": "TAL CUAL",
+   "ctaY": 1235,
+   "lines": [
+    {
+     "tts": "En el bolsillo, las llaves de tu casa.",
+     "caps": [
+      "En *el bolsillo,*",
+      "*las llaves* de tu casa."
+     ],
+     "gap": 0.35
+    },
+    {
+     "tts": "En junio cambiaste la cerradura.",
+     "caps": [
+      "En junio cambiaste",
+      "*la cerradura.*"
+     ],
+     "gap": 0.35
+    }
+   ],
+   "ctaDur": 1.65
+  },
+  {
+   "type": "despedida",
+   "lines": [
+    {
+     "tts": "Y cuando se va, te abraza.",
+     "caps": [
+      "Y cuando *se va,*",
+      "te *abraza.*"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "Che, refrescó. ¿Me la prestás?",
+     "voz": "AR3",
+     "enfasis": 0.8,
+     "caps": [
+      "Che, *refrescó.*",
+      "*¿Me la prestás?*"
+     ],
+     "gap": 0.4,
+     "toma": 1
+    }
+   ]
+  },
+  {
+   "type": "vuelta",
+   "lines": [
+    {
+     "tts": "Y se la prestás, porque lo querés.",
+     "caps": [
+      "Y *se la prestás,*",
+      "porque *lo querés.*"
+     ],
+     "gap": 0.3,
+     "toma": 2
+    },
+    {
+     "tts": "Y adiviná qué te regala el año que viene.",
+     "caps": [
+      "Y adiviná *qué te regala*",
+      "el año que viene."
+     ],
+     "gap": 0.45,
+     "toma": 2
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "pregunta": "¿QUIÉN TIENE\nTU CAMPERA?",
+   "comenta": "ETIQUETALO Y QUE DEVUELVA",
+   "footnote": "Contenido de humor. Voces generadas con IA.",
+   "lines": [
+    {
+     "tts": "Mandáselo a ese amigo, y etiquetalo: ¿quién tiene tu campera?",
+     "caps": [
+      "Mandáselo a *ese amigo,*",
+      "y *etiquetalo:*",
+      "¿quién tiene",
+      "*tu campera?*"
+     ],
+     "gap": 0.3,
+     "toma": 1
+    }
+   ]
+  }
+ ],
+ "miniatura": {
+  "etiqueta": "MANDÁSELO",
+  "arriba": "EL RATA TRAJO",
+  "grande": "¿REGALO?",
+  "fondo": "azul",
+  "signos": [
+   {
+    "k": "vos",
+    "cara": "sorpresa",
+    "brazos": [
+     "cabeza",
+     "abajo"
+    ],
+    "mira": 0.8
+   },
+   {
+    "k": "rata",
+    "cara": "picaro",
+    "brazos": [
+     "regalo",
+     "regalo"
+    ]
+   },
+   {
+    "k": "llego",
+    "cara": "sorpresa",
+    "brazos": [
+     "abajo",
+     "cara"
+    ],
+    "mira": -0.8
+   }
+  ],
+  "titulo": "El rata de tu amigo te trajo un regalo 🎁"
+ }
+}
