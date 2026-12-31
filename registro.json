@@ -66,5 +66,24 @@
   "remate": "le decís «yo también recién llego» y se va a la media hora: MISIÓN FALLIDA",
   "miniatura": "ANTES Y DESPUÉS · 21:00 de día y 00:05 de noche, la misma cara · kiosco",
   "nota": "Ejemplo de miniatura antes y después. Extra: el kiosquero (en su escenas.js)"
+ },
+ {
+  "fecha": "2026-12-31",
+  "serie": "MISIÓN",
+  "mision": "SOBREVIVIR AL 31",
+  "tema": "elegí tu personaje de Año Nuevo: el que lleva el hielo, el que descorcha y te rompe la tele, y vos, que pusiste la casa",
+  "protagonistas": [
+   "rata",
+   "manco",
+   "vos"
+  ],
+  "titulo": "Todos tenemos uno que «lleva el hielo» en Año Nuevo 🧊",
+  "gancho": "la pantalla de «elegí tu personaje» con el Rata, el Manco y el tercero en negro, con gorrito y escoba · Año Nuevo: elegí tu personaje. El tercero es el más boludo",
+  "pregunta_cierre": "Mandáselo al que pone la casa. Decile que vos llevás el hielo",
+  "musica": "previa 118 (tono 1)",
+  "apertura": "la pantalla de selección con tres podios",
+  "remate": "a las siete de la mañana estás baldeando, el Rata se lleva el lechón en el táper de tu vieja y le decís que el año que viene, de nuevo en tu casa: PARTIDA GUARDADA",
+  "miniatura": "ANTES Y DESPUÉS · 31/12 los tres con gorrito y 1/1 vos solo con la escoba y la tele rota · comedor",
+  "nota": "Ejemplo de los jueves. Nuevo en mundo.js para reusar: lugares seleccion (con .marcar) y comedor (con .afuera), hud.ficha y hud.ventana, enCabeza, ropa vos:fiesta y vos:anfitrion, y las cosas gorrito, bolsa (hielo que se derrite), botella, corcho, copa, panDulce, lechon, taper, escoba, balde y papelitos"
  }
 ]

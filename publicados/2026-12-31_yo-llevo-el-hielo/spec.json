@@ -1,0 +1,236 @@
+{
+ "series": "MISIÓN",
+ "mision": "SOBREVIVIR AL 31",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "Año Nuevo: elegí tu personaje.",
+     "caps": [
+      "*Año Nuevo:*",
+      "elegí *tu personaje.*"
+     ],
+     "gap": 0.15
+    },
+    {
+     "tts": "El tercero es el más boludo.",
+     "caps": [
+      "El *tercero*",
+      "es *el más boludo.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "rata",
+   "lines": [
+    {
+     "tts": "Tranqui, yo llevo el hielo.",
+     "voz": "AR3",
+     "enfasis": 0.8,
+     "caps": [
+      "*Tranqui,*",
+      "yo llevo *el hielo.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "hielo",
+   "lines": [
+    {
+     "tts": "Treinta y ocho grados.",
+     "caps": [
+      [
+       "*38 grados.*",
+       "Treinta y ocho grados."
+      ]
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Llegó con una bolsa de agua.",
+     "caps": [
+      "Llegó con",
+      "*una bolsa de agua.*"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "lechon",
+   "lines": [
+    {
+     "tts": "Y se fue con medio lechón, en el táper de tu vieja.",
+     "caps": [
+      "Y se fue con",
+      "*medio lechón,*",
+      "en *el táper*",
+      "*de tu vieja.*"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "manco",
+   "lines": [
+    {
+     "tts": "Correte, que descorcho yo.",
+     "voz": "AR2",
+     "enfasis": 0.8,
+     "caps": [
+      "*Correte,*",
+      "que *descorcho yo.*"
+     ],
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "type": "tele",
+   "lines": [
+    {
+     "tts": "Te quedaste sin tele. Te quedan diecisiete cuotas.",
+     "caps": [
+      "Te quedaste",
+      "*sin tele.*",
+      "Te quedan",
+      [
+       "*17 cuotas.*",
+       "diecisiete cuotas."
+      ]
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "¿Y quién pone una tele ahí?",
+     "voz": "AR2",
+     "enfasis": 0.8,
+     "caps": [
+      "¿Y *quién pone*",
+      "*una tele* ahí?"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "tercero",
+   "lines": [
+    {
+     "tts": "¿Y el tercero?",
+     "caps": [
+      "¿Y *el tercero?*"
+     ],
+     "gap": 0.6
+    },
+    {
+     "tts": "Vos, boludo.",
+     "caps": [
+      "*Vos,* boludo."
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "Pusiste la casa, la carne y la tele.",
+     "caps": [
+      "Pusiste *la casa,*",
+      "*la carne*",
+      "y *la tele.*"
+     ],
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "type": "siete",
+   "lines": [
+    {
+     "tts": "Siete de la mañana. Vos, baldeando.",
+     "caps": [
+      "*Siete* de la mañana.",
+      "Vos, *baldeando.*"
+     ],
+     "gap": 0.3
+    },
+    {
+     "tts": "¿Quedó lechón?",
+     "voz": "AR2",
+     "enfasis": 0.7,
+     "caps": [
+      "¿Quedó *lechón?*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "despedida",
+   "lines": [
+    {
+     "tts": "El año que viene, acá de nuevo, ¿no?",
+     "voz": "AR3",
+     "enfasis": 0.8,
+     "caps": [
+      "*El año que viene,*",
+      "acá *de nuevo,* ¿no?"
+     ],
+     "gap": 0.4,
+     "toma": 2
+    }
+   ]
+  },
+  {
+   "type": "remate",
+   "lines": [
+    {
+     "tts": "Obvio, como todos los años.",
+     "voz": "AR5",
+     "enfasis": 0.5,
+     "caps": [
+      "*Obvio,* como",
+      "*todos los años.*"
+     ],
+     "gap": 0.45
+    },
+    {
+     "tts": "Feliz año, pelotudo.",
+     "caps": [
+      "*Feliz año,*",
+      "*pelotudo.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "cierre",
+   "lines": [
+    {
+     "tts": "Mandáselo al que pone la casa.",
+     "caps": [
+      "*Mandáselo* al que",
+      "*pone la casa.*"
+     ],
+     "gap": 0.2
+    },
+    {
+     "tts": "Decile que vos llevás el hielo.",
+     "caps": [
+      "Decile que",
+      "*vos llevás el hielo.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  }
+ ]
+}
