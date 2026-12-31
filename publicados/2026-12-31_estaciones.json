@@ -1,0 +1,47 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿POR QUÉ?",
+ "voice": {"name": "AR1"},
+ "scenes": [
+  {"type": "gancho",
+   "lines": [
+    {"tts": "Cada enero pasa algo con el Sol que casi nadie nota, y desarma lo que creías del verano.",
+     "caps": ["Cada *enero* pasa algo", "con el *Sol*", "que casi nadie nota,", "y *desarma* lo que creías", "del verano."],
+     "gap": 0.3}]},
+  {"type": "respuesta",
+   "lines": [
+    {"tts": "¿Por qué hay estaciones? Porque la Tierra está inclinada.",
+     "caps": ["¿Por qué hay *estaciones?*", "Porque la Tierra", "está *inclinada.*"],
+     "gap": 0.35}]},
+  {"type": "inclinacion",
+   "lines": [
+    {"tts": "Su eje está torcido unos veintitrés grados. La mitad que mira al Sol recibe la luz de frente, y tiene verano.",
+     "caps": [["Su eje está torcido", "Su eje está torcido"], ["unos *23 grados.*", "unos veintitrés grados."], "La mitad que *mira al Sol*", "recibe la luz *de frente,*", "y tiene *verano.*"],
+     "gap": 0.3}]},
+  {"type": "invierno",
+   "lines": [
+    {"tts": "La otra mitad recibe la luz de costado, más repartida, y tiene invierno.",
+     "caps": ["La otra mitad", "recibe la luz *de costado,*", "más repartida,", "y tiene *invierno.*"],
+     "gap": 0.45}]},
+  {"type": "intriga",
+   "lines": [
+    {"tts": "¿Y la distancia al Sol? Ahí viene lo raro.",
+     "caps": ["¿Y la *distancia* al Sol?", "Ahí viene *lo raro.*"],
+     "gap": 0.4}]},
+  {"type": "revelacion",
+   "lines": [
+    {"tts": "A principios de enero, la Tierra está casi cinco millones de kilómetros más cerca del Sol que en julio, y en el norte es invierno.",
+     "caps": ["A principios de *enero,*", "la Tierra está", ["casi *5 millones de km*", "casi cinco millones de kilómetros"], "*más cerca* del Sol", "que en julio,", "y en el norte", "es *invierno.*"],
+     "gap": 0.4}]},
+  {"type": "outro",
+   "brandLines": ["PREGUNTA", "CLAVE"],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "pregunta": "¿VERANO O\nINVIERNO?",
+   "comenta": "¿Y TÚ? DÉJALO EN COMENTARIOS",
+   "footnote": "Fuentes: NASA Space Place, Observatorio Naval de EE. UU. y timeanddate. Voz generada con IA.",
+   "lines": [
+    {"tts": "¿Dónde estás tú ahora, en verano o en invierno? Déjalo en los comentarios y síguenos en Pregunta Clave.",
+     "caps": ["¿Dónde estás tú ahora,", "en *verano* o en *invierno?*", "Déjalo en los *comentarios*", "y síguenos en *Pregunta Clave.*"],
+     "gap": 0.3}]}
+ ]
+}
