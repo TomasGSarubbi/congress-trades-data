@@ -390,5 +390,23 @@
    "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
    "https://earthsky.org/astronomy-essentials/earth-comes-closest-to-sun-every-year-in-early-january/"
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "serie": "¿CUÁNTO?",
+  "tema": "cuantos-huesos",
+  "pregunta": "¿Cuántos huesos tiene el cuerpo humano?",
+  "origen": "reserva (¿CUÁNTO?, viernes). RSS de Google Trends AR/MX/ES bloqueado desde la sesión (403 desde la consola; la lectura web pidió un permiso que nadie respondió); las listas del Año en Búsquedas 2026 ya se habían revisado sin preguntas aptas",
+  "titulo": "¿Cuántos huesos tiene el cuerpo humano?",
+  "cifra": "206",
+  "miniatura": "antes y después · SUELTOS / UNIDOS · Quique + huesitos desparramados / un hueso entero en alto · gris / celeste con rayos",
+  "gancho": "¿sabías que? + algo guardado · «¿Sabías que tu hueso más pequeño mide unos tres milímetros, y está escondido donde nunca lo buscarías?» (estribo en negro)",
+  "pregunta_cierre": "¿Cuántos huesos creías que tenías?",
+  "spec": "publicados/2027-01-01_cuantos-huesos.json",
+  "fuentes": [
+   "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have",
+   "https://www.livescience.com/longest-bone-shortest-bone",
+   "https://en.wikipedia.org/wiki/Stapes"
+  ]
  }
 ]

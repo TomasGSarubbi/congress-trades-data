@@ -1,0 +1,52 @@
+{
+ "brand": "PREGUNTA CLAVE",
+ "series": "¿CUÁNTO?",
+ "voice": {"name": "AR1"},
+ "scenes": [
+  {"type": "gancho",
+   "lines": [
+    {"tts": "¿Sabías que tu hueso más pequeño mide unos tres milímetros, y está escondido donde nunca lo buscarías?",
+     "caps": ["¿Sabías que tu hueso", "más *pequeño*", ["mide unos *3 milímetros,*", "mide unos tres milímetros,"], "y está *escondido*", "donde nunca lo buscarías?"],
+     "gap": 0.35}]},
+  {"type": "respuesta",
+   "lines": [
+    {"tts": "¿Cuántos huesos tiene el cuerpo humano? Un adulto, doscientos seis.",
+     "caps": ["¿Cuántos *huesos* tiene", "el cuerpo humano?", ["Un adulto, *206.*", "Un adulto, doscientos seis."]],
+     "gap": 0.35}]},
+  {"type": "bebe",
+   "lines": [
+    {"tts": "Pero un bebé nace con muchos más: hasta trescientos.",
+     "caps": ["Pero un *bebé* nace", "con muchos más:", ["hasta *300.*", "hasta trescientos."]],
+     "gap": 0.3}]},
+  {"type": "fusion",
+   "lines": [
+    {"tts": "Muchos empiezan siendo cartílago, y al crecer se endurecen y se unen entre sí.",
+     "caps": ["Muchos empiezan", "siendo *cartílago,*", "y al crecer se *endurecen*", "y se *unen* entre sí."],
+     "gap": 0.3}]},
+  {"type": "craneo",
+   "lines": [
+    {"tts": "Por ejemplo, el cráneo del bebé tiene cinco huesos grandes que se van juntando.",
+     "caps": ["Por ejemplo, el *cráneo*", "del bebé tiene", ["*5 huesos* grandes", "cinco huesos grandes"], "que se van *juntando.*"],
+     "gap": 0.4}]},
+  {"type": "intriga",
+   "lines": [
+    {"tts": "¿Y el más pequeño? Una pista: lo usas para escuchar.",
+     "caps": ["¿Y el más *pequeño?*", "Una pista:", "lo usas para *escuchar.*"],
+     "gap": 0.4}]},
+  {"type": "revelacion",
+   "lines": [
+    {"tts": "Es el estribo, dentro del oído. Mide unos tres milímetros.",
+     "caps": ["Es el *estribo,*", "dentro del *oído.*", ["Mide unos *3 mm.*", "Mide unos tres milímetros."]],
+     "gap": 0.4}]},
+  {"type": "outro",
+   "brandLines": ["PREGUNTA", "CLAVE"],
+   "tagline": "Lo que todos buscan, explicado simple.",
+   "pregunta": "¿CUÁNTOS\nCREÍAS TENER?",
+   "comenta": "¿Y TÚ? DÉJALO EN COMENTARIOS",
+   "footnote": "Fuentes: Cleveland Clinic y Live Science. Voz generada con IA.",
+   "lines": [
+    {"tts": "¿Cuántos huesos creías que tenías? Déjalo en los comentarios y síguenos en Pregunta Clave.",
+     "caps": ["¿Cuántos huesos", "creías que tenías?", "Déjalo en los *comentarios*", "y síguenos en *Pregunta Clave.*"],
+     "gap": 0.3}]}
+ ]
+}
