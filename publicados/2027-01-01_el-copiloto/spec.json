@@ -1,0 +1,208 @@
+{
+ "series": "MISIÓN",
+ "mision": "LLEGAR DESPIERTO",
+ "voice": {
+  "name": "AR1"
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "lines": [
+    {
+     "tts": "La Colo iba de copiloto. Se durmió en el primer peaje.",
+     "caps": [
+      "*La Colo* iba",
+      "*de copiloto.*",
+      "Se durmió",
+      "en *el primer peaje.*"
+     ],
+     "gap": 0.15
+    },
+    {
+     "tts": "Esperá a ver dónde dormiste vos.",
+     "caps": [
+      "Esperá a ver",
+      "*dónde dormiste vos.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "type": "promesa",
+   "lines": [
+    {
+     "tts": "Vos manejá tranqui, que yo te cebo mate.",
+     "voz": "AR4",
+     "enfasis": 0.8,
+     "caps": [
+      "Vos *manejá*",
+      "*tranqui,*",
+      "que *yo te cebo*",
+      "*mate.*"
+     ],
+     "gap": 0.15
+    },
+    {
+     "tts": "No me duermo ni en pedo.",
+     "voz": "AR4",
+     "enfasis": 0.8,
+     "caps": [
+      "*No me duermo*",
+      "*ni en pedo.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "termo",
+   "lines": [
+    {
+     "tts": "Se durmió abrazada al termo.",
+     "caps": [
+      "Se durmió",
+      "*abrazada al termo.*"
+     ],
+     "gap": 0.7
+    }
+   ]
+  },
+  {
+   "type": "musica",
+   "lines": [
+    {
+     "tts": "Se despertó una sola vez.",
+     "caps": [
+      "Se despertó",
+      "*una sola vez.*"
+     ],
+     "gap": 0.25
+    },
+    {
+     "tts": "¿Bajás un poco la música? No puedo dormir.",
+     "voz": "AR4",
+     "enfasis": 0.7,
+     "caps": [
+      "¿Bajás un poco",
+      "*la música?*",
+      "*No puedo dormir.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "perdon",
+   "lines": [
+    {
+     "tts": "Uh, sí, perdoná.",
+     "voz": "AR5",
+     "enfasis": 0.6,
+     "caps": [
+      "Uh, sí, *perdoná.*"
+     ],
+     "gap": 0.4
+    },
+    {
+     "tts": "Le pediste perdón.",
+     "caps": [
+      "Le pediste *perdón.*"
+     ],
+     "gap": 0.4
+    },
+    {
+     "tts": "Cagón.",
+     "caps": [
+      "*Cagón.*"
+     ],
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "type": "cuadras",
+   "lines": [
+    {
+     "tts": "¿Querés que maneje un rato?",
+     "voz": "AR4",
+     "enfasis": 0.8,
+     "caps": [
+      "¿Querés que *maneje*",
+      "*un rato?*"
+     ],
+     "gap": 0.4
+    },
+    {
+     "tts": "Faltaban cuatro cuadras.",
+     "caps": [
+      "Faltaban",
+      "*cuatro cuadras.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "valijas",
+   "lines": [
+    {
+     "tts": "¿Bajás vos las valijas? Estoy muerta del viaje.",
+     "voz": "AR4",
+     "enfasis": 0.7,
+     "caps": [
+      "¿Bajás vos",
+      "*las valijas?*",
+      "Estoy *muerta*",
+      "*del viaje.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "camas",
+   "lines": [
+    {
+     "tts": "Cuatro camas. Tres para ellos, una para la valija.",
+     "caps": [
+      "*Cuatro camas.*",
+      "Tres para *ellos,*",
+      "una para *la valija.*"
+     ],
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "type": "auto",
+   "lines": [
+    {
+     "tts": "Y vos, en el auto. En el asiento del copiloto, pelotudo.",
+     "caps": [
+      "Y vos, *en el auto.*",
+      "En el asiento",
+      "*del copiloto,*",
+      "*pelotudo.*"
+     ],
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "type": "cierre",
+   "lines": [
+    {
+     "tts": "Etiquetá a tu copiloto. Pero bajito, que está durmiendo.",
+     "caps": [
+      "*Etiquetá*",
+      "a *tu copiloto.*",
+      "Pero *bajito,*",
+      "que *está durmiendo.*"
+     ],
+     "gap": 0.2
+    }
+   ]
+  }
+ ]
+}

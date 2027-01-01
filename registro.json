@@ -85,5 +85,23 @@
   "remate": "a las siete de la mañana estás baldeando, el Rata se lleva el lechón en el táper de tu vieja y le decís que el año que viene, de nuevo en tu casa: PARTIDA GUARDADA",
   "miniatura": "ANTES Y DESPUÉS · 31/12 los tres con gorrito y 1/1 vos solo con la escoba y la tele rota · comedor",
   "nota": "Ejemplo de los jueves. Nuevo en mundo.js para reusar: lugares seleccion (con .marcar) y comedor (con .afuera), hud.ficha y hud.ventana, enCabeza, ropa vos:fiesta y vos:anfitrion, y las cosas gorrito, bolsa (hielo que se derrite), botella, corcho, copa, panDulce, lechon, taper, escoba, balde y papelitos"
+ },
+ {
+  "fecha": "2027-01-01",
+  "serie": "MISIÓN",
+  "mision": "LLEGAR DESPIERTO",
+  "tema": "el viaje a la costa: la copiloto que jura que no se duerme y te ceba mate, y se duerme en el primer peaje abrazada al termo",
+  "protagonistas": [
+   "colo",
+   "vos"
+  ],
+  "titulo": "Tu copiloto se durmió en el primer peaje 😴",
+  "gancho": "los cuatro en el auto por el parabrisas, tres dormidos, y vos en negro a la noche frente a la casa «El Descanso» · La Colo iba de copiloto. Se durmió en el primer peaje. Esperá a ver dónde dormiste vos",
+  "pregunta_cierre": "Etiquetá a tu copiloto. Pero bajito, que está durmiendo",
+  "musica": "perreo 100 (tono -3)",
+  "apertura": "adentro del auto, en el peaje, km 14",
+  "remate": "cuatro camas: tres para ellos y una para la valija de la Colo. Vos dormís en el auto, en el asiento del copiloto: MISIÓN CUMPLIDA (premio: el asiento del copiloto)",
+  "miniatura": "ANTES Y DESPUÉS · «NO ME DUERMO» de día, los cuatro felices, y KM 14 de noche, tres dormidos y vos destruido · auto",
+  "nota": "Ejemplo de los viernes (el viaje). Chistes de juego: la barra de kilómetros y los datos MATES CEBADOS: 0, HORAS DORMIDAS: 7, CAMAS LIBRES: 0. Nuevo en mundo.js para reusar: lugares ruta (se mueve sola; .andar y .pueblo), costa (la casa de noche) y alquiler (con M.CAMAS), y las cosas coche (para filmar adentro del auto; .volante, .equipaje y .techo), termo, cama, peaje, vaca y flotador. En su escenas.js: gente dormida con baba y zetas, acostar a alguien y cámara desde arriba"
  }
 ]

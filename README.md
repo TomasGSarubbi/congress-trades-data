@@ -32,6 +32,7 @@ python3 kit/juego/filmar.py miniatura $W todos-tenemos-uno_AAAA-MM-DD_tema_minia
 ```
 `AVISO VOZ`: reescribir esa frase en `tts` (otra palabra u otro orden) y volver a correr. `AVISO MOTOR`: salió con la voz de reserva; seguir y decirlo en las notas.
 **No usar `filmar.py` mientras corre `make_audio.py`** (31/12/2026): la voz llega a ocupar 5,5 de los 8 GB y, si además se abre Chrome, el sistema la mata sin avisar y hay que empezar de cero. «Chau» da siempre `AVISO VOZ` (el oído escribe «chao»): usar otra palabra.
+El remate de una palabra («Cagón.») va en su propia frase: pegado a la anterior, la voz le agregó un «pues» en las seis tomas (1/1/2027). Para rehacer una sola frase sin esperar las demás, recortar las buenas de `voz_raw.wav` y ponerles `"audio":"/ruta/completa.wav"` en una copia del spec.
 
 ## 2. Qué se cuenta
 **La vara:** al verlo tenés que pensar en un amigo con nombre y apellido y querer mandárselo con un «sos vos, pelotudo». Si la situación es genérica, se cambia.
