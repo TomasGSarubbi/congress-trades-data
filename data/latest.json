@@ -1,16 +1,1 @@
-[
- {
-  "chamber": "House",
-  "member": "Mark Messmer",
-  "owner": "Self",
-  "ticker": null,
-  "asset": "2026 Promissory Note F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New D\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000: Loan by filer (Rep. Messmer) to Messmer Mechanical, Inc. (Jasper, IN), a family-owned Indiana corporation, evidenced by an unsecured promissory note dated December 2026, in the principal amount of bearing interest at 4.0% per annum, payable in 144 equal monthly installments of .41 beginning January 1, 2027, and maturing December 1, 2038. Note is non-transferable without consent of both parties",
-  "asset_type": "CS",
-  "tx_type": "Exchange",
-  "tx_date": "12/15/2026",
-  "filed_date": "12/30/2026",
-  "amount": "$500,001 - $1,000,000",
-  "source": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
-  "id": "11772f3d730b1b4a"
- }
-]
+[]
