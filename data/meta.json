@@ -1,7 +1,7 @@
 {
- "last_run_utc": "2027-01-01T20:15:28.122055Z",
- "new_transactions": 0,
- "total_kept": 4563,
+ "last_run_utc": "2027-01-02T18:39:03.272069Z",
+ "new_transactions": 50,
+ "total_kept": 4606,
  "lookback_days": 7,
  "errors": [
   "senate: 403 Client Error: Forbidden for url: https://efdsearch.senate.gov/search/home/"
